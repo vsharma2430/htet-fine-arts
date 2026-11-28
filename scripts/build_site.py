@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a static GitHub Pages site using paired parsed JSON files only."""
+"""Build a static GitHub Pages site from paired question data and revision notes."""
 
 import argparse
 import json
@@ -17,6 +17,7 @@ def build(output: Path) -> int:
 
     question_dir = ROOT / "parsed" / "question-paper"
     answer_dir = ROOT / "parsed" / "answer-key"
+    revision_dir = ROOT / "parsed" / "revision"
     papers = sorted(
         path for path in question_dir.glob("*.json")
         if (answer_dir / path.name).is_file()
@@ -38,6 +39,39 @@ def build(output: Path) -> int:
             "id": paper.stem,
             "questionPaper": f"parsed/question-paper/{paper.name}",
             "answerKey": f"parsed/answer-key/{key.name}",
+            "questionNumbers": sorted(
+                question["number"] for question in question_data["questions"]
+                if isinstance(question.get("number"), int)
+            ),
+        })
+
+    revision_files = sorted(revision_dir.rglob("*.md"))
+    revision_entries = []
+    category_names = {
+        "fine-arts": "Fine Arts",
+        "gk": "General Studies",
+        "pedagogy": "Pedagogy",
+    }
+    for note in revision_files:
+        relative = note.relative_to(revision_dir)
+        parts = relative.parts
+        language = parts[0] if parts[0] in ("english", "hindi") else "all"
+        category_slug = (
+            Path(parts[1]).stem if len(parts) == 2 and parts[1].lower() != "readme.md"
+            else parts[1] if len(parts) > 2
+            else "overview"
+        )
+        category = category_names.get(category_slug, "Overview")
+        title = next(
+            (line[2:].strip() for line in note.read_text(encoding="utf-8").splitlines()
+             if line.startswith("# ")),
+            note.stem.replace("-", " ").title(),
+        )
+        revision_entries.append({
+            "path": f"parsed/revision/{relative.as_posix()}",
+            "language": language,
+            "category": category,
+            "title": title,
         })
 
     if output.exists():
@@ -45,14 +79,23 @@ def build(output: Path) -> int:
     (output / "assets").mkdir(parents=True)
     for folder in ("question-paper", "answer-key"):
         (output / "parsed" / folder).mkdir(parents=True)
+    (output / "parsed" / "revision").mkdir(parents=True)
     shutil.copy2(ROOT / "site" / "index.html", output / "index.html")
     shutil.copy2(ROOT / "site" / "assets" / "app.js", output / "assets" / "app.js")
     shutil.copy2(ROOT / "site" / "assets" / "styles.css", output / "assets" / "styles.css")
     for paper in papers:
         shutil.copy2(paper, output / "parsed" / "question-paper" / paper.name)
         shutil.copy2(answer_dir / paper.name, output / "parsed" / "answer-key" / paper.name)
+    for note in revision_files:
+        destination = output / "parsed" / "revision" / note.relative_to(revision_dir)
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(note, destination)
     (output / "manifest.json").write_text(
         json.dumps(entries, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    (output / "revision-manifest.json").write_text(
+        json.dumps(revision_entries, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
     (output / ".nojekyll").touch()

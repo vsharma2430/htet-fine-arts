@@ -12,66 +12,80 @@
       window.tailwind.config = { prefix: "tw-", corePlugins: { preflight: false } };
     </script>
     <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked@15.0.7/marked.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.4/dist/purify.min.js" defer></script>
     <link href="assets/styles.css" rel="stylesheet">
   </head>
   <body>
     <header class="site-header">
-      <nav class="container d-flex align-items-center justify-content-between py-3">
+      <nav class="container top-nav py-3" aria-label="Main navigation">
         <a class="brand tw-font-semibold" href="./" aria-label="HTET practice home">
           <span class="brand-mark">H</span>
           <span>HTET <span class="brand-muted">/ Practice</span></span>
         </a>
-        <span class="header-caption">Previous-year practice</span>
+        <div class="view-nav" role="group" aria-label="Choose a study mode">
+          <button class="view-button active" type="button" data-view="year" aria-current="page">Year-wise</button>
+          <button class="view-button" type="button" data-view="mixed" aria-current="false">Mixed / Random</button>
+          <button class="view-button" type="button" data-view="revision" aria-current="false">Revision</button>
+        </div>
       </nav>
     </header>
 
     <main class="container py-4 py-lg-5">
-      <section class="intro mb-4 mb-lg-5">
-        <p class="eyebrow">LEVEL 2 &amp; LEVEL 3 · SET A</p>
-        <h1 class="tw-font-semibold">Learn by practicing.</h1>
-        <p class="intro-copy">Study real HTET questions in English or Hindi. Choose an answer to check it against the matching answer key.</p>
-      </section>
-
-      <section class="toolbar card border-0 tw-rounded-xl tw-shadow-sm mb-4" aria-label="Practice settings">
+      <section id="practice-settings" class="toolbar card border-0 tw-rounded-xl tw-shadow-sm mb-4" aria-label="Practice settings">
         <div class="card-body row g-3 align-items-end">
-          <div class="col-12 col-md-5">
+          <div id="year-paper-field" class="col-12 col-md-4">
             <label class="form-label" for="paper-select">Question paper</label>
             <select class="form-select" id="paper-select" disabled>
               <option>Loading papers…</option>
             </select>
           </div>
-          <div class="col-7 col-md-4">
+          <div id="range-field" class="col-7 col-md-3">
             <label class="form-label" for="range-select">Question range</label>
             <select class="form-select" id="range-select">
               <option value="1-30">Pedagogy · Questions 1–30</option>
               <option value="91-150">Fine Arts · Questions 91–150</option>
             </select>
           </div>
-          <div class="col-5 col-md-3">
-            <label class="form-label" for="language-select">Language</label>
-            <select class="form-select" id="language-select">
-              <option value="english">English</option>
-              <option value="hindi">हिन्दी</option>
-            </select>
+          <div class="col-12 col-md-5">
+            <div class="row g-2">
+              <div class="col-6">
+                <label class="form-label" for="language-select">Language</label>
+                <select class="form-select" id="language-select">
+                  <option value="hindi">हिन्दी</option>
+                  <option value="english">English</option>
+                </select>
+              </div>
+              <div class="col-6">
+                <label class="form-label" for="theme-select">Theme</label>
+                <select class="form-select" id="theme-select">
+                  <option value="light">Light</option>
+                  <option value="dark">Dark</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div class="col-12">
+            <p id="storage-status" class="storage-status mb-0" role="status" hidden></p>
           </div>
         </div>
       </section>
 
       <div id="status" class="alert alert-info" role="status">Loading question papers…</div>
       <section id="practice" hidden>
-        <div id="key-notice" class="key-notice mb-3" hidden></div>
         <div class="practice-layout">
           <aside class="progress-panel card border-0 tw-rounded-xl tw-shadow-sm">
             <div class="card-body">
               <div class="d-flex justify-content-between align-items-center mb-2">
-                <h2 class="panel-title mb-0">Your progress</h2>
+                <h2 id="progress-title" class="panel-title mb-0">Your progress</h2>
                 <span id="score" class="score-pill">0 / 0</span>
               </div>
               <p id="progress-copy" class="muted-copy mb-3">No answers checked yet</p>
               <div class="progress mb-4" role="progressbar" aria-label="Practice progress" aria-valuemin="0" aria-valuemax="100">
                 <div id="progress-bar" class="progress-bar"></div>
               </div>
-              <h3 class="panel-subtitle">Jump to question</h3>
+              <button id="shuffle-button" class="btn btn-outline-primary btn-sm mb-3" type="button" hidden>Shuffle a new mixed set</button>
+              <h3 id="nav-title" class="panel-subtitle">Jump to question</h3>
               <div id="question-nav" class="question-nav" aria-label="Question navigation"></div>
             </div>
           </aside>
@@ -82,6 +96,7 @@
                 <span id="question-label" class="question-label">Question 1</span>
                 <span id="group-label" class="group-label"></span>
                 <span id="subject-label" class="subject-label"></span>
+                <span id="source-label" class="source-label" hidden></span>
               </div>
               <p id="question-text" class="question-text"></p>
               <p id="selection-hint" class="selection-hint" hidden></p>
@@ -98,7 +113,25 @@
         </div>
         <p class="footer-note mt-4">Answer keys are paired by filename. Some keys are AI-generated; verify them against official sources.</p>
       </section>
+
+      <section id="revision-section" hidden>
+        <div class="revision-layout">
+          <aside class="revision-sidebar card border-0 tw-rounded-xl tw-shadow-sm">
+            <div class="card-body">
+              <h2 class="panel-title">Revision library</h2>
+              <p class="muted-copy">Choose a note to study.</p>
+              <nav id="revision-nav" class="revision-nav" aria-label="Revision topics"></nav>
+            </div>
+          </aside>
+          <article class="revision-reader card border-0 tw-rounded-xl tw-shadow-sm">
+            <div id="revision-content" class="card-body markdown-body">
+              <p>Select a revision note from the list.</p>
+            </div>
+          </article>
+        </div>
+      </section>
     </main>
+    <footer class="site-footer container py-4 text-center">Made with love by Vaibhav</footer>
     <script src="assets/app.js" defer></script>
   </body>
 </html>

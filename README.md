@@ -25,12 +25,18 @@ The notes are study aids and are not official HTET material. The parser relies o
 ## Practice site
 
 The static site practices Pedagogy questions 1–30 and Fine Arts questions
-91–150 in English or Hindi. It
-matches question papers and answer keys by identical JSON filename; only pairs
+91–150 in English or Hindi. It matches question papers and answer keys by
+identical JSON filename; only pairs
 from `parsed/question-paper/` and `parsed/answer-key/` are included in the
-published artifact. PDFs, OCR text, revision notes, and unmatched JSON files are
+published practice data. The Revision section publishes Markdown notes from
+`parsed/revision/`; PDFs, OCR text, and unmatched question/key JSON files are
 not published. The interface uses Bootstrap components and prefixed Tailwind
 utilities together.
+Year-wise practice is the default. Mixed / Random shuffles questions across all
+paired papers in the selected question group. The Revision navigation displays
+the Markdown notes from `parsed/revision/`. Hindi is the default language;
+language, theme, paper, question range, and practice progress are saved in the
+browser's local storage on the device.
 
 To preview locally, build and serve the generated directory (do not open
 `index.html` directly, since the browser needs to fetch JSON files):
@@ -42,5 +48,5 @@ To preview locally, build and serve the generated directory (do not open
 
 GitHub Actions deploys the site when changes are pushed to `main`. In the
 repository settings, set **Pages → Build and deployment → Source** to **GitHub
-Actions**. Answer-key files include their source caveats in the practice view;
-verify answers marked AI-generated against official keys.
+Actions**. Some answer keys are AI-generated; verify answers against official
+keys.

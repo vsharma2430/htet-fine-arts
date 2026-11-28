@@ -18,9 +18,17 @@ class BuildSiteTests(unittest.TestCase):
                 for path in (ROOT / "parsed" / "question-paper").glob("*.json")
                 if (ROOT / "parsed" / "answer-key" / path.name).is_file()
             }
+            revision_files = list((ROOT / "parsed" / "revision").rglob("*.md"))
+            revision_manifest = json.loads((output / "revision-manifest.json").read_text(encoding="utf-8"))
             self.assertEqual(count, len(expected))
             self.assertEqual(len(manifest), count)
             self.assertEqual({entry["id"] for entry in manifest}, expected)
+            self.assertEqual(len(revision_manifest), len(revision_files))
+            self.assertTrue(all(entry["path"].endswith(".md") for entry in revision_manifest))
+            self.assertEqual(
+                len(list((output / "parsed" / "revision").rglob("*.md"))),
+                len(revision_files),
+            )
             self.assertTrue(all(entry["id"] == Path(entry["questionPaper"]).stem for entry in manifest))
             self.assertTrue(all(entry["id"] == Path(entry["answerKey"]).stem for entry in manifest))
             self.assertEqual(
@@ -33,6 +41,7 @@ class BuildSiteTests(unittest.TestCase):
             )
             self.assertFalse((output / "parsed" / "answer-key" / "format.json").exists())
             self.assertFalse((output / "parsed" / "answer-key" / "2016-3-A.json").exists())
+            self.assertFalse(list((output / "parsed" / "revision").rglob("*.pdf")))
             self.assertTrue((output / ".nojekyll").is_file())
 
 

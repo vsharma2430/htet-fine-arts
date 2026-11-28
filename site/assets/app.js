@@ -6,22 +6,43 @@ const groups = {
   "1-30": "Pedagogy",
   "91-150": "Fine Arts",
 };
+const storageKey = "htet-practice-state-v1";
+const defaultPreferences = {
+  language: "hindi",
+  theme: "light",
+  paperId: null,
+  range: "1-30",
+  mode: "year",
+  progress: {},
+};
 const letters = ["A", "B", "C", "D", "E", "F"];
 
 const elements = {
   status: document.querySelector("#status"),
+  practiceSettings: document.querySelector("#practice-settings"),
+  yearPaperField: document.querySelector("#year-paper-field"),
+  rangeField: document.querySelector("#range-field"),
   practice: document.querySelector("#practice"),
+  revision: document.querySelector("#revision-section"),
+  revisionNav: document.querySelector("#revision-nav"),
+  revisionContent: document.querySelector("#revision-content"),
+  modeButtons: [...document.querySelectorAll("[data-view]")],
   paper: document.querySelector("#paper-select"),
   range: document.querySelector("#range-select"),
   language: document.querySelector("#language-select"),
-  notice: document.querySelector("#key-notice"),
+  theme: document.querySelector("#theme-select"),
+  storageStatus: document.querySelector("#storage-status"),
   score: document.querySelector("#score"),
+  progressTitle: document.querySelector("#progress-title"),
   progressCopy: document.querySelector("#progress-copy"),
   progressBar: document.querySelector("#progress-bar"),
+  navTitle: document.querySelector("#nav-title"),
   nav: document.querySelector("#question-nav"),
+  shuffle: document.querySelector("#shuffle-button"),
   questionLabel: document.querySelector("#question-label"),
   group: document.querySelector("#group-label"),
   subject: document.querySelector("#subject-label"),
+  source: document.querySelector("#source-label"),
   question: document.querySelector("#question-text"),
   selectionHint: document.querySelector("#selection-hint"),
   passage: document.querySelector("#passage"),
@@ -33,10 +54,226 @@ const elements = {
 };
 
 let papers = [];
+let papersById = new Map();
+let paperCache = new Map();
+let mode = "year";
 let currentPaper;
+let currentQuestionData;
 let questions = [];
 let answers = new Map();
 let currentIndex = 0;
+let preferences = { ...defaultPreferences, progress: {} };
+let activeRange = "1-30";
+let paperRequest = 0;
+let questionRequest = 0;
+let revisionRequest = 0;
+let revisionLoaded = false;
+let revisionDocs = [];
+let revisionDocsByPath = new Map();
+let revisionTextCache = new Map();
+let activeRevisionPath = null;
+
+function setStorageWarning(message) {
+  elements.storageStatus.textContent = message;
+  elements.storageStatus.hidden = false;
+}
+
+function clearStorageWarning() {
+  elements.storageStatus.textContent = "";
+  elements.storageStatus.hidden = true;
+}
+
+function readPreferences() {
+  try {
+    const stored = JSON.parse(window.localStorage.getItem(storageKey) || "null");
+    if (stored === null) return { ...defaultPreferences, progress: {} };
+    if (typeof stored !== "object" || Array.isArray(stored)) {
+      throw new Error("Saved state is not an object");
+    }
+
+    return {
+      language: stored.language === "english" ? "english" : "hindi",
+      theme: stored.theme === "dark" ? "dark" : "light",
+      paperId: typeof stored.paperId === "string" ? stored.paperId : null,
+      range: Object.hasOwn(ranges, stored.range) ? stored.range : "1-30",
+      mode: stored.mode === "mixed" ? "mixed" : "year",
+      progress: stored.progress && typeof stored.progress === "object" && !Array.isArray(stored.progress)
+        ? stored.progress
+        : {},
+    };
+  } catch {
+    setStorageWarning("Saved settings could not be read. Using the defaults for this visit.");
+    return { ...defaultPreferences, progress: {} };
+  }
+}
+
+function persistPreferences() {
+  preferences.language = elements.language.value;
+  preferences.theme = elements.theme.value;
+  preferences.range = activeRange;
+  if (mode !== "revision") preferences.mode = mode;
+  if (mode === "year" && currentPaper) preferences.paperId = currentPaper.id;
+  try {
+    window.localStorage.setItem(storageKey, JSON.stringify(preferences));
+    clearStorageWarning();
+  } catch {
+    setStorageWarning("Settings and progress could not be saved in this browser.");
+  }
+}
+
+function progressKey(range = activeRange, targetMode = mode) {
+  return targetMode === "mixed"
+    ? `mixed:all:${range}`
+    : `${currentPaper.id}:${range}`;
+}
+
+function answerStateKey(number) {
+  return mode === "mixed" ? `${currentPaper.id}:${number}` : String(number);
+}
+
+function saveCurrentProgress() {
+  if (mode === "year" && !currentPaper) return;
+  if (mode !== "year" && mode !== "mixed") return;
+  const record = {
+    currentIndex,
+    answers: Object.fromEntries(answers),
+  };
+  if (mode === "year") record.currentQuestion = currentQuestionData?.number ?? null;
+  if (mode === "mixed") {
+    record.deck = questions.map(({ paperId, number }) => ({ paperId, number }));
+  }
+  preferences.progress[progressKey()] = record;
+  persistPreferences();
+}
+
+function selectedQuestion() {
+  return currentQuestionData;
+}
+
+function answerFor(question) {
+  return answers.get(answerStateKey(question.number));
+}
+
+function isCorrect(answer, selected) {
+  if (answer?.option == null) return null;
+  const expected = (Array.isArray(answer.option) ? answer.option : [answer.option])
+    .map(Number)
+    .sort((a, b) => a - b);
+  const actual = [...selected].sort((a, b) => a - b);
+  return expected.length === actual.length && expected.every((option, index) => option === actual[index]);
+}
+
+function loadPaper(paperInfo) {
+  if (!paperCache.has(paperInfo.id)) {
+    const request = Promise.all([
+      loadJson(paperInfo.questionPaper),
+      loadJson(paperInfo.answerKey),
+    ]).then(([paper, key]) => ({
+      ...paperInfo,
+      paper,
+      key,
+      answerMap: new Map((key.answers || []).map((entry) => [Number(entry.number), entry])),
+    }));
+    paperCache.set(paperInfo.id, request);
+    request.catch(() => paperCache.delete(paperInfo.id));
+  }
+  return paperCache.get(paperInfo.id);
+}
+
+function restoreYearProgress() {
+  const saved = preferences.progress[progressKey()];
+  answers = new Map();
+  currentIndex = 0;
+  if (!saved) return;
+  if (typeof saved !== "object" || Array.isArray(saved) ||
+      !saved.answers || typeof saved.answers !== "object" || Array.isArray(saved.answers)) {
+    setStorageWarning("Some saved practice progress is invalid and was skipped.");
+    return;
+  }
+
+  const questionMap = new Map(questions.map((question) => [question.number, question]));
+  let invalidEntry = false;
+  for (const [numberText, entry] of Object.entries(saved.answers)) {
+    const number = Number(numberText);
+    const question = questionMap.get(number);
+    const optionCount = question
+      ? Math.max(...["english", "hindi"].map((language) => question[language]?.options?.length || 0))
+      : 0;
+    if (!question || !isValidAnswerState(entry, optionCount)) {
+      invalidEntry = true;
+      continue;
+    }
+    answers.set(String(number), {
+      selected: entry.selected,
+      checked: entry.checked,
+      correct: entry.checked ? isCorrect(currentPaper.answerMap.get(number), entry.selected) : false,
+    });
+  }
+
+  const questionIndex = questions.findIndex((question) => question.number === saved.currentQuestion);
+  if (questionIndex >= 0) currentIndex = questionIndex;
+  if (invalidEntry) setStorageWarning("Some saved practice progress is invalid and was skipped.");
+}
+
+function isValidAnswerState(entry, optionCount) {
+  return Boolean(entry && typeof entry === "object" && Array.isArray(entry.selected) &&
+    typeof entry.checked === "boolean" &&
+    entry.selected.every((option) => Number.isInteger(option) && option > 0 && option <= optionCount) &&
+    new Set(entry.selected).size === entry.selected.length &&
+    (!entry.checked || entry.selected.length > 0));
+}
+
+function buildMixedDeck(range) {
+  const [start, end] = ranges[range];
+  const deck = [];
+  for (const paper of papers) {
+    for (const number of paper.questionNumbers) {
+      if (number >= start && number <= end) deck.push({ paperId: paper.id, number });
+    }
+  }
+  for (let index = deck.length - 1; index > 0; index -= 1) {
+    const swapIndex = Math.floor(Math.random() * (index + 1));
+    [deck[index], deck[swapIndex]] = [deck[swapIndex], deck[index]];
+  }
+  return deck;
+}
+
+function isValidMixedDeck(deck, range) {
+  if (!Array.isArray(deck) || deck.length === 0) return false;
+  const [start, end] = ranges[range];
+  const seen = new Set();
+  for (const item of deck) {
+    const paper = papersById.get(item?.paperId);
+    const key = `${item?.paperId}:${item?.number}`;
+    if (!paper || !Number.isInteger(item.number) || item.number < start || item.number > end ||
+        !paper.questionNumbers.includes(item.number) || seen.has(key)) return false;
+    seen.add(key);
+  }
+  return true;
+}
+
+function restoreMixedAnswers(saved) {
+  answers = new Map();
+  const deckIds = new Set(questions.map((item) => `${item.paperId}:${item.number}`));
+  let invalidEntry = false;
+  for (const [key, entry] of Object.entries(saved?.answers || {})) {
+    if (!deckIds.has(key) || !isValidAnswerState(entry, 6) ||
+        (entry.checked && typeof entry.correct !== "boolean" && entry.correct !== null)) {
+      invalidEntry = true;
+      continue;
+    }
+    answers.set(key, {
+      selected: entry.selected,
+      checked: entry.checked,
+      correct: entry.checked ? entry.correct : false,
+    });
+  }
+  if (invalidEntry) setStorageWarning("Some saved mixed-practice progress is invalid and was skipped.");
+}
+
+function applyTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+}
 
 function showError(message) {
   elements.status.className = "alert alert-danger";
@@ -51,21 +288,10 @@ async function loadJson(path) {
   return response.json();
 }
 
-function selectedQuestion() {
-  return questions[currentIndex];
-}
-
-function answerFor(number) {
-  return answers.get(number);
-}
-
-function isCorrect(answer, selected) {
-  if (answer?.option == null) return null;
-  const expected = (Array.isArray(answer.option) ? answer.option : [answer.option])
-    .map(Number)
-    .sort((a, b) => a - b);
-  const actual = [...selected].sort((a, b) => a - b);
-  return expected.length === actual.length && expected.every((option, index) => option === actual[index]);
+async function loadText(path) {
+  const response = await fetch(path);
+  if (!response.ok) throw new Error(`Could not load ${path} (${response.status})`);
+  return response.text();
 }
 
 function refreshScore() {
@@ -83,20 +309,28 @@ function refreshScore() {
 }
 
 function renderNavigation() {
+  if (mode !== "year") return;
   const fragment = document.createDocumentFragment();
   questions.forEach((question, index) => {
     const button = document.createElement("button");
-    const state = answerFor(question.number);
+    const state = answerFor(question);
     button.type = "button";
     button.className = "question-jump";
     if (index === currentIndex) button.classList.add("current");
-    if (state?.checked) button.classList.add(state.correct ? "correct" : "incorrect");
+    if (state?.checked) {
+      button.classList.add(state.correct === null ? "unscored" : state.correct ? "correct" : "incorrect");
+    }
     button.textContent = String(question.number);
-    button.setAttribute("aria-label", `Go to question ${question.number}${state?.checked ? (state.correct ? ", correct" : ", incorrect") : ""}`);
+    const result = state?.checked
+      ? state.correct === null ? ", unscored" : state.correct ? ", correct" : ", incorrect"
+      : "";
+    button.setAttribute("aria-label", `Go to question ${question.number}${result}`);
     button.setAttribute("aria-current", index === currentIndex ? "true" : "false");
     button.addEventListener("click", () => {
       currentIndex = index;
+      currentQuestionData = questions[currentIndex];
       renderQuestion();
+      saveCurrentProgress();
     });
     fragment.append(button);
   });
@@ -105,19 +339,26 @@ function renderNavigation() {
 
 function renderQuestion() {
   const question = selectedQuestion();
-  if (!question) return;
+  if (!question || !currentPaper) return;
   const language = elements.language.value;
   const content = question[language] || question[language === "english" ? "hindi" : "english"];
   const languageFallback = !question[language];
-  const state = answerFor(question.number);
+  const state = answerFor(question);
   const answerEntry = currentPaper.answerMap.get(question.number);
   const correctOptions = Array.isArray(answerEntry?.option)
     ? answerEntry.option.map(Number)
     : answerEntry?.option == null ? [] : [Number(answerEntry.option)];
   const multipleCorrect = Array.isArray(answerEntry?.option);
 
-  elements.questionLabel.textContent = `Question ${question.number}`;
+  elements.questionLabel.textContent = mode === "mixed"
+    ? `Mixed question ${currentIndex + 1} of ${questions.length}`
+    : `Question ${question.number}`;
+  elements.group.textContent = `${groups[activeRange]} · Questions ${ranges[activeRange][0]}–${ranges[activeRange][1]}`;
   elements.subject.textContent = question.subject || "";
+  elements.source.hidden = mode !== "mixed";
+  elements.source.textContent = mode === "mixed"
+    ? `From ${currentPaper.paper.year} · Level ${currentPaper.paper.level} · Set ${currentPaper.paper.set}`
+    : "";
   elements.question.textContent = content?.question || "Question text is not available in this language.";
   if (languageFallback) elements.question.textContent += " (shown in the other available language)";
   elements.selectionHint.textContent = multipleCorrect
@@ -127,9 +368,8 @@ function renderQuestion() {
   elements.passage.textContent = content?.passage || "";
   elements.passage.hidden = !content?.passage;
 
-  const options = content?.options || [];
   const fragment = document.createDocumentFragment();
-  options.forEach((option, index) => {
+  (content?.options || []).forEach((option, index) => {
     const button = document.createElement("button");
     const letter = document.createElement("span");
     const text = document.createElement("span");
@@ -142,7 +382,8 @@ function renderQuestion() {
     button.append(letter, text);
     if (state?.selected?.includes(optionNumber)) button.classList.add("selected");
     if (state?.checked && correctOptions.includes(optionNumber)) button.classList.add("is-correct");
-    if (state?.checked && state.selected.includes(optionNumber) && state.correct === false && !correctOptions.includes(optionNumber)) button.classList.add("is-wrong");
+    if (state?.checked && state.selected.includes(optionNumber) &&
+        state.correct === false && !correctOptions.includes(optionNumber)) button.classList.add("is-wrong");
     button.disabled = Boolean(state?.checked);
     if (multipleCorrect) button.setAttribute("aria-pressed", String(Boolean(state?.selected?.includes(optionNumber))));
     button.addEventListener("click", () => {
@@ -153,9 +394,10 @@ function renderQuestion() {
           ? selected.filter((number) => number !== optionNumber)
           : [...selected, optionNumber]
         : [optionNumber];
-      answers.set(question.number, { selected: nextSelected, checked: false, correct: false });
+      answers.set(answerStateKey(question.number), { selected: nextSelected, checked: false, correct: false });
       renderQuestion();
       refreshScore();
+      saveCurrentProgress();
     });
     fragment.append(button);
   });
@@ -181,59 +423,318 @@ function renderQuestion() {
   renderNavigation();
 }
 
-async function selectPaper(id) {
-  const paperInfo = papers.find((entry) => entry.id === id);
-  if (!paperInfo) return;
+async function loadCurrentMixedQuestion() {
+  const request = ++questionRequest;
+  const item = questions[currentIndex];
+  if (!item) return false;
+  try {
+    const paperInfo = papersById.get(item.paperId);
+    const loadedPaper = await loadPaper(paperInfo);
+    if (request !== questionRequest || mode !== "mixed") return false;
+    currentPaper = loadedPaper;
+    currentQuestionData = loadedPaper.paper.questions.find((question) => question.number === item.number);
+    if (!currentQuestionData) throw new Error(`Question ${item.number} is missing from ${item.paperId}`);
+    const state = answerFor(currentQuestionData);
+    if (state?.checked) {
+      state.correct = isCorrect(currentPaper.answerMap.get(currentQuestionData.number), state.selected);
+    }
+    renderQuestion();
+    return true;
+  } catch (error) {
+    if (request === questionRequest) showError(`Unable to load a mixed question: ${error.message}`);
+    return false;
+  }
+}
+
+async function selectPaper(id, savePrevious = true) {
+  const paperInfo = papersById.get(id);
+  if (!paperInfo || mode !== "year") return;
+  if (savePrevious) saveCurrentProgress();
+  const request = ++paperRequest;
   elements.status.className = "alert alert-info";
   elements.status.textContent = "Loading this question paper…";
   elements.status.hidden = false;
   elements.practice.hidden = true;
   try {
-    const [paper, key] = await Promise.all([
-      loadJson(paperInfo.questionPaper),
-      loadJson(paperInfo.answerKey),
-    ]);
-    const answerMap = new Map((key.answers || []).map((entry) => [Number(entry.number), entry]));
-    currentPaper = { ...paperInfo, paper, key, answerMap };
-    elements.notice.textContent = key.answer_source
-      ? `Answer key source: ${key.answer_source}`
-      : "Check the answer key against an official source.";
-    elements.notice.hidden = !key.answer_source;
-    updateRange();
+    const loadedPaper = await loadPaper(paperInfo);
+    if (request !== paperRequest || mode !== "year") return;
+    currentPaper = loadedPaper;
+    updateYearQuestions(false);
     elements.status.hidden = true;
     elements.practice.hidden = false;
   } catch (error) {
-    showError(`Unable to load this paper: ${error.message}`);
+    if (request === paperRequest) showError(`Unable to load this paper: ${error.message}`);
   }
 }
 
-function updateRange() {
-  if (!currentPaper) return;
-  const range = elements.range.value;
-  const [start, end] = ranges[range];
-  elements.group.textContent = `${groups[range]} · Questions ${start}–${end}`;
-  questions = (currentPaper.paper.questions || [])
+function updateYearQuestions(savePrevious = true) {
+  if (mode !== "year" || !currentPaper) return;
+  if (savePrevious) saveCurrentProgress();
+  activeRange = elements.range.value;
+  const [start, end] = ranges[activeRange];
+  elements.group.textContent = `${groups[activeRange]} · Questions ${start}–${end}`;
+  questions = currentPaper.paper.questions
     .filter((question) => question.number >= start && question.number <= end)
     .sort((a, b) => a.number - b.number);
-  answers = new Map();
-  currentIndex = 0;
+  restoreYearProgress();
+  currentQuestionData = questions[currentIndex];
   if (!questions.length) {
     showError(`No questions from ${start} to ${end} were found in this paper.`);
     return;
   }
   renderQuestion();
   refreshScore();
+  persistPreferences();
+}
+
+function restoreMixedProgress(saved) {
+  answers = new Map();
+  const validIds = new Set(questions.map((item) => `${item.paperId}:${item.number}`));
+  let invalidEntry = false;
+  for (const [key, entry] of Object.entries(saved?.answers || {})) {
+    if (!validIds.has(key) || !isValidAnswerState(entry, 6) ||
+        (entry.checked && typeof entry.correct !== "boolean" && entry.correct !== null)) {
+      invalidEntry = true;
+      continue;
+    }
+    answers.set(key, {
+      selected: entry.selected,
+      checked: entry.checked,
+      correct: entry.checked ? entry.correct : false,
+    });
+  }
+  if (invalidEntry) setStorageWarning("Some saved mixed-practice progress is invalid and was skipped.");
+}
+
+async function startMixed(savePrevious = true, newDeck = false) {
+  if (savePrevious) saveCurrentProgress();
+  activeRange = elements.range.value;
+  const saved = preferences.progress[progressKey(activeRange, "mixed")];
+  const canResume = !newDeck && isValidMixedDeck(saved?.deck, activeRange);
+  questions = canResume ? saved.deck : buildMixedDeck(activeRange);
+  if (!canResume && saved?.deck) setStorageWarning("Saved mixed questions were invalid; a new random set was created.");
+  if (canResume) restoreMixedProgress(saved);
+  else answers = new Map();
+  currentIndex = canResume && Number.isInteger(saved.currentIndex) &&
+    saved.currentIndex >= 0 && saved.currentIndex < questions.length ? saved.currentIndex : 0;
+  currentQuestionData = null;
+  elements.progressTitle.textContent = "Mixed progress";
+  elements.navTitle.hidden = true;
+  elements.nav.hidden = true;
+  elements.shuffle.hidden = false;
+  elements.nav.replaceChildren();
+  if (!questions.length) {
+    showError(`No questions from ${ranges[activeRange][0]} to ${ranges[activeRange][1]} were found.`);
+    return;
+  }
+  elements.status.className = "alert alert-info";
+  elements.status.textContent = "Preparing a shuffled set from all paired papers…";
+  elements.status.hidden = false;
+  elements.practice.hidden = true;
+  const loaded = await loadCurrentMixedQuestion();
+  if (!loaded || mode !== "mixed") return;
+  elements.status.hidden = true;
+  elements.practice.hidden = false;
+  refreshScore();
+  saveCurrentProgress();
+}
+
+async function activateView(nextMode, { savePrevious = true } = {}) {
+  if (savePrevious && mode !== "revision") saveCurrentProgress();
+  mode = nextMode;
+  if (mode !== "revision") preferences.mode = mode;
+  const isRevision = mode === "revision";
+  elements.modeButtons.forEach((button) => {
+    const active = button.dataset.view === mode;
+    button.classList.toggle("active", active);
+    button.setAttribute("aria-current", active ? "page" : "false");
+  });
+  elements.rangeField.hidden = isRevision;
+  elements.yearPaperField.hidden = mode !== "year";
+  elements.practice.hidden = isRevision;
+  elements.revision.hidden = !isRevision;
+  elements.status.hidden = true;
+
+  if (isRevision) {
+    elements.practiceSettings.hidden = false;
+    elements.revisionContent.replaceChildren(document.createTextNode("Loading revision notes…"));
+    try {
+      await loadRevisionLibrary();
+      if (mode === "revision") renderRevisionNavigation();
+    } catch (error) {
+      elements.revisionContent.textContent = `Unable to load revision notes: ${error.message}`;
+    }
+    return;
+  }
+
+  elements.practiceSettings.hidden = false;
+  elements.nav.hidden = mode !== "year";
+  elements.navTitle.hidden = mode !== "year";
+  elements.shuffle.hidden = mode !== "mixed";
+  elements.progressTitle.textContent = mode === "mixed" ? "Mixed progress" : "Your progress";
+  if (mode === "year") {
+    await selectPaper(elements.paper.value || preferences.paperId || papers[0].id, false);
+  } else {
+    await startMixed(false);
+  }
+  persistPreferences();
+}
+
+async function loadRevisionLibrary() {
+  if (revisionLoaded) return;
+  const manifest = await loadJson("revision-manifest.json");
+  revisionDocs = manifest.filter((entry) =>
+    typeof entry.path === "string" &&
+    entry.path.startsWith("parsed/revision/") &&
+    entry.path.endsWith(".md") &&
+    ["all", "english", "hindi"].includes(entry.language) &&
+    typeof entry.category === "string" &&
+    typeof entry.title === "string"
+  );
+  if (!revisionDocs.length) throw new Error("No revision Markdown files are available.");
+  revisionDocsByPath = new Map(revisionDocs.map((entry) => [entry.path, entry]));
+  revisionLoaded = true;
+}
+
+function renderRevisionNavigation() {
+  const language = elements.language.value;
+  const docs = revisionDocs.filter((entry) => entry.language === "all" || entry.language === language);
+  const categories = ["Overview", "Pedagogy", "General Studies", "Fine Arts"];
+  const categoryFolders = {
+    Pedagogy: "pedagogy",
+    "General Studies": "gk",
+    "Fine Arts": "fine-arts",
+  };
+  const fragment = document.createDocumentFragment();
+
+  for (const category of categories) {
+    const items = docs.filter((entry) => entry.category === category);
+    if (!items.length) continue;
+    const heading = document.createElement("h3");
+    heading.className = "revision-category";
+    heading.textContent = category;
+    fragment.append(heading);
+
+    const folder = categoryFolders[category];
+    if (!folder) {
+      items.forEach((entry) => fragment.append(createRevisionLink(entry)));
+      continue;
+    }
+
+    const mainTopic = items.find((entry) => entry.path.endsWith(`/${folder}.md`));
+    if (mainTopic) fragment.append(createRevisionLink(mainTopic, "Overview"));
+
+    const subtopics = items.filter((entry) => entry.path.includes(`/${folder}/`));
+    if (subtopics.length) {
+      const disclosure = document.createElement("details");
+      disclosure.className = "revision-subtopics";
+      disclosure.open = subtopics.some((entry) => entry.path === activeRevisionPath);
+
+      const summary = document.createElement("summary");
+      summary.textContent = "Explore subtopics";
+      disclosure.append(summary);
+
+      for (const entry of subtopics) {
+        const label = entry.path.endsWith("/README.md") ? "Chapter index" : entry.title;
+        disclosure.append(createRevisionLink(entry, label));
+      }
+      fragment.append(disclosure);
+    }
+  }
+  elements.revisionNav.replaceChildren(fragment);
+
+  if (!docs.some((entry) => entry.path === activeRevisionPath)) {
+    const first = docs.find((entry) => entry.language === language) || docs[0];
+    if (first) showRevisionDocument(first.path);
+  }
+}
+
+function createRevisionLink(entry, label = entry.title) {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "revision-link";
+  button.dataset.revisionPath = entry.path;
+  button.textContent = label;
+  button.title = entry.title;
+  button.classList.toggle("active", entry.path === activeRevisionPath);
+  if (entry.path === activeRevisionPath) button.setAttribute("aria-current", "page");
+  button.addEventListener("click", () => showRevisionDocument(entry.path));
+  return button;
+}
+
+async function showRevisionDocument(path) {
+  const entry = revisionDocsByPath.get(path);
+  if (!entry) return;
+  activeRevisionPath = path;
+  elements.revisionNav.querySelectorAll(".revision-link").forEach((button) => {
+    button.classList.toggle("active", button.dataset.revisionPath === path);
+    if (button.dataset.revisionPath === path) button.setAttribute("aria-current", "page");
+    else button.removeAttribute("aria-current");
+    if (button.dataset.revisionPath === path && button.closest(".revision-subtopics")) {
+      button.closest(".revision-subtopics").open = true;
+    }
+  });
+  const request = ++revisionRequest;
+  try {
+    let markdown = revisionTextCache.get(path);
+    if (!markdown) {
+      markdown = await loadText(path);
+      revisionTextCache.set(path, markdown);
+    }
+    if (request !== revisionRequest || mode !== "revision") return;
+    if (!window.marked || !window.DOMPurify) {
+      throw new Error("Markdown display support did not load. Check your connection and reload.");
+    }
+    elements.revisionContent.innerHTML = window.DOMPurify.sanitize(window.marked.parse(markdown));
+    prepareRevisionLinks(entry);
+    elements.revisionContent.scrollIntoView({ block: "start", behavior: "smooth" });
+    elements.revisionNav.querySelectorAll(".revision-link").forEach((button) => {
+      button.classList.toggle("active", button.dataset.revisionPath === path);
+    });
+  } catch (error) {
+    if (request === revisionRequest) {
+      elements.revisionContent.textContent = `Unable to display this note: ${error.message}`;
+    }
+  }
+}
+
+function prepareRevisionLinks(entry) {
+  const siteRoot = new URL("./", window.location.href);
+  const documentUrl = new URL(entry.path, siteRoot);
+  elements.revisionContent.querySelectorAll("a[href]").forEach((anchor) => {
+    const href = anchor.getAttribute("href");
+    if (href.startsWith("#")) return;
+    try {
+      const target = new URL(href, documentUrl);
+      if (target.origin !== siteRoot.origin || !target.pathname.startsWith(siteRoot.pathname)) return;
+      let targetPath = decodeURIComponent(target.pathname.slice(siteRoot.pathname.length));
+      if (href.endsWith("/")) targetPath = `${targetPath}README.md`;
+      if (!revisionDocsByPath.has(targetPath)) return;
+      anchor.href = "#";
+      anchor.dataset.revisionPath = targetPath;
+    } catch {
+      return;
+    }
+  });
 }
 
 async function start() {
   try {
+    preferences = readPreferences();
+    elements.language.value = preferences.language;
+    elements.range.value = preferences.range;
+    elements.theme.value = preferences.theme;
+    applyTheme(preferences.theme);
+
     const manifest = await loadJson("manifest.json");
     papers = manifest.filter((entry) =>
       typeof entry.id === "string" &&
       typeof entry.questionPaper === "string" &&
-      typeof entry.answerKey === "string"
+      typeof entry.answerKey === "string" &&
+      Array.isArray(entry.questionNumbers)
     );
     if (!papers.length) throw new Error("No matching question-paper and answer-key JSON pairs are available.");
+    papersById = new Map(papers.map((paper) => [paper.id, paper]));
     elements.paper.replaceChildren(...papers.map((entry) => {
       const option = document.createElement("option");
       option.value = entry.id;
@@ -242,33 +743,67 @@ async function start() {
       return option;
     }));
     elements.paper.disabled = false;
+    elements.paper.value = papers.some((paper) => paper.id === preferences.paperId)
+      ? preferences.paperId
+      : papers[0].id;
+
+    elements.modeButtons.forEach((button) => {
+      button.addEventListener("click", () => activateView(button.dataset.view));
+    });
     elements.paper.addEventListener("change", () => selectPaper(elements.paper.value));
-    elements.range.addEventListener("change", updateRange);
-    elements.language.addEventListener("change", renderQuestion);
+    elements.range.addEventListener("change", () => {
+      if (mode === "year") updateYearQuestions();
+      else if (mode === "mixed") startMixed();
+    });
+    elements.language.addEventListener("change", () => {
+      persistPreferences();
+      if (mode === "revision") renderRevisionNavigation();
+      else renderQuestion();
+    });
+    elements.theme.addEventListener("change", () => {
+      applyTheme(elements.theme.value);
+      persistPreferences();
+    });
     elements.check.addEventListener("click", () => {
       const question = selectedQuestion();
-      const state = answerFor(question.number);
-      if (!state || state.checked) return;
+      const state = question && answerFor(question);
+      if (!question || !state || state.checked) return;
       const entry = currentPaper.answerMap.get(question.number);
-      answers.set(question.number, {
-        ...state,
-        checked: true,
-        correct: isCorrect(entry, state.selected),
-      });
+      const result = isCorrect(entry, state.selected);
+      answers.set(answerStateKey(question.number), { ...state, checked: true, correct: result });
       renderQuestion();
       refreshScore();
+      saveCurrentProgress();
     });
-    elements.previous.addEventListener("click", () => {
-      if (currentIndex > 0) currentIndex -= 1;
-      renderQuestion();
+    elements.previous.addEventListener("click", () => navigateTo(currentIndex - 1));
+    elements.next.addEventListener("click", () => navigateTo(currentIndex + 1));
+    elements.shuffle.addEventListener("click", () => startMixed(true, true));
+    elements.revisionContent.addEventListener("click", (event) => {
+      const link = event.target.closest("a[data-revision-path]");
+      if (!link) return;
+      event.preventDefault();
+      showRevisionDocument(link.dataset.revisionPath);
     });
-    elements.next.addEventListener("click", () => {
-      if (currentIndex < questions.length - 1) currentIndex += 1;
-      renderQuestion();
-    });
-    await selectPaper(papers[0].id);
+
+    await activateView(preferences.mode, { savePrevious: false });
   } catch (error) {
     showError(`Unable to load practice data: ${error.message}`);
+  }
+}
+
+async function navigateTo(index) {
+  if (index < 0 || index >= questions.length) return;
+  currentIndex = index;
+  if (mode === "mixed") {
+    const loaded = await loadCurrentMixedQuestion();
+    if (!loaded) return;
+  } else {
+    currentQuestionData = questions[currentIndex];
+    renderQuestion();
+  }
+  if (mode !== "revision") {
+    refreshScore();
+    saveCurrentProgress();
   }
 }
 

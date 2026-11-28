@@ -1,0 +1,3491 @@
+{
+  "source_file": "2020-2-A.pdf",
+  "subject_code": null,
+  "level": "2",
+  "set": "A",
+  "year": "2020",
+  "subject": null,
+  "total_questions": 150,
+  "questions": [
+    {
+      "number": 1,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "निम्नलिखित में से कौन-सा थॉर्नडाइक द्वारा प्रतिपादित सीखने का प्रमुख नियम नहीं है ?",
+        "options": [
+          "अभ्यास का नियम",
+          "प्रभाव का नियम",
+          "तत्परता का नियम",
+          "सामान्यीकरण का नियम"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which of the following is not the main law of learning as prescribed by Thorndike ?",
+        "options": [
+          "Law of Exercise",
+          "Law of Effect",
+          "Law of Readiness",
+          "Law of Generalization"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 2,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "‘संवेगात्मक बुद्धि’ शब्द को सर्वप्रथम किसने प्रस्तुत किया ?",
+        "options": [
+          "फ्रेडरिक एवं किर्क",
+          "हेनरी एवं पीटर",
+          "जॉन एवं क्रॉनबैक",
+          "मेयर एवं सलोेवे"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who first introduced the word 'Emotional Intelligence' ?",
+        "options": [
+          "Fredrick and Kirk",
+          "Henry and Peter",
+          "John and Cronback",
+          "Mayer and Salovey"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 3,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "निम्नलिखित में से कौन-सा उपागम अधिगम अयोग्य बालकों के व्यवहार का विश्लेषण कर उनकी अधिगम न्यूनता के मूल कारणों के जानने के प्रयास पर आधारित है ?",
+        "options": [
+          "मनोविश्लेषणात्मक उपागम",
+          "व्यवहारवादी उपागम",
+          "वैयक्तिक अनुदेशनात्मक उपागम",
+          "बहुइन्द्रीय उपागम"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which of the following approach is based on analysing the behaviour of disabled child and find out the root cause of his/her learning deficiency ?",
+        "options": [
+          "Psychoanalytic approach",
+          "Behavioural approach",
+          "Individualized instructional approach",
+          "Multisensory approach"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 4,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "‘लुप्त अधिगम’ संप्रत्यय को सर्वप्रथम किसने परिचित कराया ?",
+        "options": [
+          "कुर्ट लेविन",
+          "ई० एल० थॉर्नडाइक",
+          "एडवर्ड चेस टॉलमैन",
+          "पावलोव"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who first introduced the concept of \"Latent Learning\" ?",
+        "options": [
+          "Kurt Lewin",
+          "E. L. Thorndike",
+          "Edward Chace Tolman",
+          "Pavlov Level-2/8108"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 5,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "‘प्रकार्यवाद’ के प्रमुख प्रवर्तक कौन थे ?",
+        "options": [
+          "विलियम जेम्स",
+          "जे० बी० वाट्सन",
+          "क्लार्क हल",
+          "एडवर्ड टॉलमैन"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who was the main propounder of 'functionalism' ?",
+        "options": [
+          "William James",
+          "J. B. Watson",
+          "Clark Hull",
+          "Edward Tolman"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 6,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "निम्नलिखित में से कौन-सा जन्मजात अभिप्रेरक का उदाहरण है ?",
+        "options": [
+          "पुरस्कार",
+          "भूख",
+          "दण्ड",
+          "प्रोत्साहन"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which of the following is example of Innate Motive ?",
+        "options": [
+          "Award",
+          "Hunger",
+          "Punishment",
+          "Incentives"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 7,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "बालक के शरीर में होने वाले लैंगिक परिवर्तन, विकास की कौन-सी अवस्था में दिखाई देना प्रारम्भ हो जाते हैं ?",
+        "options": [
+          "पूर्व बाल्यावस्था",
+          "पश्च किशोरावस्था",
+          "वयस्कावस्था",
+          "वय:संधि काल"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "In which stage of development, the sexual changes that occur in the child's body starts to appear ?",
+        "options": [
+          "Early childhood",
+          "Later Adolescence",
+          "Adulthood",
+          "Puberty"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 8,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "क्लासिकल अनुबन्धन का अन्य नाम क्या है ?",
+        "options": [
+          "‘एस’ प्रकार का अनुबन्धन",
+          "‘आर’ प्रकार का अनुबन्धन",
+          "‘एस-आर’ प्रकार का अनुबन्धन",
+          "‘यू’ प्रकार का अनुबन्धन"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "What is the other name of classical conditioning ?",
+        "options": [
+          "Type S conditioning",
+          "Type R conditioning",
+          "Type S-R conditioning",
+          "Type U conditioning"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 9,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "“परिश्रमप्रियता बनाम हीनता” अवस्था के लिए एरिक्सन ने कौन-सा आयु समूह बताया है ?",
+        "options": [
+          "6 से 11 वर्ष",
+          "12 से 20 वर्ष",
+          "3 से 6 वर्ष",
+          "18 माह से 3 वर्ष"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "What is age group given by Erikson for the stage \"industry vs inferiority\" ?",
+        "options": [
+          "6 to 11 years",
+          "12 to 20 years",
+          "3 to 6 years",
+          "18 months to 3 years"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 10,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "निम्नलिखित में से कौन-सा ‘विकास’ का सही सिद्धान्त नहीं है ?",
+        "options": [
+          "सांतत्य का सिद्धान्त",
+          "वैयक्तिक भिन्नता का सिद्धान्त",
+          "पैटर्न की एकरूपता का सिद्धान्त",
+          "विशिष्ट से सामान्य प्रतिक्रियाओं की कार्यवाही का सिद्धान्त"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Out of the following which is not correct principle of 'Development' ?",
+        "options": [
+          "Principle of continuity",
+          "Principle of individual difference",
+          "Principle of uniformity of pattern",
+          "Principle of proceeding from specific to general responses Level-2/8108 P. T. O."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 11,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "निम्नलिखित में से कौन-सा ‘मनोविज्ञान का संप्रदाय’ (विचार) ‘ब्लैक बॉक्स थ्योरी’ के नाम से जाना जाता है ?",
+        "options": [
+          "व्यवहारवाद",
+          "संरचनावाद",
+          "प्रकार्यवाद",
+          "गेस्टाल्टवाद"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which of the 'thoughts of school' in Psychology is also called as 'Black box theory' ?",
+        "options": [
+          "Behaviourism",
+          "Structuralism",
+          "Functionalism",
+          "Gestaltism"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 12,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "निम्नलिखित में से कौन-सा अच्छे मानसिक स्वास्थ्य का लक्षण नहीं है ?",
+        "options": [
+          "समायोजन योग्यता",
+          "संवेगात्मक परिपक्वता",
+          "आत्मविश्वास",
+          "असहनशीलता"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which of the following is not the characteristic of Good Mental Health ?",
+        "options": [
+          "Ability to adjust",
+          "Emotional Maturity",
+          "Self-confidence",
+          "Intolerance"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 13,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "कैटल संस्कृति मुक्त बुद्धि परीक्षण की मापनी I किसके लिए बनायी गयी थी ?",
+        "options": [
+          "8 से 12 वर्ष के मानसिक दोष वाले व्यक्तियों के लिए",
+          "4 से 8 वर्ष के मानसिक दोष वाले व्यक्तियों के लिए",
+          "12 से 15 वर्ष के मानसिक दोष वाले व्यक्तियों के लिए",
+          "2 से 4 वर्ष के मानसिक दोष वाले व्यक्तियों के लिए"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Scale I in Cattell Culture Free Intelligence Test was prepared for whom ?",
+        "options": [
+          "For 8 to 12 years mental deficient person",
+          "For 4 to 8 years mental deficient person",
+          "For 12 to 15 years mental deficient person",
+          "For 2 to 4 years mental deficient person"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 14,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "निम्नलिखित में से कौन-सा ‘रचनात्मकता की प्रक्रिया’ के लिए सही तार्किक क्रम है ?",
+        "options": [
+          "अंतर्दृष्टि → तैयारी → परिपाक → सत्यापन",
+          "तैयारी → अंतर्दृष्टि → परिपाक → सत्यापन",
+          "तैयारी → परिपाक → अंतर्दृष्टि → सत्यापन",
+          "तैयारी → अंतर्दृष्टि → सत्यापन → परिपाक"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which of the following is the correct logical order for 'process of creativity' ?",
+        "options": [
+          "Insight → Preparation → Incubation → Verification",
+          "Preparation → Insight → Incubation → Verification",
+          "Preparation → Incubation → Insight → Verification",
+          "Preparation → Insight → Verification → Incubation Level-2/8108"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 15,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "निम्नलिखित में से कौन-सा पद क्रिया-प्रसूत अनुबन्ध से संबंधित नहीं है ?",
+        "options": [
+          "अन्तर्दृष्टि",
+          "पुनर्बलन",
+          "स्वतः पुनर्लाभ",
+          "विलोपन"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which of the following terms is not related with the operant conditioning ?",
+        "options": [
+          "Insight",
+          "Reinforcement",
+          "Spontaneous Recovery",
+          "Extinction"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 16,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "वे बच्चे जो विभिन्न प्रकार की अधिगम समस्याओं से ग्रसित रहते हैं, उनके लि ए ‘अधिगम अक्षम’ शब्द का प्रयोग सर्वप्रथम किसने किया ?",
+        "options": [
+          "हेवार्ड",
+          "सैमुअल किर्क",
+          "वैन रिपर",
+          "बर्क"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who introduces 'Learning Disable' word very first for the children suffered from various learning problems ?",
+        "options": [
+          "Heward",
+          "Samuel Kirk",
+          "Van Riper",
+          "Birch"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 17,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "निम्नलिखित में से कौन-सा मनोवैज्ञानिक “आत्मा के विज्ञान के रूप में मनोविज्ञान” विचारधारा का समर्थक नहीं है ?",
+        "options": [
+          "प्लेटो",
+          "अरस्तू",
+          "डेकार्टे",
+          "वुण्ट"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which of the following Psychologist is not supporter of views about \"Psychology as a Science of Soul\" ?",
+        "options": [
+          "Plato",
+          "Aristotle",
+          "Descartes",
+          "Wundt"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 18,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "मनोविज्ञान की कौन-सी शाखा में टेलीपैथी, पुनर्जन्म जैसे क्षेत्राें का अध्ययन किया जाता है ?",
+        "options": [
+          "दैहिक मनोविज्ञान",
+          "नैदानिक मनोविज्ञान",
+          "अतीन्द्रिय मनोविज्ञान",
+          "विकासात्मक मनोविज्ञान"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "In which branch of Psychology there is a scope of study of Telepathy, Rebirth etc. ?",
+        "options": [
+          "Physiological Psychology",
+          "Clinical Psychology",
+          "Parapsychology",
+          "Developmental Psychology"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 19,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "जीन पियाजे के अनुसार बालक कौन-सी अवस्था में परिकल्पनाओं को समझने की तथा तार्किक वाक्यों के आधार पर विचार करने की योग्यता प्राप्त कर लेता है ?",
+        "options": [
+          "0 से 2 वर्ष",
+          "2 से 6 वर्ष",
+          "6 से 11 वर्ष",
+          "11 से 15 वर्ष"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "According to Jean Piaget in which stage child is able to understand Hypothesis and getting thinking ability on the basis of logical statement ?",
+        "options": [
+          "0 to 2 years",
+          "2 to 6 years",
+          "6 to 11 years",
+          "11 to 15 years Level-2/8108 P. T. O."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 20,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "निम्नलिखित में से कौन-सा मनोविज्ञान मानव के चिन्तन, स्मृति, भाषा, प्रत्यक्षीकरण इत्यादि का अध्ययन करता है ?",
+        "options": [
+          "मानवतावादी मनोविज्ञान",
+          "संज्ञानात्मक मनोविज्ञान",
+          "असामान्य मनोविज्ञान",
+          "नैदानिक मनोविज्ञान"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which of the following Psychology studies about man's thinking, memory, language, perception etc. ?",
+        "options": [
+          "Humanist Psychology",
+          "Cognitive Psychology",
+          "Abnormal Psychology",
+          "Clinical Psychology"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 21,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "निम्नलिखित में से कौन-सा व्यक्तित्व का प्रकार क्रेचमर द्वारा नहीं दिया गया है ?",
+        "options": [
+          "सुडौलकाय",
+          "कलात्मक",
+          "लंबकाय",
+          "गोलाकाय"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which of the following is not the type of personality given by Kretschmer ?",
+        "options": [
+          "Athletic",
+          "Aesthetic",
+          "Asthenic",
+          "Pyknic"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 22,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "जीन पियाजे के अनुसार नैतिक विकास अवस्था “परायत्तता अन्योन्यता” का आयु समूह क्या है ?",
+        "options": [
+          "0 से 5 वर्ष",
+          "13 से 18 वर्ष",
+          "5 से 8 वर्ष",
+          "11 से 13 वर्ष"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "What is the age group for the moral development stage \"Heteronomy Reciprocity\" given by Jean Piaget ?",
+        "options": [
+          "0 to 5 years",
+          "13 to 18 years",
+          "5 to 8 years",
+          "11 to 13 years"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 23,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "निम्नलिखित में से कौन-सा अधिगम अक्षम बालकों का लक्षण नहीं है ?",
+        "options": [
+          "प्रत्यक्षीकरण प्रभाविता",
+          "सांवेगिक अस्थिरता",
+          "अव्यवस्थित अवधान",
+          "आवेगिता"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which of the following is not the characteristic of Learning Disabled Children ?",
+        "options": [
+          "Perceptual effectiveness",
+          "Emotional instability",
+          "Disorder of attention",
+          "Impulsivity"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 24,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "गंभीर मानसिक मंदता वाले बालकों की बुद्धि लब्धि क्या होती है ?",
+        "options": [
+          "50 से 60",
+          "36 से 51",
+          "20 से 35",
+          "20 से नीचे"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "What is the I.Q. Range of severe mental retarded child ?",
+        "options": [
+          "50 to 60",
+          "36 to 51",
+          "20 to 35",
+          "below 20 Level-2/8108"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 25,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "विकास की कौन-सी अवस्था में समान लिंगियों के साथ रुचि/मित्रता विकसित होती है ?",
+        "options": [
+          "12 से 14 वर्ष",
+          "15 से 18 वर्ष",
+          "10 से 12 वर्ष",
+          "19 से 21 वर्ष"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "In which stage of development, interest/friendship develops towards same sexual groups ?",
+        "options": [
+          "12 to 14 years",
+          "15 to 18 years",
+          "10 to 12 years",
+          "19 to 21 years"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 26,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "निम्नलिखित में से कौन -सा यथार्थवादी चिन्तन का प्रकार नहीं है ?",
+        "options": [
+          "अभिसारी चिन्तन",
+          "सृजनात्मक चिन्तन",
+          "आलोचनात्मक चिन्तन",
+          "स्वलीन चिन्तन"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which of the following is not the type of Realistic thinking ?",
+        "options": [
+          "Convergent thinking",
+          "Creative thinking",
+          "Evaluative thinking",
+          "Autistic thinking"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 27,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "निम्नलिखित में से कौन-सा मनोवैज्ञानिक ‘मानवतावादी मनोविज्ञान’ का समर्थक नहीं है ?",
+        "options": [
+          "फ्रायड",
+          "मैस्लो",
+          "रोजर्स",
+          "आर्थर कौम्ब्स"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Out of the following which psychologist was not supporter of 'Humanist Psychology' ?",
+        "options": [
+          "Freud",
+          "Maslow",
+          "Rogers",
+          "Arthur Combs"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 28,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "‘संरचनावाद’ के प्रवर्तक कौन थे ?",
+        "options": [
+          "विलियम जेम्स",
+          "विलियम वेस्ट",
+          "विल्हेम वुण्ट",
+          "विल्हेम हण्ट"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who was the propounder of 'structuralism' ?",
+        "options": [
+          "William James",
+          "William West",
+          "Wilhelm Wundt",
+          "Wilhelm Hunt"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 29,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "निम्नलिखित में से कौन-सा तत्त्व ‘अभिप्रेरणा चक्र’ से संबंधित नहीं है ?",
+        "options": [
+          "आवश्यकता",
+          "अन्तर्नोद",
+          "संवेग",
+          "प्रोत्साहन"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which of the following component is not related with the 'Motivation Cycle' ?",
+        "options": [
+          "Need",
+          "Drive",
+          "Emotion",
+          "Incentive"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 30,
+      "part": "I",
+      "subject": "CHILD DEVELOPMENT AND PEDAGOGY",
+      "hindi": {
+        "question": "‘भय का संवेग’ किस मूल प्रवृत्ति से जुड़ा हुआ है ?",
+        "options": [
+          "प्रतिकर्षण",
+          "युयुत्सा",
+          "शरणागत",
+          "पलायन"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "The 'emotion of fear' associated with which basic instinct ?",
+        "options": [
+          "Repulsion",
+          "Pugnacity",
+          "Appeal",
+          "Escape Level-2/8108 P. T. O."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 31,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": {
+        "question": "किस वाक्य में संबंधसूचक अव्यय का प्रयोग हुआ है ?",
+        "options": [
+          "राधा ऊपर नाचती है।",
+          "अनिता राधा से मधुर गाती है।",
+          "राम बहुत तेज़ चल रहा था।",
+          "मोहन आजकल ज्+यादा बोलता है।"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 32,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": {
+        "question": "‘अक’ प्रत्यय युक्त पद नहीं है :",
+        "options": [
+          "विधायक",
+          "प्रेरक",
+          "निंदक",
+          "लड़ाक"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 33,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": {
+        "question": "किस विकल्प में नित्य पुंल्लिंग संज्ञा है ?",
+        "options": [
+          "खरगोश",
+          "गिलहरी",
+          "बटेर",
+          "कोयल"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 34,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": {
+        "question": "समास विग्रह की दृष्टि से अनुचित विकल्प चुनिए :",
+        "options": [
+          "मातृभक्ति ¾ माता के लिए भक्ति",
+          "वाग्वीर ¾ वाक् (वाणी) में वीर",
+          "इन्द्रियजय ¾ इन्द्रियों के लिए जय",
+          "जीवदया ¾ जीवों पर दया"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 35,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": {
+        "question": "गलत समास विग्रह चुनिए :",
+        "options": [
+          "दूर के लिए दर्शन ¾ दूरदर्शन",
+          "दूर से आगत ¾ दूरागत",
+          "पाठ के लिए शाला ¾ पाठशाला",
+          "सभा के लिए मण्डप ¾ सभामण्डप"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 36,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": {
+        "question": "नामधातु क्रिया नहीं है :",
+        "options": [
+          "लतियाना",
+          "सजाना",
+          "झुठलाना",
+          "गलियाना"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 37,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": {
+        "question": "वर्णोच्चारण की दृष्टि से बेमेल चुनिए :",
+        "options": [
+          "ओ, औ - कंठोष्ठ",
+          "व, Q ð - दन्तोष्ठ",
+          "द, ध - तालु",
+          "ठ, M - मूर्धा"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 38,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": {
+        "question": "किस विकल्प में ‘अनु’ उपसर्ग का प्रयोग नहीं हुआ है ?",
+        "options": [
+          "अनुस्वार",
+          "अनुषंग",
+          "अनुदार",
+          "अनुशास्ति स्मअमस-2ध्8108"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 39,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": {
+        "question": "वार्तनिक दृष्टि से अशुद्ध शब्द चुनिए :",
+        "options": [
+          "तिरपन",
+          "अजमाइश",
+          "अन्त्याक्षरी",
+          "छिपकली"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 40,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": {
+        "question": "अनिश्चयवाचक सर्वनाम वाला वाक्य चुनिए :",
+        "options": [
+          "मैं कुछ पु स्तकें लाया हूँ, इन्हें तुम रख लो।",
+          "दाल में कुछ काला है।",
+          "केवल वही तुम्हारी प्रशंसा कर सकता है।",
+          "वह चाहता है कि तुम सदैव आगे बढ़ो।"
+        ],
+        "needs_review": true
+      },
+      "english": null
+    },
+    {
+      "number": 41,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": {
+        "question": "‘सु’ उपसर्ग-रहित पद चुनिए :",
+        "options": [
+          "सुषुप्ति",
+          "स्वस्थ",
+          "स्वल्प",
+          "सौष्ठव"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 42,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": {
+        "question": "किस शब्द में व्यंजन सन्धि का प्रयोग हुआ है ?",
+        "options": [
+          "वागीश्वर",
+          "धातूष्मा",
+          "अधमर्ण",
+          "पूर्णोपमा"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 43,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": {
+        "question": "संधि विच्छेद की दृष्टि से असंगत चुनिए :",
+        "options": [
+          "फणि रू इन्द्र ¾ फणीन्द्र",
+          "सुधी रू इन्द्र ¾ सुधीन्द्र",
+          "अभि रू इष्ट ¾ अभीष्ट",
+          "रजनी रू ईश ¾ रजनीश"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 44,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": {
+        "question": "“टहलना स्वास्थ्य के लिए लाभकारी हैA” वाक्य में प्रयुक्त क्रिया है :",
+        "options": [
+          "प्रेरणार्थक क्रिया",
+          "संयुक्त क्रिया",
+          "रंजक क्रिया",
+          "क्रियार्थक संज्ञा"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 45,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": {
+        "question": "प्रत्यय की दृष्टि से असंगत विकल्प चुनिए :",
+        "options": [
+          "हथ रू औड़ी ¾ हथौड़ी",
+          "अणु रू इक ¾ आणविक",
+          "साँप रू ओला ¾ सँपोला",
+          "भाँग रू एड़ी ¾ भँगेड़ी स्मअमस-2ध्8108 च्. ज्. व्. ख् अंग्रेजी ध् ENGLISH ,"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 46,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": null,
+      "english": {
+        "question": "Choose the part of the sentence which is incorrect : His new film is really worth a b c to be seen. d",
+        "options": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "needs_review": true
+      }
+    },
+    {
+      "number": 47,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": null,
+      "english": {
+        "question": "Select the appropriate modal for the expression given : When .. we expect you ? (possibility)",
+        "options": [
+          "may",
+          "will",
+          "have to",
+          "dare"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 48,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": null,
+      "english": {
+        "question": "Select the correct option (phrasal verb) for the underlined word : Most of the patients respect Dr. John for his kindness.",
+        "options": [
+          "pay back",
+          "zest for",
+          "make over",
+          "look up to"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 49,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": null,
+      "english": {
+        "question": "Choose the correct meaning of the underlined words : The baby monkeys ran every which way .",
+        "options": [
+          "up",
+          "straight",
+          "in different directions",
+          "down"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 50,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": null,
+      "english": {
+        "question": "Choose the correct tense form : Nanny died last week. She ... from cancer for some time. (suffer)",
+        "options": [
+          "suffering",
+          "is suffering",
+          "had been suffering",
+          "suffers"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 51,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": null,
+      "english": {
+        "question": "Select the appropriate modal for the expression given : If you do that again you .. be punished. (threat)",
+        "options": [
+          "may",
+          "shall",
+          "can",
+          "ought"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 52,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": null,
+      "english": {
+        "question": "Choose the correct option for the following : An instrument for detecting earthquakes is :",
+        "options": [
+          "A Fathometer",
+          "Lithoscope",
+          "A Seismograph",
+          "Cardiograph Level-2/8108"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 53,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": null,
+      "english": {
+        "question": "Choose the correct meaning of the underlined words : It's a pity you don’t like football. But each to their own .",
+        "options": [
+          "everyone has different opinions",
+          "everyone has similar opinions",
+          "each and all are same",
+          "each one likes football"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 54,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": null,
+      "english": {
+        "question": "Choose the correct option to fill the blank : Immediately after the operation he could see nothing ... vague shadows.",
+        "options": [
+          "as long as",
+          "however",
+          "but",
+          "notwithstanding"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 55,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": null,
+      "english": {
+        "question": "Select the correct option (phrasal verb) for the underlined word : I don't know how we are going to cope with the cold during winters.",
+        "options": [
+          "make up for",
+          "put up with",
+          "put down",
+          "set up"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 56,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": null,
+      "english": {
+        "question": "Select appropriate preposition to fill in the blank : They walked ........... the footpath until they came to a bridge.",
+        "options": [
+          "into",
+          "since",
+          "along",
+          "in"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 57,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": null,
+      "english": {
+        "question": "Choose the correct tense form : My car .. for the third time since I got it. (break down)",
+        "options": [
+          "break down",
+          "has broken down",
+          "was broke down",
+          "has broken"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 58,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": null,
+      "english": {
+        "question": "Choose the part of the sentence which is incorrect : James is busy to prepare a b c tonight's dinner. d",
+        "options": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "needs_review": true
+      }
+    },
+    {
+      "number": 59,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": null,
+      "english": {
+        "question": "Choose the correct option to fill the blank : The room was empty ....... for a chair in the corner.",
+        "options": [
+          "except",
+          "and",
+          "between",
+          "behind"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 60,
+      "part": "II",
+      "subject": "LANGUAGES (HINDI & ENGLISH)",
+      "hindi": null,
+      "english": {
+        "question": "Select appropriate preposition to fill in the blank : The programme was broadcasted .. the world.",
+        "options": [
+          "in",
+          "off",
+          "onto",
+          "across Level-2/8108 P. T. O."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 61,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "पाँच व्यक्तियों P, Q, R, S और T में, T, R और S से छोटा है। Q, T जितना लम्बा नहीं है, लेकिन एक व्यक्ति से लम्बा है। R एक व्यक्ति से छोटा है। इनमें से कौन सबसे लम्बा है ?",
+        "options": [
+          "R",
+          "Q",
+          "S",
+          "P"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Among five persons P, Q, R, S and T, T is shorter than R and S. Q is not as tall as T but taller than one person. R is shorter than one person. Who among them is the tallest ?",
+        "options": [
+          "R",
+          "Q",
+          "S",
+          "P"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 62,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "तीन संख्याएँ 2 : 3 : 4 के अनुपात में हैं। उनके घनों का योग 33957 हो, तो संख्याएँ हैं :",
+        "options": [
+          "14, 21, 28",
+          "12, 18, 24",
+          "8, 12, 16",
+          "4, 6, 8"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Three numbers are in the ratio 2 : 3 : 4. The sum of their cubes is 33957, then the numbers are :",
+        "options": [
+          "14, 21, 28",
+          "12, 18, 24",
+          "8, 12, 16",
+          "4, 6, 8"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 63,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "A, X का पिता है(B, Y की माता है। X और Z की बहन Y है। निम्न में से कौन-सा कथन आवश्यक रूप से सत्य नहीं है ?",
+        "options": [
+          "B, Z की माता है।",
+          "X, Z की बहन है।",
+          "B, A की पत्नी है।",
+          "Y, A का पुत्र है।"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "A is father of X; B is mother of Y. The sister of X and Z is Y. Which of the following statement is necessarily not true ?",
+        "options": [
+          "B is the mother of Z.",
+          "X is the sister of Z.",
+          "B is the wife of A.",
+          "Y is the son of A."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 64,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "एक व्यक्ति पूर्व की ओर 1 किमी चलता है, फिर वह दक्षिण दिशा में मुड़कर 5 किमी चलता है। फिर वह पूर्व दिशा में मुड़कर 2 किमी चलता है, उसके बाद वह उत्तर दिशा में मुड़कर 9 किमी चलता है। अब वह प्रारम्भिक बिन्दु से कितनी दूर खड़ा है ?",
+        "options": [
+          "4 किमी",
+          "5 किमी",
+          "7 किमी",
+          "9 किमी"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "A person walks 1 km towards East and then he turns to South and walks 5 km. Again he turns to East and walks 2 km, after this he turns to North and walks 9 km. Now, how far is he from his starting point ?",
+        "options": [
+          "4 km",
+          "5 km",
+          "7 km",
+          "9 km Level-2/8108"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 65,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "निम्न वर्ण श्रेणी में अगला पद ज्ञात कीजिए : DHL, PTX, BFJ, .....",
+        "options": [
+          "CGK",
+          "KOS",
+          "NRV",
+          "OVZ"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Find the next term of the following letter series : DHL, PTX, BFJ, .....",
+        "options": [
+          "CGK",
+          "KOS",
+          "NRV",
+          "OVZ"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 66,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "12 पुरुष एक कार्य को पूर्ण करने में 18 दिन लेते हैं जबकि 12 स्त्रियाँ उसी कार्य के 4 3 भाग को 18 दिन में पूर्ण करती हैं। उसी कार्य को 10 पुरुष तथा 8 स्त्रियाँ साथ-साथ कार्य करते हुए कितने दिनों में पूर्ण करेंगे ?",
+        "options": [
+          "6",
+          "7 21",
+          "13 21",
+          "14"
+        ],
+        "needs_review": true
+      },
+      "english": {
+        "question": "12 men take 18 days to complete a job whereas 12 women in 18 days can complete 43 part of the same job. How many days will 10 men and 8 women together take to complete the same job ?",
+        "options": [
+          "6",
+          "7 21",
+          "13 21",
+          "14"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 67,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "एक गोले की त्रिज्या के दुगुनी होने पर उसके आयतन में कितने प्रतिशत वृद्धि होगी ?",
+        "options": [
+          "200%",
+          "450%",
+          "550%",
+          "700%"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "The radius of a sphere is doubled. What percent of its volume is increased ?",
+        "options": [
+          "200%",
+          "450%",
+          "550%",
+          "700%"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 68,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "एक व्यापारी एक वस्तु कोृ 24 में बेचता है तथा वस्तु के मूल्य के बराबर प्रतिशत लाभ कमाता है, तो वस्तु का लागत मूल्य है :",
+        "options": [
+          "` 15",
+          "` 17",
+          "` 18",
+          "` 20"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "A dealer sells an article for ` 24 and gains as much percent as the price of the article, then the cost price of the article is :",
+        "options": [
+          "` 15",
+          "` 17",
+          "` 18",
+          "` 20"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 69,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "15 व्यक्तियों के एक समूह में, 7 हिन्दी पढ़ते हैं, 8 अंग्रेजी पढ़ते हैं और 3 कोई भी भाषा नहीं पढ़ते हैं। कितने व्यक्ति हिन्दी और अंग्रेजी दोनाें पढ़ते हैं ?",
+        "options": [
+          "0",
+          "3",
+          "4",
+          "5"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "In a group of 15 people, 7 read Hindi, 8 read English and 3 read none of these language. How many people read Hindi and English both ?",
+        "options": [
+          "0",
+          "3",
+          "4",
+          "5 Level-2/8108 P. T. O."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 70,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "यदि च तथाु परिमेय संख्याएँ हैं तथा ए 5 53 53ुच +त्र − + तो च तथाु के मान हैं :",
+        "options": [
+          "23;72 == qp",
+          "72;27 == qp",
+          "23;27 == qp",
+          "27;27 == qp"
+        ],
+        "needs_review": true
+      },
+      "english": {
+        "question": "If p and q are rational numbers and , 5 53 53 qp += − + then value of p and q are :",
+        "options": [
+          "23;72 == qp",
+          "72;27 == qp",
+          "23;27 == qp",
+          "27;27 == qp"
+        ],
+        "needs_review": true
+      }
+    },
+    {
+      "number": 71,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "यदि एक निश्चित राशि का 3% प्रतिवर्ष ब्याज दर से दो वर्षों का चक्रवृद्धि ब्याजृ 101.50 हो, तो उसी राशि का समान समय के लिए सरल ब्याज कितना होगा ?",
+        "options": [
+          "` 50",
+          "` 100",
+          "` 125",
+          "` 147"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "If the compound interest on a certain sum for two years at 3% p.a. be ` 101.50, then what would be the simple interest on the same sum for same period ?",
+        "options": [
+          "` 50",
+          "` 100",
+          "` 125",
+          "` 147"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 72,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "निम्न वर्ण श्रेणी में लुप्त पद ज्ञात कीजिए : A, CD, GHI, ? ए UVWXY",
+        "options": [
+          "LMNO",
+          "MNO",
+          "MNOP",
+          "NOPQ"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Find the missing term of the following letter series : A, CD, GHI, ? , UVWXY",
+        "options": [
+          "LMNO",
+          "MNO",
+          "MNOP",
+          "NOPQ"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 73,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "एक चतुर्भुज का एक कोण 108 ° तथा शेष तीनों कोण बराबर हैं। तीन बराबर कोणों में प्रत्येक का मान ज्ञात कीजिए :",
+        "options": [
+          "63 °",
+          "74 °",
+          "84 °",
+          "96 °"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "One angle of a quadrilateral is 108 ° and the remaining three angles are equal. Find each of the three equal angles :",
+        "options": [
+          "63 °",
+          "74 °",
+          "84 °",
+          "96 °"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 74,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "अमित, प्रकाश के पश्चिम में है और सुमित के उत्तर में है। तरुण, सुमित के पूर्व की ओर है। तरुण, अमित के संदर्भ से किस दिशा में है ?",
+        "options": [
+          "उत्तर -पश्चिम",
+          "दक्षिण",
+          "दक्षिण-पूर्व",
+          "उत्तर"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Amit is west to Prakash and North to Sumit. Tarun is in East of Sumit. Tarun is in which direction with reference to Amit ?",
+        "options": [
+          "North-West",
+          "South",
+          "South-East",
+          "North Level-2/8108"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 75,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "यदि DRIVER त्र 12, PEDESTRIAN त्र 20, ACCIDENT त्र 16, तो CAR त्र ?",
+        "options": [
+          "3",
+          "6",
+          "8",
+          "16"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "If DRIVER = 12, PEDESTRIAN = 20, ACCIDENT = 16, then CAR = ?",
+        "options": [
+          "3",
+          "6",
+          "8",
+          "16"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 76,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "निम्न श्रेणी में गलत संख्या ज्ञात कीजिए : 69, 55, 26, 13, 5",
+        "options": [
+          "5",
+          "13",
+          "26",
+          "55"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Find the wrong number in the following series : 69, 55, 26, 13, 5",
+        "options": [
+          "5",
+          "13",
+          "26",
+          "55"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 77,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "यदि 2 ग त्र 4 ल त्र 8्र तथा ए 4414121 त्र++्रलग तो ग का मान है :",
+        "options": [
+          "16 7",
+          "17 7",
+          "19 7",
+          "23 7"
+        ],
+        "needs_review": true
+      },
+      "english": {
+        "question": "If 2x = 4y = 8z and , 4414121 =++ zyx then the value of x is :",
+        "options": [
+          "16 7",
+          "17 7",
+          "19 7",
+          "23 7"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 78,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "80 किमी यात्रा में एक रेलगाड़ी प्रथम 60 किमी, 40 किमी प्रति घंटा तथा शेष दूरी 20 किमी प्रति घंटा की गति से चलती है। सम्पूर्ण यात्रा की औसत चाल है :",
+        "options": [
+          "24 किमी प्रति घंटा",
+          "30 किमी प्रति घंटा",
+          "32 किमी प्रति घंटा",
+          "36 किमी प्रति घंटा"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "In a journey of 80 kms a train covers the first 60 kms at 40 km/hr. and the remaining distance at 20 km/hr. The average speed for the whole journey is :",
+        "options": [
+          "24 km/hr.",
+          "30 km/hr.",
+          "32 km/hr.",
+          "36 km/hr."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 79,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "30 मी लम्बे तरणताल के एक सिरे पर पानी की गहराई 0.80 मी तथा दूसरे सिरे पर 2.4 मी है। तरणताल की लम्बाई के अनुदिश ऊर्ध्वाधर काट परिच्छेद का क्षेत्रफल है :",
+        "options": [
+          "48 मी 2",
+          "72 मी 2",
+          "156 मी 2",
+          "192 मी 2"
+        ],
+        "needs_review": true
+      },
+      "english": {
+        "question": "A swimming pool, 30 m long has a depth of water 0.80 m at one end and 2.4 m at the other end. The area of the vertical cross-section of the pool along the length is :",
+        "options": [
+          "48 m 2",
+          "72 m 2",
+          "156 m 2",
+          "192 m 2"
+        ],
+        "needs_review": true
+      }
+    },
+    {
+      "number": 80,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "एक पंक्ति में अनिल बायें छोर से 16 वें स्थान पर खड़ा है। विकास दायें छोर से 18 वें स्थान पर है। गोपाल अनिल से दायीं ओर 11 वें स्थान पर है, और विकास से दायीं छोर की ओर तीसरे स्थान पर है। इस पंक्ति में कितने व्यक्ति खड़े हुए हैं ?",
+        "options": [
+          "41",
+          "42",
+          "48",
+          "49"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Anil is standing at 16th position from the left end in a row. Vikas is at 18th position from the right end. Gopal is 11th from Anil towards the right and 3rd from Vikas towards the right end. How many persons are standing in this row ?",
+        "options": [
+          "41",
+          "42",
+          "48",
+          "49 Level-2/8108 P. T. O."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 81,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "निम्नलिखित में से हाफेड (HAFEDद्ध के बारे में कौन-सा सही है ?\n(i) यह कृषि उत्पादाें का संग्रह करता है।\n(ii) यह कृषि उत्पादाें का विपणन करता है।\n(iii) यह कृषि आदानों की पूर्ति करता है।\nसही कूट का चयन कीजिए :",
+        "options": [
+          "(i) और (ii)",
+          "केवल (i)",
+          "(i) और (iii)",
+          "(i), (ii) और (iii)"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which of the following are true about the functions of HAFED ?\n(i) It procures agriculture products.\n(ii) It markets agriculture products.\n(iii) It supplies agriculture inputs.\nChoose the correct code :",
+        "options": [
+          "(i) and (ii)",
+          "only (i)",
+          "(i) and (iii)",
+          "(i), (ii) and (iii)"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 82,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "हरियाणा में कहाँ ‘नगर-वन’ विकसित किया जा रहा है ?",
+        "options": [
+          "मुरथल",
+          "सोहना",
+          "यमुनानगर",
+          "हाँसी"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Where in Haryana 'City-forest' is being developed ?",
+        "options": [
+          "Murthal",
+          "Sohna",
+          "Yamunanagar",
+          "Hansi"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 83,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "‘एयर शटल सेवा’ की शुरुआत हरियाणा के किस शहर में की गई है ?",
+        "options": [
+          "हिसार",
+          "करनाल",
+          "रोहतक",
+          "अम्बाला"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "'Air Shuttle Service' has been started from which city of Haryana ?",
+        "options": [
+          "Hisar",
+          "Karnal",
+          "Rohtak",
+          "Ambala"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 84,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "‘हरियाणा साहित्य अकादमी’ के अध्यक्ष हैं :",
+        "options": [
+          "डॉ० कुमुद बंसल",
+          "श्री मनोहर लाल",
+          "डॉ० अशोक बत्रा",
+          "श्री राणा ओबराय"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "The President of 'Haryana Sahitya Academy' is :",
+        "options": [
+          "Dr. Kumud Bansal",
+          "Sh. Manohar Lal",
+          "Dr. Ashok Batra",
+          "Sh. Rana Oberoi"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 85,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "मिन्टी अग्रवाल के बारे में निम्नांकित कथनों पर विचार कीजिए : (अ) हरियाणा की मूल निवासी मिन्टी अग्रवाल भारतीय वायु सेना में स्क्वाड्रन लीडर हैं। (ब) वह युद्ध सेवा मेडल प्राप्त करने वाली पहली महिला हैं। सही उत्तर चुने :",
+        "options": [
+          "कथन (अ) सही है",
+          "कथन (ब) सही है",
+          "(अ) और (ब) दोनों गलत हैं",
+          "(अ) और (ब) दोनों सही हैं"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Consider the following statements about Minty Agarwal :\n(a) Minty Agarwal, a native of Haryana, is a Squadron Leader in Indian Air Force.\n(b) She is the first woman, who received Yudha Seva Medal.\nChoose the correct answer :",
+        "options": [
+          "Statement (a) is true",
+          "Statement (b) is true",
+          "Both (a) and (b) are false",
+          "Both (a) and (b) are true Level-2/8108"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 86,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "प्राचीन भवानी अंबा माता मन्दिर अवस्थित है :",
+        "options": [
+          "जींद में",
+          "अम्बाला में",
+          "सोनीपत में",
+          "कुरुक्षेत्र में"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Ancient Bhawani Amba Mata temple is situated in :",
+        "options": [
+          "Jind",
+          "Ambala",
+          "Sonipat",
+          "Kurukshetra"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 87,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "जनवरी 2020 में, अधोलि खित में से कौन-सी नगरपालिका को नगर परिषद के स्तर पर क्रमोन्नत किया गया ?",
+        "options": [
+          "रनिया",
+          "झज्जर",
+          "बेरी",
+          "सिरसी"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "In January 2020, which of the following Nagar Palika was raised to the status of Nagar Parishad (Municipal Council) ?",
+        "options": [
+          "Rania",
+          "Jhajjar",
+          "Beri",
+          "Sirsi"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 88,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "1857 के विद्रोह के समय झज्जर का नवाब कौन था ?",
+        "options": [
+          "अब्दुर्रहमान खाँ",
+          "नवाब शमसुद्दीन",
+          "सदरुद्दीन",
+          "बिसारत अली"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who was the Nawab of Jhajjar during the uprising of 1857 ?",
+        "options": [
+          "Abd-ur Rahman Khan",
+          "Nawab Shamsuddin",
+          "Sadruddin",
+          "Bisarat Ali"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 89,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "अशोक के टोपरा अभिलेख का मूल प्राप्ति स्थान अवस्थित है :",
+        "options": [
+          "अम्बाला जिले में",
+          "यमुनानगर जिले में",
+          "कुरुक्षेत्र जिले में",
+          "कैथल जिले में"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "The original founding place of Topara Inscription of Ashoka is located in :",
+        "options": [
+          "Ambala district",
+          "Yamunanagar district",
+          "Kurukshetra district",
+          "Kaithal district"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 90,
+      "part": "III",
+      "subject": "GENERAL STUDIES",
+      "hindi": {
+        "question": "महेन्द्रगढ़ जिले से बहने वाली नदियों को पहचानिये :\n(i) अंबुमति (ii) दोहन\n(iii) कसावटी (iv) इन्दौरी\nसही कूट का चयन कीजिए :",
+        "options": [
+          "(i) और (iii)",
+          "(ii) और (iii)",
+          "(i), (iii) और (iv)",
+          "(i), (ii), (iii) और (iv)"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Identify the rivers, which flows from Mahendragarh district :\n(i) Ambumati (ii) Dohan\n(iii) Kasavati (iv) Indori\nChoose the correct code :",
+        "options": [
+          "(i) and (iii)",
+          "(ii) and (iii)",
+          "(i), (iii) and (iv)",
+          "(i), (ii), (iii) and (iv) Level-2/8108 P. T. O."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 91,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "ठीक अनुपात, नाप तथा बनावट को कहते हैं :",
+        "options": [
+          "रूपभेद",
+          "प्रमाण",
+          "भाव",
+          "लावण्य योजना"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "A correct proportion, measure and structure of forms is called :",
+        "options": [
+          "Roopbheda",
+          "Pramana",
+          "Bhav",
+          "Lavanya yojna"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 92,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "किन्हीं दो प्रधान रंगतों को मिलाने से जो रंग प्राप्त होता है, वह कहलाता है :",
+        "options": [
+          "समीपवर्ती वर्ण",
+          "एकाकी वर्ण",
+          "मुख्य वर्ण",
+          "द्वितीया वर्ण"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Colour obtained by mixing two primary colours is called :",
+        "options": [
+          "Analogous",
+          "Monochrome",
+          "Primary colour",
+          "Secondary colour"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 93,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "यह महाभारत का फारसी रूपान्तरण है :",
+        "options": [
+          "तूतीनामा",
+          "जफरनामा",
+          "चंगेजनामा",
+          "रज्+मनामा"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "It is a Persian translation of Mahabharata :",
+        "options": [
+          "Tutinama",
+          "Jafarnamah",
+          "Changeznamaha",
+          "Razmnama"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 94,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "किस शैली के तीन प्रमुख केन्द्र हैं - बंगाल, बिहार और नेपाल ?",
+        "options": [
+          "जैन शैली",
+          "पाल शैली",
+          "गुजरात शैली",
+          "अपभ्रंश शैली"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Bengal, Bihar and Nepal are three main centres of which style ?",
+        "options": [
+          "Jain style",
+          "Pal style",
+          "Gujarat style",
+          "Apbhransh style Level-2/8108"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 95,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "केवल श्वेत तथा श्याम वर्ण का ही प्रयोग किया जाता है, कहलाता है :",
+        "options": [
+          "वर्ण शून्यता",
+          "एकवर्णीय",
+          "बहुवर्णीय नियोजन",
+          "समीपस्थ वर्ण संगति"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Only white and black colour is used is called :",
+        "options": [
+          "Achromatic",
+          "Monochromatic",
+          "Polychromatic",
+          "Analogous"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 96,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "तेजपाल और विमलशाही (वस्तुपाल) मंदिर स्थित है :",
+        "options": [
+          "अजमेर",
+          "उदयपुर",
+          "माउन्ट आबू",
+          "जोधपुर"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "The Tejpal and Vimalshai (Vastupal) temples are situated in :",
+        "options": [
+          "Ajmer",
+          "Udaipur",
+          "Mount Abu",
+          "Jodhpur"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 97,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "जयपुर स्कूल में किसके काल में 50 से भी अधिक कलाकार सूरतखाने में नियुक्त थे ?",
+        "options": [
+          "सवाई जयसिंह",
+          "सवाई पृथ्वीसिंह",
+          "सवाई माधोसिंह",
+          "सवाई प्रतापसिंह"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "In Jaipur school more than 50 artists were employed in Suratkhana during the period of :",
+        "options": [
+          "Sawai Jai Singh",
+          "Sawai Prithvi Singh",
+          "Sawai Madho Singh",
+          "Sawai Pratap Singh"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 98,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "दीवार के प्लास्टर को सूख जाने के उपरान्त चित्रण करने को कहते हैं :",
+        "options": [
+          "फ्रेस्को ब्यूनो",
+          "फ्रेस्को सेक्को",
+          "म्यूरल",
+          "वॉल पेंटिंग"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Painting done after the wall plaster dries is known as :",
+        "options": [
+          "Fresco Buono",
+          "Fresco Secco",
+          "Mural",
+          "Wall Painting"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 99,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "चित्र भूमि को कितने ही रूपों में विभक्त किया जा सकता है, यह संभव है :",
+        "options": [
+          "कर्ण पद्धति",
+          "सम विभक्ति",
+          "आकार में विभिन्नता",
+          "स्वर्णिम विभाजन सिद्धान्त"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "The painting space can be divided into many forms, it is only possible with :",
+        "options": [
+          "Diagonal method",
+          "Formal division",
+          "Variation in size",
+          "Principle of golden section Level-2/8108 P. T. O."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 100,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "रूप जो शक्ति, स्थायित्व तथा एकता दर्शाता है, वह है :",
+        "options": [
+          "आयताकार",
+          "त्रिभुजाकार",
+          "अण्डाकार",
+          "वृत्ताकार"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Forms which depict strength, stability and unity is :",
+        "options": [
+          "Rectangular",
+          "Triangular",
+          "Oval",
+          "Circular"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 101,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "‘चम्बा रुमाल’ सम्बन्धित है :",
+        "options": [
+          "चित्रकला",
+          "परम्परा",
+          "क्राफ्ट",
+          "सुन्दरता"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "'Chamba Handkerchief' belongs to :",
+        "options": [
+          "Painting",
+          "Tradition",
+          "Craft",
+          "Beauty"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 102,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "जो रंग शीतलता, राजस्व, सत्यता, आनन्द, निराशा और दूरी दर्शाता है :",
+        "options": [
+          "हरा रंग",
+          "नीला रंग",
+          "पीला रंग",
+          "सफेद रंग"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Colour which depict Coolness, Royality, Truth, Pleasure, Despair and Distance is :",
+        "options": [
+          "Green colour",
+          "Blue colour",
+          "Yellow colour",
+          "White colour"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 103,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "किसी भी वस्तु के धरातल का गुण है :",
+        "options": [
+          "अनुकृत पोत",
+          "पोत",
+          "प्राप्त पोत",
+          "सृजित पोत"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "It is the character of the surface :",
+        "options": [
+          "Copied Texture",
+          "Texture",
+          "Found Texture",
+          "Created Texture"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 104,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "मरता हुआ भैंसा या घायल भैंसा चित्र प्राप्त हुआ है :",
+        "options": [
+          "मिर्जापुर से",
+          "सिंघनपुर से",
+          "होशंगाबाद से",
+          "भीमबेटका से"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Dying Buffalo or Injured Buffalo painting is found from :",
+        "options": [
+          "Mirzapur",
+          "Singhanpur",
+          "Hoshangabad",
+          "Bhimbetka Level-2/8108"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 105,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "कांच, पत्थर इत्यादि के रंगीन टुकड़ों को चिपकाकर बनाया चित्र कहलाता है :",
+        "options": [
+          "म्यूरल चित्र",
+          "भित्ति चित्र",
+          "मोजेक",
+          "पैटर्न"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Painting created by sticking coloured pieces of glass, stone etc., is called :",
+        "options": [
+          "Mural painting",
+          "Wall painting",
+          "Mosaic",
+          "Pattern"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 106,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "खजुराहो के मंदिरों में सबसे बड़ा, ऊँचा और कलात्मक मंदिर :",
+        "options": [
+          "देवी जगदम्बा मंदिर",
+          "कंदरिया महादेव मंदिर",
+          "लक्ष्मण मंदिर",
+          "चतुर्भुज मंदिर"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "The biggest, tallest and artistic temple of Khajuraho :",
+        "options": [
+          "Devi Jagdamba Temple",
+          "Kandariya Mahadev Temple",
+          "Lakshmana Temple",
+          "Chaturbhuj Temple"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 107,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "कोटा में, राजा उम्मेद सिंह के काल में कि स प्रकार के चित्र बहुतायत में बने ?",
+        "options": [
+          "पशु और पक्षी",
+          "मानवाकृतियाँ",
+          "शिकार",
+          "प्रकृति चित्र"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "In Kota during the period of Raja Ummed Singh which type of paintings were made in abundance ?",
+        "options": [
+          "Animals and Birds",
+          "Human Figures",
+          "Hunting",
+          "Nature paintings"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 108,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "नृत्यांगनाओं एवं पासवानों के चित्र बड़ी मात्रा में चित्रित हुए, कहाँ ?",
+        "options": [
+          "हैदराबाद",
+          "अहमदनगर",
+          "गोलकोंडा",
+          "बीजापुर"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Where were painting of Dancers and Paswans painted in large number ?",
+        "options": [
+          "Hyderabad",
+          "Ahmednagar",
+          "Golconda",
+          "Bijapur"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 109,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "शाल ओढ़े व छोटी दाढ़ी लिये योगी संबंधित है :",
+        "options": [
+          "रोपड़",
+          "लोथल",
+          "मोहनजोदड़ो",
+          "हड़प्पा"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "A priest draped in shawl with short beard belongs to :",
+        "options": [
+          "Ropar",
+          "Lothal",
+          "Mohenjodaro",
+          "Harappa Level-2/8108 P. T. O."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 110,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "साँची के कितने तोरण द्वार हैं :",
+        "options": [
+          "दो",
+          "चार",
+          "छः",
+          "शून्य"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Number of Monumental gateways in Sanchi :",
+        "options": [
+          "Two",
+          "Four",
+          "Six",
+          "Nil"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 111,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "रंगत के हल्केपन तथा गहरेपन का द्योतक है :",
+        "options": [
+          "क्रम स्थापना",
+          "विलोम पद्धति",
+          "विभाजन पद्धति",
+          "तान"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which denotes lightness and darkness of a hue :",
+        "options": [
+          "Gradation",
+          "Interchange",
+          "Distribution",
+          "Tone"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 112,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "स्थिर बिन्दु को दृष्टि से मिलाने वाली रेखा को कहते हैं :",
+        "options": [
+          "स्थिर बिन्दु",
+          "दृष्टि बिन्दु",
+          "क्षितिज रेखा",
+          "दृष्टि रेखा"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "The station point joining the vision line is called :",
+        "options": [
+          "Station point",
+          "Point of sight",
+          "Horizon line",
+          "Line of vision"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 113,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "काष्ठ के साथ ही पत्थर और ईंटों का अधिकाधिक प्रयोग हुआ :",
+        "options": [
+          "गुप्त काल",
+          "मौर्यकाल",
+          "शुंग -सातवाहन काल",
+          "कुषाण काल"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Along with wood, stone and brick were extensively used during :",
+        "options": [
+          "Gupta period",
+          "Maurya period",
+          "Sung-Satvahan period",
+          "Kushan period"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 114,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "अमरावती स्तूप को प्रकाश में लाने का श्रेय है :",
+        "options": [
+          "सर जॉन मार्शल",
+          "मेजर कौल",
+          "ए० घोष",
+          "कर्नल मैकन्जी"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "The Amravati stupa was brought to light by :",
+        "options": [
+          "Sir John Marshal",
+          "Major Kaul",
+          "A. Ghosh",
+          "Colonel Mekenji Level-2/8108"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 115,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "चामरधारिणी यक्षी संबंधित है :",
+        "options": [
+          "विदिशा",
+          "दीदारगंज",
+          "बेसनगर",
+          "मथुरा"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Chamer dharini yakshi belongs to :",
+        "options": [
+          "Vidisha",
+          "Didarganj",
+          "Besnagar",
+          "Mathura"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 116,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "स्कूल जिसे बुद्ध और बौधिसत्व प्रतिमाओं में विशेषता हासिल थी :",
+        "options": [
+          "पाल",
+          "गांधार",
+          "उड़ीसा",
+          "मथुरा"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "The school specialized in Buddha and Bodhisattva images :",
+        "options": [
+          "Pal",
+          "Gandhar",
+          "Orissa",
+          "Mathura"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 117,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "‘बुद्ध धर्मचक्र प्रवर्तन मुद्रा में’ संबंधित है :",
+        "options": [
+          "साँची",
+          "भरहुत",
+          "सारनाथ",
+          "गांधार"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "'Buddha in Dharmachakra Pravartan Mudra' belongs to :",
+        "options": [
+          "Sanchi",
+          "Bharhut",
+          "Sarnath",
+          "Gandhar"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 118,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "गुफा मंदिर बौद्ध, जैन और हिन्दु धर्मों को समर्पित है :",
+        "options": [
+          "अर्थुना मंदिर",
+          "एलोरा मंदिर",
+          "मीनाक्षी मंदिर",
+          "लिंगराज मंदिर"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Cave temples are dedicated to Baudha, Jain and Hindu religion :",
+        "options": [
+          "Arthuna Temple",
+          "Ellora Temple",
+          "Meenakshi Temple",
+          "Lingraj Temple"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 119,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "उदयपुर, देवगढ़ और नाथद्वारा उपशैलियाँ हैं :",
+        "options": [
+          "हाड़ौति की",
+          "ढूंढार की",
+          "मेवाड़ की",
+          "मारवाड़ की"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Udaipur, Devgarh and Nathdwara are substyles of :",
+        "options": [
+          "Hadoti",
+          "Dhundhar",
+          "Mewar",
+          "Marwar Level-2/8108 P. T. O."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 120,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "स्तूप के अवशेषों को स्थानान्तरित कर दीर्घा में पुनः निर्माण किया गया :",
+        "options": [
+          "मद्रास संग्रहालय",
+          "राष्ट्रीय संग्रहालय, नई दिल्ली",
+          "पटना संग्रहालय",
+          "भारतीय संग्रहालय, कोलकाता"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "The remains of the stupa were removed and re-erected in the galleries of :",
+        "options": [
+          "Madras Museum",
+          "National Museum, New Delhi",
+          "Patna Museum",
+          "Indian Museum, Kolkata"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 121,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "‘वन्डर ऑफ ऐज’ - ‘नादिर -उज -ज़मां’ की उपाधि जहाँगीर ने दी थी :",
+        "options": [
+          "बिशनदास को",
+          "फारुख बेग को",
+          "आका रिज़ा को",
+          "अबुल हसन को"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "'Wonder of Age' – 'Nadir-uz-zaman' was the title given by Jehangir to :",
+        "options": [
+          "Bishandas",
+          "Farrukh Beg",
+          "Aqa Riza",
+          "Abul Hasan"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 122,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "राजस्थानी कलाकार जिसने जल रंग को तैल रंग की तरह प्रयोग किया :",
+        "options": [
+          "भूरसिंह शेखावत",
+          "राम गोपाल विजयवर्गीय",
+          "गोवर्धन लाल जोशी",
+          "कृपाल सिंह शेखावत"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Rajasthani artist who used water colours as oil colours :",
+        "options": [
+          "Bhoor Singh Shekhawat",
+          "Ram Gopal Vijayvargiya",
+          "Goverdhan Lal Joshi",
+          "Kripal Singh Shekhawat"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 123,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "राजस्थान का कलाकार वर्तमान तक जल रंग में दृश्य चित्र चित्रित कर रहा है :",
+        "options": [
+          "परमानन्द चोयल",
+          "सुरेश शर्मा",
+          "राम जैसवाल",
+          "मोहन शर्मा"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Uptill today the Rajasthani artist has been painting landscapes in water colour :",
+        "options": [
+          "Parmanand Choyal",
+          "Suresh Sharma",
+          "Ram Jaiswal",
+          "Mohan Sharma"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 124,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "किसके काल में ‘दास्तान-ए-अमीरहम्जा’ (हम्जानामा) चित्रित हुआ ?",
+        "options": [
+          "औरंगजेब",
+          "बाबर",
+          "जहाँगीर",
+          "अकबर"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "In whose period 'Dastaan-e-Amir Hamza' (Hamzanama) was painted ?",
+        "options": [
+          "Aurangzeb",
+          "Babur",
+          "Jehangir",
+          "Akbar Level-2/8108"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 125,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "सिगिरिया गुफाएँ स्थित हैं :",
+        "options": [
+          "पाकिस्तान में",
+          "बंग्लादेश में",
+          "भारत में",
+          "श्रीलंका में"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Sigiriya Caves are situated in :",
+        "options": [
+          "Pakistan",
+          "Bangladesh",
+          "India",
+          "Sri Lanka"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 126,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "वास्तुकला, चित्रकला और मूर्तिकला का उत्तम संगम है :",
+        "options": [
+          "ऐलोरा",
+          "एलीफेन्टा",
+          "बाघ",
+          "सिगिरिया"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "It is a best confluence of Architecture, Painting and Sculpture :",
+        "options": [
+          "Ellora",
+          "Elephanta",
+          "Bagh",
+          "Sigiriya"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 127,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "जल रंग की पतली, पारदर्शक तह कागज पर लगाकर चित्रण करना कहलाता है :",
+        "options": [
+          "टेम्परा पेंटिंग",
+          "शुद्ध रंग पेंटिंग",
+          "पोस्टर पेंटिंग",
+          "वॉश पेंटिंग"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "To paint on paper with thin transparent layer of water colour is known as :",
+        "options": [
+          "Tempera painting",
+          "Pure colour painting",
+          "Poster painting",
+          "Wash painting"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 128,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "रेखायें जो उत्तेजना, शक्ति और गति दर्शाती है :",
+        "options": [
+          "चक्राकार रेखाएँ",
+          "कर्णवत रेखाएँ",
+          "सीधी पड़ी हुई रेखाएँ",
+          "कोणीय रेखाएँ"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Lines which depicts Excitement, Power and Motion :",
+        "options": [
+          "Spiral lines",
+          "Diagonal lines",
+          "Horizontal lines",
+          "Angles lines"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 129,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "सन् 1971 में आपने महाभारत की कथा पर 30 चित्र बनाये :",
+        "options": [
+          "एन० एस० बेन्द्रे",
+          "के० के० हेब्बार",
+          "एम० एफ० हुसैन",
+          "सतीश गुजराल"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "In 1971 he made 30 paintings on the story of Mahabharata :",
+        "options": [
+          "N. S. Bendre",
+          "K. K. Hebbar",
+          "M. F. Hussain",
+          "Satish Gujral Level-2/8108 P. T. O."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 130,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "आपने परियों की कहानी, काले -सफेद रेखाचित्र, अमूर्त एवं घनवादी चित्र बनाये। कलाकार कौन था ?",
+        "options": [
+          "गगनेन्द्रनाथ टैगोर",
+          "असित कुमार हाल्दार",
+          "शैलेन्द्रनाथ डे",
+          "मुकुलचंद डे"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "He did paintings on stories of fairies, black and white sketches, abstract and cubist paintings. Who was the artist ?",
+        "options": [
+          "Gaganendranath Tagore",
+          "Asit Kumar Haldar",
+          "Shailendranath Dey",
+          "Mukulchand Dey"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 131,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "रंग जो मिट्टी से प्राप्त किये जाते हैं, कहलाते हैं :",
+        "options": [
+          "रासायनिक रंग",
+          "खनिज रंग",
+          "प्राकृतिक रंग",
+          "प्राथमिक रंग"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Colours which are found from earth are called :",
+        "options": [
+          "Chemical colours",
+          "Earth colours",
+          "Natural colours",
+          "Primary colours"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 132,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "कलाकार का नाम बताइए जिसका जन्म 7 अगस्त 1871 को हुआ था :",
+        "options": [
+          "नन्दलाल बसु",
+          "अवनीन्द्रनाथ टैगोर",
+          "रवीन्द्रनाथ टैगोर",
+          "अमृता शेरगिल"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Name the artist who was born on 7 August 1871 :",
+        "options": [
+          "Nandlal Basu",
+          "Abanindranath Tagore",
+          "Rabindranath Tagore",
+          "Amrita Sher Gil"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 133,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "किस कलाकार ने अलाग्री नायडू से कला का प्रशिक्षण प्राप्त किया ?",
+        "options": [
+          "रवीन्द्रनाथ टैगोर",
+          "राजा रवि वर्मा",
+          "नन्दलाल बोस",
+          "ई० वी० हैवल"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which artist got his art training from Alagri Naidu ?",
+        "options": [
+          "Rabindranath Tagore",
+          "Raja Ravi Verma",
+          "Nandlal Bose",
+          "E. V. Havell"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 134,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "‘वीणावादिनी’ चित्र के कलाकार कौन थे ?",
+        "options": [
+          "राम कुमार",
+          "नन्दलाल बोस",
+          "यामिनी राय",
+          "राजा रवि वर्मा"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who was the painter of 'Veenavadini' painting ?",
+        "options": [
+          "Ram Kumar",
+          "Nandlal Bose",
+          "Yamini Roy",
+          "Raja Ravi Verma Level-2/8108"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 135,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "कांगड़ा के राजा संसार चंद के दरबार का सर्वाधिक निपुण कलाकार माना जाता था :",
+        "options": [
+          "परखू",
+          "लक्ष्मणदास",
+          "फत्तू",
+          "खुशाला"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "In the court of Raja Sansar Chand of Kangra he was known as the most accomplished artist :",
+        "options": [
+          "Parkhu",
+          "Lakshmandas",
+          "Fathu",
+          "Khushala"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 136,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "वे बसोहली चित्रकला के प्रथम व प्रमुख आश्रयदाताओं में थे :",
+        "options": [
+          "राजा कृष्णपाल",
+          "राजा भोगपाल",
+          "राजा भूपतपाल",
+          "राजा संग्रामपाल"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "He was the first and chief patroniser of Basohli painting :",
+        "options": [
+          "Raja Krishnapal",
+          "Raja Bhogpal",
+          "Raja Bhupatpal",
+          "Raja Sangrampal"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 137,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "‘तारीख-ए-अल्फी’ क्या है ?",
+        "options": [
+          "मुगल इतिहास",
+          "ईरान का इतिहास",
+          "दुनिया का इतिहास",
+          "कश्मीर का इतिहास"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "What is the 'Tarikh-A-Alfi' ?",
+        "options": [
+          "Mughal History",
+          "Iranian History",
+          "World History",
+          "History of Kashmir"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 138,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "उस कलाकार का नाम बताइये जिसने पिकासो, ब्राक, मातिस और गोगा के चित्रों से प्रेरणा ग्रहण की :",
+        "options": [
+          "नन्दलाल बोस",
+          "अमृता शेरगिल",
+          "एस० एच० रज़ा",
+          "एफ० एन० सूज़ा"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Name the artist who got the inspiration by the paintings of Picasso, Braque, Matisse and Gauguin :",
+        "options": [
+          "Nandlal Bose",
+          "Amrita Sher Gil",
+          "S. H. Raza",
+          "F. N. Souza"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 139,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "‘गंगा अवतरण’ उभारदार मूर्तिशिल्प स्थित है :",
+        "options": [
+          "ओसियाँ में",
+          "रणकपुर में",
+          "महाबलीपुरम् में",
+          "अजन्ता में"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "'Ganga Avtaran' relief sculpture is in :",
+        "options": [
+          "Osiya",
+          "Ranakpur",
+          "Mahabalipuram",
+          "Ajanta Level-2/8108 P. T. O."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 140,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "लाडलीदास, नानकराम, रामनाथ और जोशी सवाईराम कलाकार थे :",
+        "options": [
+          "जयपुर स्कूल",
+          "बीकानेर स्कूल",
+          "नाथद्वारा स्कूल",
+          "किशनगढ़ स्कूल"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Ladlidas, Nanakram, Ramnath and Joshi Sawairam were artists of :",
+        "options": [
+          "Jaipur school",
+          "Bikaner school",
+          "Nathdwara school",
+          "Kishangarh school"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 141,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "स्थानीय लोग कौन -सी गुफाओं को ‘पंच पाण्डु’ (पाँच पांडव) नाम से पुकारते हैं ?",
+        "options": [
+          "बादामी गुफाएँ",
+          "बाघ गुफाएँ",
+          "अजन्ता गुफाएँ",
+          "सिगिरिया गुफाएँ"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which caves are called 'Panch Pandu' (Five Pandavas) by the local people ?",
+        "options": [
+          "Badami Caves",
+          "Bagh Caves",
+          "Ajanta Caves",
+          "Sigiriya Caves"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 142,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "अजन्ता की किस गुफा में सबसे अधिक चित्र मिलते हैं ?",
+        "options": [
+          "गुफा नम्बर : 1",
+          "गुफा नम्बर : 2",
+          "गुफा नम्बर : 10",
+          "गुफा नम्बर : 17"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "In which cave of Ajanta maximum paintings are found ?",
+        "options": [
+          "Cave No. : 1",
+          "Cave No. : 2",
+          "Cave No. : 10",
+          "Cave No. : 17"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 143,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "शिव नटराज, उमा पार्वती कां स्य मूर्तिशिल्प संबंधित है :",
+        "options": [
+          "पल्लव कालीन",
+          "चोल कालीन",
+          "राष्ट्रकूट कालीन",
+          "द्रविड़ कालीन"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Shiva Natraj, Uma Parvati bronze sculptures belong to :",
+        "options": [
+          "Pallav period",
+          "Chola period",
+          "Rashtrakuta period",
+          "Dravid period"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 144,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "संयोजन का सिद्धान्त नहीं है :",
+        "options": [
+          "सहयोग",
+          "सामंजस्य",
+          "प्रमाण",
+          "रूप"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "It is not a Principle of Composition :",
+        "options": [
+          "Unity",
+          "Harmony",
+          "Proportion",
+          "Form Level-2/8108"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 145,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "राजस्थानी चित्रकला का सर्वप्रथम वैज्ञानिक विभाजन किया :",
+        "options": [
+          "मुल्कराज आनंद",
+          "राम गोपाल विजयवर्गीय",
+          "मोती चन्द्र",
+          "आनन्द कुमारस्वामी"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Scientific division of Rajasthani Painting was firstly done by :",
+        "options": [
+          "Mulkraj Anand",
+          "Ram Gopal Vijayvargiya",
+          "Moti Chandra",
+          "Ananda Coomaraswamy"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 146,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "कौन -सी सतह चित्रण के लिये उपयुक्त नहीं है ?",
+        "options": [
+          "टिशू पेपर",
+          "कैनवास",
+          "कागज",
+          "कपड़ा"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which is not a suitable surface for Painting ?",
+        "options": [
+          "Tissue paper",
+          "Canvas",
+          "Paper",
+          "Cloth"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 147,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "स्त्री मूर्तिशिल्प नृत्यरत मुद्रा में मंजीरा वादिका संबंधित है :",
+        "options": [
+          "रणकपुर से",
+          "कोणार्क से",
+          "दिलवाड़ा मंदिर से",
+          "महाबलीपुरम् से"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Sculpture of a female playing cymbal in dancing pose is related to :",
+        "options": [
+          "Ranakpur",
+          "Konark",
+          "Dilwara Temple",
+          "Mahabalipuram"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 148,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "लोक जीवन व लोक कला से प्रेरित हैं :",
+        "options": [
+          "अमृता शेरगिल",
+          "धनराज भगत",
+          "एफ० एन० सूज़ा",
+          "यामिनी राय"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Inspired by Folk life and Folk art :",
+        "options": [
+          "Amrita Sher Gil",
+          "Dhanraj Bhagat",
+          "F. N. Souza",
+          "Yamini Roy"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 149,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "कलाकार पक्षी, पशु और वनस्पतियों का चित्रण करने में सिद्धहस्त था :",
+        "options": [
+          "मनोहर",
+          "दौलत",
+          "मिस्किन",
+          "मंसूर"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Artist was adept in painting Birds, Animals and Vegetation :",
+        "options": [
+          "Manohar",
+          "Daulat",
+          "Miskin",
+          "Mansur"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 150,
+      "part": "IV",
+      "subject": "ARTS",
+      "hindi": {
+        "question": "सन् 1947 में प्रोग्रेसिव आर्टिस्ट समूह की स्थापना किसने की ?",
+        "options": [
+          "के० एच० आरा",
+          "एस० एच० रज़ा",
+          "एफ० एन० सूज़ा",
+          "उपरोक्त सभी"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Founder of Progressive artists group in 1947 :",
+        "options": [
+          "K. H. Ara",
+          "S. H. Raza",
+          "F. N. Souza",
+          "All of the above"
+        ],
+        "needs_review": false
+      }
+    }
+  ]
+}

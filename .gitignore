@@ -28,10 +28,6 @@ dist/
 *.egg-info/
 .eggs/
 
-# Generated parser output
-/parsed/*
-!/parsed/answer-key/
-!/parsed/answer-key/*.json
 *.log
 
 # Environment and local configuration

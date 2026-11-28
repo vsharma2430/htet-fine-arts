@@ -1,0 +1,3491 @@
+{
+  "source_file": "2021-2-A.pdf",
+  "subject_code": null,
+  "level": "2",
+  "set": "A",
+  "year": "2021",
+  "subject": null,
+  "total_questions": 150,
+  "questions": [
+    {
+      "number": 1,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "निम्नलिखित में से कौन -सा एक कथन निर्देशन की विशेषताओं एवं प्रकृति के संदर्भ में गलत कथन है ?",
+        "options": [
+          "निर्देशन किसी व्यक्ति को खुद को समायोजित करने में सहायता करना है।",
+          "निर्देशन आत्म दिशा में व्यक्ति के विकास को बढ़ावा देना है।",
+          "निर्देशन केवल अन्य के प्रयासों के माध्यम से व्यक्ति स्वयं की मदद करना है।",
+          "निर्देशन किसी व्यक्ति को अपना स्थान स्वयं प्राप्त करने में सहायता करना है।"
+        ],
+        "needs_review": true
+      },
+      "english": {
+        "question": "Out of the following which one is the wrong statement in context of characteristics and nature of guidance ?",
+        "options": [
+          "Guidance is assisting the individual to adjust himself.",
+          "Guidance is promotion of the growth of the individual in self Guidance.",
+          "Guidance is helping the individual himself through others efforts only.",
+          "Guidance is assisting an individual to find his place."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 2,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "‘एक प्रकार का चिंतन जिसमें अनुभव के साथ संवेदना की व्याख्या की जाती है’, क्या कहलाती है ?",
+        "options": [
+          "परावर्तक चिंतन",
+          "अवधारणात्मक चिंतन",
+          "सृजनात्मक चिंतन",
+          "आलोचनात्मक चिंतन"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "A type of thinking in which one's interpret sensation with experience is known as what ?",
+        "options": [
+          "Reflective thinking",
+          "Perceptual thinking",
+          "Creative thinking",
+          "Critical thinking"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 3,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "निम्नलिखित में से कौन -सा एक कथन भावनाओं की विशेषताओं के सन्दर्भ में गलत कथन है ?",
+        "options": [
+          "संवेग भावनाओं के आधार होते हैं।",
+          "भावनाएँ जन्मजात होती हैं।",
+          "समय के साथ भावनाएँ पुरानी पड़ जाती हैं और वे अपनी स्थिति भी बदल देती हैं।",
+          "ज्यादातर जानवरों में भावनाएँ नहीं होती क्योंकि उनके पास कोई बौद्धिक समझ नहीं होती है।"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Out of the following which one of the statement is wrong in context of characteristics of sentiments ?",
+        "options": [
+          "Emotions are the basis of sentiments.",
+          "Sentiments are innate.",
+          "Sentiments get older with the passage of time and they may even change their state.",
+          "Most of the animals do not have sentiments because of they do not have intellectual comprehension. Level-2/208"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 4,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "व्यवहार का अध्ययन करने के लिए सबसे पुरानी विधि कौन -सी है ?",
+        "options": [
+          "प्रयोगात्मक विधि",
+          "नैदानिक विधि",
+          "मनोभौतिकी विधि",
+          "आत्मनिरीक्षण विधि"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which is the oldest method for the study of behaviour ?",
+        "options": [
+          "Experimental method",
+          "Clinical method",
+          "Psycho-physical method",
+          "Introspection method"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 5,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "निम्नलिखित में से कौन -सी एक अपराधी बालक की विशेषता नहीं है ?",
+        "options": [
+          "विद्यालय सम्पत्ति को नष्ट करना",
+          "धमकी देना एवं उपहास करना",
+          "सताना",
+          "शरीर रचना में एस्थेनिक"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Out of the following which one is wrong characteristic of Delinquents ?",
+        "options": [
+          "Damaging school property",
+          "Bullying and mockery",
+          "Torturing",
+          "Aesthanic in constitution"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 6,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "निम्नलिखित में से कौन -सा एक बण्डुरा द्वारा प्रदत्त अधिगम सिद्धान्त के अन्तर्गत अवलोकनात्मक अधिगम हेतु सही तार्किक क्रम है ?",
+        "options": [
+          "अवधानात्मक → धारणात्मक → अभिप्रेरणात्मक → उत्पादन",
+          "अवधानात्मक → अभिप्रेरणात्मक → धारणात्मक → उत्पादन",
+          "अभिप्रेरणात्मक → अवधानात्मक → धारणात्मक → उत्पादन",
+          "अवधानात्मक → धारणात्मक → उत्पादन → अभिप्रेरणात्मक"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which one of the following is the correct logical order of observational learning process according Learning Theory of Bandura ?",
+        "options": [
+          "Attentional → Retentional → Motivational → Production",
+          "Attentional → Motivational → Retentional → Production",
+          "Motivational → Attentional → Retentional → Production",
+          "Attentional → Retentional → Production → Motivational"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 7,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "यह किसने कहा कि ‘‘व्यक्तित्व जन्मजात और अर्जित प्रवृत्तियों का योग है’’ ?",
+        "options": [
+          "मॉर्टिन प्रिन्स",
+          "ऑलपोर्ट",
+          "वेलेनटीन",
+          "कैटेल"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who stated that \"Personality is the sum total of innate and acquired dispositions\" ?",
+        "options": [
+          "Mortin Prince",
+          "Allport",
+          "Valentine",
+          "Cattell"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 8,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "निम्नलिखित में से कौन -सा विकास के संदर्भ में असत्य कथन है ?",
+        "options": [
+          "विकास में परिवर्तन निहित होता है।",
+          "विकासात्मक पैटर्न अपूर्वानुमेय होते हैं।",
+          "आरम्भिक विकास, पश्चवर्ती विकास की तुलना में ज्यादा संकटपूर्ण होते हैं।",
+          "विकास परिपक्वता एवं अधिगम का उत्पाद होता है।"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which one of the following is false statement in context of Development ?",
+        "options": [
+          "Development involves change.",
+          "The development pattern is unpredictable.",
+          "Early development is more critical than later development.",
+          "Development is the product of maturation and learning. Level-2/208 P. T. O."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 9,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "लड़कियाँ शारीरिक रूप से लड़कों से श्रेष्ठ होती हैं :",
+        "options": [
+          "शैशवावस्था में",
+          "उत्तर बाल्यावस्था में",
+          "पूर्व बाल्यावस्था में",
+          "किशोरावस्था में"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Girls surpass boys physically in :",
+        "options": [
+          "Infancy",
+          "Later childhood",
+          "Early childhood",
+          "Adolescence"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 10,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "निम्नलिखित में से कौन -सी एक विषय -वस्तु समग्रवादी मनोवैज्ञानिकों के अध्ययन क्षेत्र की है ?",
+        "options": [
+          "संज्ञानात्मक प्रक्रियाएँ",
+          "चेतना",
+          "सम्पूर्ण रूप से मानसिक और व्यवहारिक प्रक्रियाएँ",
+          "अस्तित्व के तरीके और समस्याएँ"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Out of the following which one is the subject matter for study of Gestalt Psychologist ?",
+        "options": [
+          "Cognitive processes",
+          "Consciousness",
+          "Mental and behavioural processes a wholes",
+          "Modes and problems of existence"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 11,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "लड़कियों के पितृ प्रेमभाव को फ्रायड ने किससे सम्बोधित किया है ?",
+        "options": [
+          "ओडीपस भावना ग्रन्थि",
+          "इलेक्ट्रा भावना ग्रन्थि",
+          "स्वप्रेम भावना",
+          "निर्भरता की भावना"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "What did Freud consider the paternal love of girls ?",
+        "options": [
+          "Oedipus complex",
+          "Electra complex",
+          "Narcissism",
+          "Feeling of dependence"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 12,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "कभी-कभी प्रतिभाशाली माता -पिता के बच्चे अपने माता-पिता की तुलना में कम बुद्धि के साथ जन्म लेते हैं अथवा इसका ठीक उल्टा होता है, यह वंशानुक्रम का कौन -सा नियम कहलाता है ?",
+        "options": [
+          "प्रत्यागमन का नियम",
+          "चयनित गुणों का सिद्धान्त",
+          "मातृ व पितृ पक्षों का नियम",
+          "संयोग का नियम"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Sometimes the children of gifted parents are born with less intelligence than their parents or vice versa, which Law of Heredity is called ?",
+        "options": [
+          "Law of Regression",
+          "Law of Selective Traits",
+          "Law of Maternal and Paternal Lines",
+          "Law of Chance Level-2/208"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 13,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "निम्नलिखित में से कौन -सी अंतर्मुखी सोच प्रकार व्यक्तित्व की विशेषता है ?",
+        "options": [
+          "यथार्थवादी और व्यावहारिक",
+          "अपनी बौद्धिक खोज में लीन",
+          "तथ्यों के साथ सिद्धान्त का समर्थन",
+          "अपने विचारों को आग्रह और दृढ़ता से प्रचारित करना"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which of the following is the characteristic of introverted thinking type personality ?",
+        "options": [
+          "Realistic and Practical",
+          "Absorbed in his own intellectual pursuit",
+          "Supports theory with facts",
+          "Propagates his views with insistence and vehemence"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 14,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "निम्नलिखित में से कौन -सी एक जेम्स लान्जे ‘‘संवेग सिद्धान्त’’ द्वारा प्रदत्त सही Üाृंखला है ?",
+        "options": [
+          "परिस्थिति → शारीरिक अशांति → मानसिक स्थिति",
+          "परिस्थिति → मानसिक स्थिति → शारीरिक अभिव्यक्ति",
+          "परिस्थिति → शारीरिक अभिव्यक्ति → मानसिक स्थिति",
+          "परिस्थिति → मानसिक स्थिति → शारीरिक अशांति"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Out of the following which is correct sequence given by James Lange's \"Theory of Emotions\" ?",
+        "options": [
+          "Situation → Bodily disturbance → Mental state",
+          "Situation → Mental state → Bodily expressions",
+          "Situation → Bodily expressions → Mental state",
+          "Situation → Mental state → Bodily disturbance"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 15,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "निम्नलिखित में से कौन -सी एक अन्तर्दृष्टि की विशेषता नहीं है ?",
+        "options": [
+          "आकस्मिकता",
+          "नवीन परिस्थिति में अनुक्रिया",
+          "आदत बल",
+          "अनुक्रिया का सहजता से होना"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Out of the following which one is not the characteristic of insight ?",
+        "options": [
+          "Incidental",
+          "Response in novel situation",
+          "Habit strength",
+          "Response spontaneity"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 16,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "निम्नलिखित में से कौन -सी एक सृजनात्मकता की अवस्था गोर्डन ने अपनी साइनेटिक्स तकनीक में प्रतिपादित नहीं की है ?",
+        "options": [
+          "संलग्नता अन्तर्भाविता",
+          "समान वस्तु की खोज",
+          "स्थगन",
+          "संकल्पना निर्माण"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Out of the following which one is not the stage of creativity prescribed by Gordon in his Synectics Technique ?",
+        "options": [
+          "Detachment involvement",
+          "Finding something similar",
+          "Deferment",
+          "Concept formation Level-2/208 P. T. O."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 17,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "निम्नलिखित में से कौन -सी एक विशेषता प्रतिभाशाली बच्चों की दृष्टि से उपयुक्त नहीं है ?",
+        "options": [
+          "तेजी से और आसानी से सीखते हैं।",
+          "कठिन मानसिक कार्यों को प्रदर्शित करते हैं।",
+          "बहुत प्रकार की जानकारियाँ रखते हैं जिनके बारे में ज्यादातर बच्चे जागरूक नहीं होते हैं।",
+          "जो कुछ उन्होंने सुना या पढ़ा है उसे बरकरार रखने के लिए उन्हें बहुत अभ्यास की आवश्यकता होती है।"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Out of the following which one characteristic not suits to gifted children ?",
+        "options": [
+          "Learn rapidly and easily.",
+          "Perform difficult mental task.",
+          "Knows about many things of which most of the students are unaware.",
+          "Much drill is required to retain what he/she has heard or read."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 18,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "वय:संधि अवस्था का आयु विस्तार क्या होता है ?",
+        "options": [
+          "10 से 12 वर्ष",
+          "6 से 12 वर्ष",
+          "11 से 16 वर्ष",
+          "8 से 10 वर्ष"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "What is the age range of puberty stage ?",
+        "options": [
+          "10 to 12 years",
+          "6 to 12 years",
+          "11 to 16 years",
+          "8 to 10 years"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 19,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "निम्नलिखित में से कौन -सा एक बुद्धि के निष्पादन परीक्षण का प्रकार नहीं है ?",
+        "options": [
+          "आर्मी अल्फा परीक्षण",
+          "कोह का ब्लॉक डिजाइन परीक्षण",
+          "घन निर्माणध्रचना परीक्षण",
+          "पास एलॉन्ग परीक्षण"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Out of the following which one is not the type of performance test of intelligence ?",
+        "options": [
+          "Army alpha test",
+          "Koh's block design test",
+          "The cube construction test",
+          "The pass along test"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 20,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "जीन पियाजे के अनुसार बच्चा किस आयु वर्ग में अमूर्त तर्क विकसित करता है ?",
+        "options": [
+          "6 से 8 वर्ष",
+          "8 से 10 वर्ष",
+          "7 से 9 वर्ष",
+          "11 से 14 वर्ष"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "According to Jean Piaget between which age the child develops abstract reasoning ?",
+        "options": [
+          "6 to 8 years",
+          "8 to 10 years",
+          "7 to 9 years",
+          "11 to 14 years"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 21,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "यह किसने कहा था कि ‘‘एक व्यक्ति उसी अनुपात में बुद्धिमान होता है जितना वह अमूर्त रूप से चिन्तन की क्षमता रखता है’’ ?",
+        "options": [
+          "टर्मन",
+          "डियरबॉर्न",
+          "बकिंघम",
+          "कालविन"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who stated that \"An individual is intelligent in proportion as he is able to carry on abstract thinking\" ?",
+        "options": [
+          "Terman",
+          "Dearborn",
+          "Buckingham",
+          "Calvin Level-2/208"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 22,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "बच्चों के भीतर छुपे सांवेगिक घुटन एवं शक्तियों को बाहर निकालने की प्रक्रिया को क्या कहते हैं ?",
+        "options": [
+          "सांवेगिक स्थिरता",
+          "सांवेगिक संवेदनशीलता",
+          "सांवेगिक विरेचन",
+          "सांवेगिक सामर्थ्य"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "What is the process of releasing the hidden emotional suffocation and powers inside the children called ?",
+        "options": [
+          "Emotional stability",
+          "Emotional sensitivity",
+          "Emotional catharsis",
+          "Emotional competency"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 23,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "निम्नलिखित में से कौन -सी एक गतिविधि ‘‘जिज्ञासा’’ मूल प्रवृत्ति को संतुष्ट करने के लिए उपयुक्त नहीं है ?",
+        "options": [
+          "कक्षा अथवा विद्यालय में गौरवपूर्ण स्थिति प्रदान करना",
+          "विद्यार्थियों के प्रश्नों के उत्तर देना",
+          "समस्या समाधान",
+          "कक्षा में विचार-विमर्श"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Out of the following which one activity is not suitable for satisfying the instincts curiosity ?",
+        "options": [
+          "Awarding positions in the class or school",
+          "Answering the questions of the students",
+          "Problem solving",
+          "Discussion in class"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 24,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "रोर्शा स्याही धब्बा परीक्षण में कितने कार्ड निर्धारित हैं ?",
+        "options": [
+          "12",
+          "10",
+          "30",
+          "31"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "How many cards prescribed in Rorschach Ink Block Test ?",
+        "options": [
+          "12",
+          "10",
+          "30",
+          "31"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 25,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "शैक्षिक मनोविज्ञान के पिता के रूप में किसे जाना जाता है ?",
+        "options": [
+          "ई० एल० थार्नडाइक",
+          "पेस्तालॉजी",
+          "हर्बर्ट",
+          "फ्रॉबेल"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who is known as father of Educational Psychology ?",
+        "options": [
+          "E. L. Thorndike",
+          "Pestalozzi",
+          "Herbart",
+          "Froebel"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 26,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "सोशियोमेट्रिक तकनीक का आविष्कार किसने किया था ?",
+        "options": [
+          "जे० ई० एण्डरसन",
+          "जे० एल० मोरेनो",
+          "ई० बी० हरलॉक",
+          "जी० एस० मार्मोर"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who invented sociometric technique ?",
+        "options": [
+          "J. E. Anderson",
+          "J. L. Moreno",
+          "E. B. Hurlock",
+          "G. S. Marmor Level-2/208 P. T. O."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 27,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "एरिक्सन के अनुसार व्यक्ति के मनोसामाजिक विकास की चौथी अवस्था कौन -सी है ?",
+        "options": [
+          "प्रगाढ़ता बनाम अलगाव",
+          "पहचान बनाम भूमिका संभ्रांति",
+          "परिश्रम प्रियता बनाम हीनता",
+          "उत्पादनशीलता बनाम स्थिरता"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which is the fourth stage of psycho- social development of an individual according to Erikson ?",
+        "options": [
+          "Intimacy v/s isolation",
+          "Identity v/s role confusion",
+          "Industry v/s inferiority",
+          "Generativity v/s stagnation"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 28,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "‘रॉस’ के अनुसार विकास की कौन -सी अवस्था को ‘मिथ्या परिपक्वता’ अवस्था कहा जाता है ?",
+        "options": [
+          "शैशवावस्था",
+          "बाल्यावस्था",
+          "किशोरावस्था",
+          "प्रौढ़ावस्था"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "According to 'Ross', which stage of development is known as 'Pseudo Maturity' stage ?",
+        "options": [
+          "Infancy",
+          "Childhood",
+          "Adolescence",
+          "Adulthood"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 29,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "जब कोई व्यक्ति अपने विचारों तथा क्रियाअों को किसी ऐसे दूसरे व्यक्ति के अनुरूप बनाना शुरू कर देता है जिसका वह अनुकरण करना चाहता है, तो इस प्रकार की क्रिया कौन -से प्रकार की रक्षा युक्ति कहलाती है ?",
+        "options": [
+          "तादात्मीकरण",
+          "प्रक्षेपण",
+          "औचित्य स्थापना",
+          "विस्थापन"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "When a person tried to make his/her thoughts and action according to other whom he like to follow, then this kind of activity called which type of defence mechanism ?",
+        "options": [
+          "Identification",
+          "Projection",
+          "Rationalisation",
+          "Displacement"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 30,
+      "part": "I",
+      "subject": null,
+      "hindi": {
+        "question": "निम्नलिखित में से कौन -सा बाल्यावस्था का सामान्य भाषण विकार नहीं है ?",
+        "options": [
+          "ऊर्जा की कमी",
+          "तुतलाना",
+          "अस्पष्ट उच्चारण",
+          "हकलाना"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which one of the following is not the common speech disorder of childhood ?",
+        "options": [
+          "Depletion of Energy",
+          "Lisping",
+          "Slurring",
+          "Stuttering Level-2/208"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 31,
+      "part": "II",
+      "subject": null,
+      "hindi": {
+        "question": "किस भाववाचक संज्ञा का निर्माण व्यक्तिवाचक संज्ञा से हुआ है ?",
+        "options": [
+          "बचपन",
+          "कैशोर्य",
+          "ऐश्वर्य",
+          "मातृत्व"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 32,
+      "part": "II",
+      "subject": null,
+      "hindi": {
+        "question": "किस विकल्प में ‘संकेतार्थक’ वाक्य है ?",
+        "options": [
+          "प्रियतम मेरा मित्र है।",
+          "यदि तुम आओ तो मैं चलूँ।",
+          "हो सकता है कल मौसम ठीक हो जाएA",
+          "राजेश अपना कमरा साफ ð करो।"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 33,
+      "part": "II",
+      "subject": null,
+      "hindi": {
+        "question": "प्रत्यय की दृष्टि से किस शब्द की रचना अनुचित है ?",
+        "options": [
+          "मुरेला - एला",
+          "कँटीला - ईला",
+          "विलीन - ईन",
+          "ससुराल - आल"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 34,
+      "part": "II",
+      "subject": null,
+      "hindi": {
+        "question": "समास-विग्रह की दृष्टि से कौन-सा विकल्प उचित है ?",
+        "options": [
+          "हथकरघा - हाथों से चलने वाला करघा",
+          "भुजग - भूमि में जन्म लेने वाला",
+          "देशभक्ति - देश के द्वारा भक्ति",
+          "पशुबलि - पशु के लिए बलि"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 35,
+      "part": "II",
+      "subject": null,
+      "hindi": {
+        "question": "निम्न में से कौन-सा शब्द ‘अनु’ उपसर्ग से निर्मित नहीं है ?",
+        "options": [
+          "आनुपातिक",
+          "अनुदात्त",
+          "अनूदित",
+          "अनुरंजक"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 36,
+      "part": "II",
+      "subject": null,
+      "hindi": {
+        "question": "निम्न में से किस विकल्प का कथन गलत है ?",
+        "options": [
+          "‘ऋ’ का उच्चारण स्थान ‘मूर्धा’ है।",
+          "विसर्ग ध्वनि की गणना नासिक्य वर्णों में की जाती है।",
+          "‘य’ और ‘व’ को अर्ध स्वर भी कहा जाता है।",
+          "‘ड़’ और ‘ढ़’ उत्क्षिप्त वर्ण कहलाते हैं।"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 37,
+      "part": "II",
+      "subject": null,
+      "hindi": {
+        "question": "किस विकल्प के सभी शब्द विदेशज हैं ?",
+        "options": [
+          "लाजवाब, मशीन, पवन",
+          "कारीगर, अतिशयोक्ति, कहानी",
+          "मुमकिन, अमूमन, पक्षवार",
+          "किस्सा, स्कूल, हमला"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 38,
+      "part": "II",
+      "subject": null,
+      "hindi": {
+        "question": "पर्यायवाची शब्दों के संदर्भ में असंगत विकल्प चुनिए :",
+        "options": [
+          "जीभ - वाचा, रसना, वाणी",
+          "अहंकार - दंभ, दर्प, मद",
+          "किरण - रश्मि, मयूख, प्रभा",
+          "कौआ - प्रियक, मधुदूत, अतिसौरभ स्मअमस-2ध्208 च्. ज्. व्."
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 39,
+      "part": "II",
+      "subject": null,
+      "hindi": {
+        "question": "किस वाक्य में परिमाणवाचक विशेषण का प्रयोग हुआ है ?",
+        "options": [
+          "मैं नीली कमीज नहीं पहनता।",
+          "इस बार बारिश में बहुत ओले गिरे।",
+          "खेल का मैदान लम्बा है।",
+          "दिनेश अच्छा गायक है।"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 40,
+      "part": "II",
+      "subject": null,
+      "hindi": {
+        "question": "‘विपत्ति के समय थोड़ी सहायता भी बड़ी होती है’ उक्त भाव की व्यंजक लोकोक्ति चुनिए :",
+        "options": [
+          "डूबते को तिनके का सहारा",
+          "चुपड़ी और दो-दो",
+          "चार दिन की चाँदनी फिर अँधेरी रात",
+          "आम के आम गुठलियों के दाम"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 41,
+      "part": "II",
+      "subject": null,
+      "hindi": {
+        "question": "किस वाक्य में सर्वनाम संबंधिनी अशुद्धि है ?",
+        "options": [
+          "तुम्हारी पुस्तक यह नहीं वह है।",
+          "मैं अपना कार्य कर रहा हूँ।",
+          "जिसने भी खाया है, सराहा है।",
+          "मेरे को कुछ भी याद नहीं आ रहा।"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 42,
+      "part": "II",
+      "subject": null,
+      "hindi": {
+        "question": "विलोम शब्द की दृष्टि से अनुचित युग्म पहचानिए :",
+        "options": [
+          "बद - नेक",
+          "दुश्चरित्र - निश्चरित्र",
+          "विस्तृत - संक्षिप्त",
+          "मधुर - कटु"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 43,
+      "part": "II",
+      "subject": null,
+      "hindi": {
+        "question": "क्रिया के संबंध में कौन-सा युग्म अनुचित है ?",
+        "options": [
+          "भिखारी सड़क पर चिल्ला रहे थे। - अकर्मक क्रिया",
+          "राधा श्याम को पत्र लिखती है। - द्विकर्मक क्रिया",
+          "बगीचे में मोर नाच रहा है। - सकर्मक क्रिया",
+          "वह विद्यालय से आकर खाना खाएगाA- पूर्वकालिक क्रिया"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 44,
+      "part": "II",
+      "subject": null,
+      "hindi": {
+        "question": "किस विकल्प में संधि-विच्छेद अनुचित है ?",
+        "options": [
+          "बहिरेकता त्र बहिः रू एकता",
+          "आशीर्वचन त्र आशीः रू वचन",
+          "रतिरंश त्र रतिः रू रंश",
+          "तपश्चर्या त्र तपः रू चर्या"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 45,
+      "part": "II",
+      "subject": null,
+      "hindi": {
+        "question": "निम्न में से किस मुहावरे का अर्थ संगत नहीं है ?",
+        "options": [
+          "नहले पर दहला मारना - करारा जवाब देना",
+          "बत्तीसी बंद होना - चुप हो जाना",
+          "सिर का पसीना पाँव तक आना - कठिन परिश्रम करना",
+          "थाली का बैंगन होना - सर्व सुलभ होना स्मअमस-2ध्208"
+        ],
+        "needs_review": false
+      },
+      "english": null
+    },
+    {
+      "number": 46,
+      "part": "II",
+      "subject": null,
+      "hindi": null,
+      "english": {
+        "question": "Choose the correct option to fill in the blank : This pen is both good …….. cheap.",
+        "options": [
+          "as well as",
+          "as well",
+          "but only",
+          "and"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 47,
+      "part": "II",
+      "subject": null,
+      "hindi": null,
+      "english": {
+        "question": "Select the appropriate preposition to fill in the blank : His hut is ... hotel Taj.",
+        "options": [
+          "above",
+          "out",
+          "besides",
+          "beside"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 48,
+      "part": "II",
+      "subject": null,
+      "hindi": null,
+      "english": {
+        "question": "Choose the correct meaning of the underlined words : The law and order situation will only become worse in the state due to the riots, if the government does not do something right now to nip it in the bud .",
+        "options": [
+          "To plan in detail to stop a threat",
+          "To destroy the problem in the initial stage only",
+          "To arrest the culprits",
+          "To stop something harmful in the initial stage"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 49,
+      "part": "II",
+      "subject": null,
+      "hindi": null,
+      "english": {
+        "question": "Select the correct option (Phrasal Verb) for the underlined word : She rejected his request to take her home.",
+        "options": [
+          "turned up",
+          "turned down",
+          "turned out",
+          "turned off"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 50,
+      "part": "II",
+      "subject": null,
+      "hindi": null,
+      "english": {
+        "question": "Select the appropriate modal to fill in the blank : Trespassers ……….. be punished. (legal notice)",
+        "options": [
+          "shall",
+          "may",
+          "should",
+          "ought to"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 51,
+      "part": "II",
+      "subject": null,
+      "hindi": null,
+      "english": {
+        "question": "Choose the appropriate preposition to fill in the blank : What is the time ……….. your watch ?",
+        "options": [
+          "in",
+          "from",
+          "by",
+          "on"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 52,
+      "part": "II",
+      "subject": null,
+      "hindi": null,
+      "english": {
+        "question": "Select the correct option (Phrasal Verb) for the blank left in the sentence : Cholera has ……….. in this village.",
+        "options": [
+          "broken out",
+          "broken down",
+          "broken up",
+          "broken off Level-2/208 P. T. O."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 53,
+      "part": "II",
+      "subject": null,
+      "hindi": null,
+      "english": {
+        "question": "Choose the part of the sentence which is incorrect : The party president made\n(a) Rakesh a M. P. candidate\n(b) (c) for the coming election.\n(d)",
+        "options": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 54,
+      "part": "II",
+      "subject": null,
+      "hindi": null,
+      "english": {
+        "question": "Choose the part of the sentence which is incorrect : He did not keep his words\n(a) (b) to pick him up from WTP.\n(c) (d)",
+        "options": [
+          "b",
+          "c",
+          "d",
+          "a"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 55,
+      "part": "II",
+      "subject": null,
+      "hindi": null,
+      "english": {
+        "question": "Choose the correct tense form to fill in the following : I had consulted my lawyer before I ……....... the complaint.",
+        "options": [
+          "did lodged",
+          "had lodged",
+          "lodge",
+          "lodged"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 56,
+      "part": "II",
+      "subject": null,
+      "hindi": null,
+      "english": {
+        "question": "Choose the appropriate modal to fill in the blank : He ………… listen to the stories of his Grand Ma before he slept. (Past habit)",
+        "options": [
+          "could",
+          "shall",
+          "would",
+          "might"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 57,
+      "part": "II",
+      "subject": null,
+      "hindi": null,
+      "english": {
+        "question": "Choose the correct meaning of the underlined words : The hostess broke the ice by introducing the strangers to each other.",
+        "options": [
+          "To make people relax with each other",
+          "To make people perplexed with each other",
+          "To serve welcome drink to the guests",
+          "To start a game of puzzle"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 58,
+      "part": "II",
+      "subject": null,
+      "hindi": null,
+      "english": {
+        "question": "Choose the correct tense form to fill in the blank : Municipality has decided to …......... the overhead wires.",
+        "options": [
+          "did away with",
+          "do away with",
+          "has done away with",
+          "had done away with"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 59,
+      "part": "II",
+      "subject": null,
+      "hindi": null,
+      "english": {
+        "question": "Choose the correct option for the following : One who wastes a lot of money is :",
+        "options": [
+          "frugal",
+          "recluse",
+          "prodigal",
+          "reticent"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 60,
+      "part": "II",
+      "subject": null,
+      "hindi": null,
+      "english": {
+        "question": "Select the appropriate modal for the expression given : Harish has annoyed his boss today. He .. be fired soon. (probability)",
+        "options": [
+          "may",
+          "can",
+          "ought to",
+          "would Level-2/208"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 61,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "एक तार की लम्बाई 66 मीटर है, तो इस तार से बनाए जा सकने वाले 1.32 सेमी परिधि के वृत्तों की संख्या है :",
+        "options": [
+          "1000",
+          "50",
+          "500",
+          "5000"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "The length of a wire is 66 metre, then the number of circles of circumference 1.32 cm that can be made from the wire is :",
+        "options": [
+          "1000",
+          "50",
+          "500",
+          "5000"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 62,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "140 मीटर लम्बी रेलगाड़ी की चाल 60 किमी/घण्टा है, इसे 260 मीटर लम्बे प्लेटफॉर्म को पार करने में कितना समय लगेगा ?",
+        "options": [
+          "18 सेकण्ड",
+          "24 सेकण्ड",
+          "30 सेकण्ड",
+          "32 सेकण्ड"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "A train 140 metre long is running at 60 km/hour. How much time will it take to pass a platform 260 metre long ?",
+        "options": [
+          "18 sec",
+          "24 sec",
+          "30 sec",
+          "32 sec"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 63,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "एक कपड़ा विक्रेता 33 मीटर कपड़ा बेचकर, 11 मीटर कपड़े के बिक्री मूल्य के बराबर लाभ प्राप्त कर लेता है, तो उसका लाभ प्रतिशत है :",
+        "options": [
+          "11%",
+          "22%",
+          "50%",
+          "40%"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "A cloth merchant on selling 33 metre of cloth obtains a profit equal to the selling price of 11 metre of cloth. The profit percentage is :",
+        "options": [
+          "11%",
+          "22%",
+          "50%",
+          "40%"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 64,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "यदि 4 पुरुष या 6 महिलाएँ एक कार्य को 7 घण्टे प्रतिदिन कार्य करके 12 दिनों में कर सकते हैं, तो उसी कार्य से दुगुना बड़ा कार्य 10 पुरुष तथा 3 महिलाएँ 8 घण्टे प्रतिदिन कार्य करके कितने दिनों में पूरा कर सकेंगे ?",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "If 4 men or 6 women can do a piece of work in 12 days working 7 hours a day. How many days will it take to complete a work twice as large with 10 men and 3 women working together 8 hours a day ?",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 65,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "यदि 21 1 + त्रग हो, तो 322 ++ गग का मान है :",
+        "options": [
+          "0",
+          "1",
+          "4",
+          "2"
+        ],
+        "needs_review": true
+      },
+      "english": {
+        "question": "If 21 1 + =x , then the value of 322 ++ xx is :",
+        "options": [
+          "0",
+          "1",
+          "4",
+          "2 Level-2/208 P. T. O."
+        ],
+        "needs_review": true
+      }
+    },
+    {
+      "number": 66,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "निम्न अक्षर श्रेणी का अगला पद होगा : CAE, HFJ, MKO, RPT, ….",
+        "options": [
+          "UTY",
+          "WUY",
+          "VUZ",
+          "WUZ"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "The next term of the following letter series will be : CAE, HFJ, MKO, RPT, ….",
+        "options": [
+          "UTY",
+          "WUY",
+          "VUZ",
+          "WUZ"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 67,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "पाँच व्यक्तियों A, B, C, D तथा E में, A, B से छोटा लेकिन E से लम्बा है, C सबसे लम्बा है, D, B से छोटा है लेकिन A से लम्बा है, तो इनमें से कौन सबसे छोटा है ?",
+        "options": [
+          "B",
+          "A",
+          "D",
+          "E"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Among five persons A, B, C, D and E, A is shorter than B but taller than E. C is the tallest. D is shorter than B but taller than A. Who among them is shortest ?",
+        "options": [
+          "B",
+          "A",
+          "D",
+          "E"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 68,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "एक समचतुर्भुज का परिमाप 100 सेमी है और उसका एक विकर्ण 40 सेमी है, तो उसका क्षेत्रफल है :",
+        "options": [
+          "300 सेमी 2",
+          "600 सेमी 2",
+          "780 सेमी 2",
+          "900 सेमी 2"
+        ],
+        "needs_review": true
+      },
+      "english": {
+        "question": "The perimeter of a rhombus is 100 cm and one of its diagonal is 40 cm. Then its area is :",
+        "options": [
+          "300 cm 2",
+          "600 cm 2",
+          "780 cm 2",
+          "900 cm 2"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 69,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "दो मिश्रधातु ताँबे तथा टिन से बने हैं पहली मिश्रधातु में ताँबा तथा टिन का अनुपात 1 : 3 है तथा दूसरे में अनुपात 2 : 5 है। इन दोनों मिश्रधातुओं को किस अनुपात में मिलाया जाए, ताकि नई मिश्रधातु में ताँबे तथा टिन का अनुपात 3 : 8 हो जाए ?",
+        "options": [
+          "3 : 5",
+          "4 : 9",
+          "4 : 7",
+          "3 : 8"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Two alloys are both made up of copper and tin. The ratio of copper and tin in the first alloy is 1 : 3 and in second alloy is 2 : 5. In what ratio should two alloys be mixed, to obtain a new alloy such that the ratio of copper and tin be 3 : 8 ?",
+        "options": [
+          "3 : 5",
+          "4 : 9",
+          "4 : 7",
+          "3 : 8"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 70,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "A ने कहा ‘‘वह लड़का मेरी माताजी के पति का पौत्र है, मेरा कोई भाई अथवा बहिन नहीं है।’’ लड़का, A से किस प्रकार सम्बन्धित है ?",
+        "options": [
+          "चाचा",
+          "पुत्र",
+          "भतीजा",
+          "चचेरा भाई"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "A said \"that boy is the grandson of my mother's husband. I have no brother or sister.\" How is the boy related to A ?",
+        "options": [
+          "Uncle",
+          "Son",
+          "Nephew",
+          "Cousin"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 71,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "निम्न श्रेणी में गग गगलत लत संख्या ज्ञात कीजिए : 135, 226, 353, 552, 739",
+        "options": [
+          "353",
+          "226",
+          "552",
+          "739"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Find the wrong number in the following series : 135, 226, 353, 552, 739",
+        "options": [
+          "353",
+          "226",
+          "552",
+          "739 Level-2/208"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 72,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "ृ 5,000 पर 12% वार्षिक ब्याज की दर से 2 वर्ष के साधारण ब्याज एवं चक्रवृद्धि ब्याज में अन्तर होगा :",
+        "options": [
+          "` 72",
+          "` 84",
+          "` 96",
+          "` 36"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "The difference between simple interest and the compound interest compounded annually at the rate of 12% per annum on ` 5,000 for two years will be :",
+        "options": [
+          "` 72",
+          "` 84",
+          "` 96",
+          "` 36"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 73,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "दो संख्याओं का योग 520 है, यदि उनमें से बड़ी संख्या को 4% कम कर दिया जाए और छोटी को 12% बढ़ा दिया जाए, तो प्राप्त संख्याएँ बराबर होंगी, तो उनमें से छोटी संख्या है :",
+        "options": [
+          "210",
+          "240",
+          "270",
+          "300"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "The sum of two numbers is 520. If the bigger number is decreased by 4% and the smaller number is increased by 12%, then the obtained numbers are equal, then smaller number is :",
+        "options": [
+          "210",
+          "240",
+          "270",
+          "300"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 74,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "निम्नलिखित श्रेणी में गलत पद ज्ञात कीजिए : ळ4ज्ए श्र9त्ए ड20च्ए च्41छएै90स्",
+        "options": [
+          "J9R",
+          "M20P",
+          "P41N",
+          "S90L"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Find the wrong term of the following series : G4T, J9R, M20P, P41N, S90L",
+        "options": [
+          "J9R",
+          "M20P",
+          "P41N",
+          "S90L"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 75,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "एक घनाभ की लम्बाई, चौड़ाई एवं गहराई का योग 19 सेमी है, तथा इसके मुख्य विकर्ण का माप 55 सेमी है, तो इसका पृष्ठीय क्षेत्रफल है :",
+        "options": [
+          "361 सेमी 2",
+          "286 सेमी 2",
+          "236 सेमी 2",
+          "340 सेमी 2"
+        ],
+        "needs_review": true
+      },
+      "english": {
+        "question": "The sum of length, breadth and depth of a cuboid is 19 cm and its principal diagonal is 55 cm, then its surface area is :",
+        "options": [
+          "361 cm 2",
+          "286 cm 2",
+          "236 cm 2",
+          "340 cm 2"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 76,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "यदि एक व्यक्ति 8 किमी दक्षिण में जाकर दायीं तरफ मुड़कर 8 किमी जाता है, पुनः बायीं ओर मुड़कर 10 किमी चलता है, तो वह शुरुआती बिन्दु से किस दिशा में है ?",
+        "options": [
+          "पूर्व-दक्षिण",
+          "उत्तर-पूर्व",
+          "उत्तर-दक्षिण",
+          "दक्षिण-पश्चिम"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "If a person walks 8 km towards South then turns right and walks 8 km, again turns left and walks 10 km. In which direction is he from starting point ?",
+        "options": [
+          "East-South",
+          "North-East",
+          "North-South",
+          "South-West Level-2/208 P. T. O."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 77,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "लड़कों की एक पंक्ति में, A बायीं तरफ से 15 वें तथा B दायीं तरफ से चौथे स्थान पर है, एवं A तथा B के मध्य तीन लड़के हैं, C, A के एकदम बायीं ओर है, तो C की स्थिति दायीं ओर से क्या है ?",
+        "options": [
+          "9 वीं",
+          "10 वीं",
+          "12 वीं",
+          "13 वीं"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "In a row of boys, A is 15th from the left and B is fourth from the right. There are three boys between A and B, C is first left of A. What is the position of C from the right ?",
+        "options": [
+          "9th",
+          "10th",
+          "12th",
+          "13th"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 78,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "एक व्यक्ति पूर्व की ओर 2 किमी चलता है फिर वह दक्षिण दिशा में मुड़कर 1 किमी चलता है फिर वह पूर्व दिशा में मुड़कर 2 किमी चलता है, उसके बाद वह उत्तर दिशा में मुड़कर 4 किमी चलता है। अब वह प्रारम्भिक बिन्दु से कितनी दूर खड़ा है ?",
+        "options": [
+          "5 किमी",
+          "6 किमी",
+          "3 किमी",
+          "4 किमी"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "A person walks 2 km towards East and then he turns to South an d walk 1 km. Again he turns to East and walks 2 km after that he turns to North and walk 4 km. Now how far is he from his starting point ?",
+        "options": [
+          "5 km",
+          "6 km",
+          "3 km",
+          "4 km"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 79,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "यदि W त्र 23, STRONG त्र 93, तो WEAK बराबर है :",
+        "options": [
+          "40",
+          "41",
+          "43",
+          "44"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "If W = 23, STRONG = 93, then WEAK is equal to :",
+        "options": [
+          "40",
+          "41",
+          "43",
+          "44"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 80,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "यदि 5315 त्र+ंं ए तो 22 25 19ंं + का मान है :",
+        "options": [
+          "551",
+          "529",
+          "552",
+          "539"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "If 5315 =+ aa , then the value of 2 2 25 19 a a + is :",
+        "options": [
+          "551",
+          "529",
+          "552",
+          "539"
+        ],
+        "needs_review": true
+      }
+    },
+    {
+      "number": 81,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "महिला खिलाड़ी को विवाह के अवसर पर ‘मुख्यमंत्री विवाह शगुन योजना’ के तहत दी जाने वाली राशि है :",
+        "options": [
+          "11,000 रुपये",
+          "21,000 रुपये",
+          "31,000 रुपये",
+          "51,000 रुपये"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "The amount which is given to the sports woman on the occasion of marriage under 'Mukhyamantri Vivah Shagun Yojna' :",
+        "options": [
+          "Rs. 11,000",
+          "Rs. 21,000",
+          "Rs. 31,000",
+          "Rs. 51,000 Level-2/208"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 82,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "1857 की क्रान्ति के नायक अब्दुर्रहमान खाँ संबद्ध थे :",
+        "options": [
+          "बहादुरगढ़ से",
+          "फर्रुखनगर से",
+          "झज्जर से",
+          "यमुनानगर से"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "The hero of 1857 Revolution Abdurrahman Khan was related to :",
+        "options": [
+          "Bahadurgarh",
+          "Farrukhnagar",
+          "Jhajjar",
+          "Yamunanagar"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 83,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "फरवरीए 2021 में आयोजित ‘ 36 वीं राष्ट्रीय जूनियर एथलेटिक्स चैम्पियनशिप’ में हरियाणा राज्य ने कितने स्वर्ण पदक जीते ?",
+        "options": [
+          "13",
+          "18",
+          "21",
+          "24"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "How many gold medals were won by Haryana state in the '36th National Junior Athletics Championship', which was held in February, 2021 ?",
+        "options": [
+          "13",
+          "18",
+          "21",
+          "24"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 84,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "निम्नलिखित में से कौन हरियाणा के सर्वाधिक अवधि के लिए राज्यपाल रहे हैं ?",
+        "options": [
+          "बी० एन० चक्रवर्ती",
+          "ए० आर० किदवई",
+          "जगन्नाथ पहाड़िया",
+          "कप्तान सिंह सोलंकी"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who among the following was the longest serving Governor of Haryana ?",
+        "options": [
+          "B. N. Chakraborty",
+          "A. R. Kidwai",
+          "Jagannath Pahadia",
+          "Kaptan Singh Solanki"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 85,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "हरियाणा साहित्य अकादमी के बारे में अधोलिखित कथनों को पढ़िए :\n(i) मुख्यमंत्री अकादमी के अ ध्यक्ष के रूप में कार्य करते हैं।\n(ii) ‘हरिगंधा’ अकादमी की पत्रिका है।\nसही कूट चुनिए :",
+        "options": [
+          "केवल कथन (i) सही है",
+          "केवल कथन (ii) सही है",
+          "न ही (i) और न ही (ii) सही है",
+          "दोनों कथन सही हैं"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Read the following statements about Haryana Sahitya Academy :\n(i) The Chief Minister serves as the President of the academy.\n(ii) 'Harigandha' is the Magazine of the academy.\nChoose the correct code :",
+        "options": [
+          "Only statement (i) is correct",
+          "Only statement (ii) is correct",
+          "Neither (i) nor (ii) is correct",
+          "Both the statements are correct"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 86,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "‘पंचवटी’ नामक तीर्थस्थल हरियाणा में कहाँ स्थित है ?",
+        "options": [
+          "पलवल में",
+          "अंबाला में",
+          "हथीन में",
+          "बल्लभगढ़ में"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Where the 'Panchwati' pilgrimage site is located in Haryana ?",
+        "options": [
+          "In Palwal",
+          "In Ambala",
+          "In Hathin",
+          "In Ballabhgarh Level-2/208 P. T. O."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 87,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "‘चिंकारा प्रजनन केन्द्र’ किस जिले में स्थित है ?",
+        "options": [
+          "कैथल",
+          "पंचकुला",
+          "हिसार",
+          "भिवानी"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "In which district the 'Chinkara Breeding Centre' is situated ?",
+        "options": [
+          "Kaithal",
+          "Panchkula",
+          "Hisar",
+          "Bhiwani"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 88,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "हरियाणा की मंत्री परिषद् में न्यूनतम सदस्य हो सकते हैं :",
+        "options": [
+          "10",
+          "12",
+          "14",
+          "06"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "The minimum number of members in the Council of Minister of Haryana can be :",
+        "options": [
+          "10",
+          "12",
+          "14",
+          "06"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 89,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "निम्नलिखित में से कौन-सा/कौन-से युग्म सही है/हैं ?\n(i) राज्य पशु – काला हिरण\n(ii) सरस्वती वन्य जीव अभयारण्य – कैथल\n(iii) नाहर वन्य जीव अभयारण्य – झज्जर\nसही कूट का चयन कीजिए :",
+        "options": [
+          "केवल (i)",
+          "(i) और (iii)",
+          "(i) और (ii)",
+          "केवल (iii)"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which of the following pair/pairs is/are true ?\n(i) State Animal – Black buck\n(ii) Saraswati Wild Life Sanctuary – Kaithal\n(iii) Nahar Wild Life Sanctuary – Jhajjar\nChoose the correct code :",
+        "options": [
+          "Only (i)",
+          "(i) and (iii)",
+          "(i) and (ii)",
+          "Only (iii)"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 90,
+      "part": "III",
+      "subject": null,
+      "hindi": {
+        "question": "निम्नलिखित को सुमेलित कीजिए : नाम स्थान\n(A) बीरबल का रंग महल (i) नारनौल\n(B) आध्यात्मिक संग्रहालय\n(ii) गुरुग्राम\n(C) चोर गुम्बद (iii) यमुनानगर\n(D) सोहना का किला (iv) पानीपत कूट :\n(A) (B) (C) (D)",
+        "options": [
+          "(ii) (iii) (iv) (i)",
+          "(iii) (iv) (i) (ii)",
+          "(iv) (ii) (iii) (i)",
+          "(iii) (ii) (i) (iv)"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Match the following : Name Place\n(A) Birbal's Rang Mahal\n(i) Narnaul\n(B) Spiritual Museum (ii) Gurugram\n(C) Chor Gumbad (iii) Yamunanagar\n(D) Sohna Fort (iv) Panipat Code :\n(A) (B) (C) (D)",
+        "options": [
+          "(ii) (iii) (iv) (i)",
+          "(iii) (iv) (i) (ii)",
+          "(iv) (ii) (iii) (i)",
+          "(iii) (ii) (i) (iv) Level-2/208"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 91,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "सम्मित सन्तुलन का सर्वश्रेष्ठ उदाहरण है :",
+        "options": [
+          "ताजमहल",
+          "आगरा किला",
+          "रॉक गार्डन",
+          "अजंता"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "The best example of symmetrical balance is :",
+        "options": [
+          "Tajmahal",
+          "Agra Fort",
+          "Rock Garden",
+          "Ajanta"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 92,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "द्विआयामी से क्या तात्पर्य है ?",
+        "options": [
+          "लम्बाई × चौड़ाई",
+          "चौड़ाई × गहराई",
+          "लम्बाई × चौड़ाई × गहराई",
+          "चौड़ाई × ऊँचाई"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "What is meant by two dimensional ?",
+        "options": [
+          "Length × width",
+          "Width × depth",
+          "Length × width × depth",
+          "Width × height"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 93,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "‘दिल्ली शिल्पी चक्र’ की स्थापना कब की गई थी ?",
+        "options": [
+          "1947",
+          "1949",
+          "1950",
+          "1957"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "When was 'Delhi Shilpi Chakra' established ?",
+        "options": [
+          "1947",
+          "1949",
+          "1950",
+          "1957"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 94,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "कौन -सा शिल्प भारत के राष्ट्रीय प्रतीक के रूप में जाना जाता है ?",
+        "options": [
+          "अशोक स्तम्भ",
+          "अमरावती स्तूप",
+          "साँची स्तूप",
+          "पीतलखोरा"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which sculpture is known as National Emblem of India ?",
+        "options": [
+          "Ashoka Pillar",
+          "Amravati Stupa",
+          "Sanchi Stupa",
+          "Pitalkhora"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 95,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "निम्न में से ताड़पत्रीय चित्र किस शैली की विशेषता है ?",
+        "options": [
+          "कम्पनी शैली",
+          "पाल शैली",
+          "कोटा शैली",
+          "बंगाल शैली"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which of the following style is characteristic of palm leaf painting ?",
+        "options": [
+          "Company style",
+          "Pal style",
+          "Kota style",
+          "Bengal style Level-2/208 P. T. O."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 96,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "‘फ्रेस्को’ क्या है ?",
+        "options": [
+          "शिल्प",
+          "फोटोग्राफी",
+          "म्यूरल पद्धति",
+          "मुद्रण"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "What is 'Fresco' ?",
+        "options": [
+          "Craft",
+          "Photography",
+          "Mural-technique",
+          "Print"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 97,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "‘पोत’ से आप क्या समझते हैं ?",
+        "options": [
+          "आयतन",
+          "धरातलीय गुण",
+          "रेखीय गुण",
+          "रंगीय सघनता"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "What do you mean by 'Texture' ?",
+        "options": [
+          "Volume",
+          "Surfacial value",
+          "Liner value",
+          "Colour density"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 98,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "‘गीतगोविन्द’ के लेखक कौन हैं ?",
+        "options": [
+          "राजा भोज",
+          "जयदेव",
+          "यशोधर पंडित",
+          "वात्स्यायन"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who is the author of 'Geet Govinda' ?",
+        "options": [
+          "Raja Bhoj",
+          "Jai Dev",
+          "Yashodhar Pandit",
+          "Vatsyayana"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 99,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "‘इंडिया एण्ड मॉडर्न आर्ट’ पुस्तक के लेखक कौन हैं ?",
+        "options": [
+          "रबीन्द्रनाथ टैगोर",
+          "आनन्द कुमारस्वामी",
+          "MCYयू० जी० आर्चर",
+          "आर० जी० कॉलिंगवुड"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who is the author of the book 'India and Modern Art' ?",
+        "options": [
+          "Rabindranath Tagore",
+          "Ananda Coomaraswamy",
+          "W. G. Archer",
+          "R. G. Collingwood"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 100,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "गान्धार शिल्प की खोज सर्वप्रथम किसने की ?",
+        "options": [
+          "बी० एन० गोस्वामी",
+          "डॉ० लिथर",
+          "जे० सी० फ्रैंच",
+          "जेम्स टॉड"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who first discovered the Gandhara Craft ?",
+        "options": [
+          "B. N. Goswami",
+          "Dr. Lither",
+          "J. C. French",
+          "James Tod"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 101,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "‘द प्रिंसिपल ऑफ आर्ट’ पुस्तक के लेखक कौन हैं ?",
+        "options": [
+          "एन० सी० मेहता",
+          "आर० जी० कलिंगवुड",
+          "ई० बी० हैवेल",
+          "स्टेला क्रेमरिश"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who is the author of the book 'The Principles of Art' ?",
+        "options": [
+          "N. C. Mehta",
+          "R. G. Collingwood",
+          "E. B. Havell",
+          "Stella Kramrisch Level-2/208"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 102,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "ऐलोरा की गुफाएँ किस राज्य में स्थित हैं ?",
+        "options": [
+          "राजस्थान",
+          "हरियाणा",
+          "मध्य प्रदेश",
+          "महाराष्ट्र"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Ellora caves are situated in which state ?",
+        "options": [
+          "Rajasthan",
+          "Haryana",
+          "Madhya Pradesh",
+          "Maharashtra"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 103,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "‘परदाज़’ सम्बन्धित है :",
+        "options": [
+          "राजस्थानी शैली से",
+          "मुगल शैली से",
+          "काँगड़ा शैली से",
+          "स्वांग से"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "'Pardaz' is related to :",
+        "options": [
+          "Rajasthani style",
+          "Mughal style",
+          "Kangra style",
+          "Swang"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 104,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "भारतीय मूर्तिकला शैलियों का सही कालक्रम पहचानिये :",
+        "options": [
+          "मौर्य काल, शुंग काल, कुषाण काल, गुप्त काल",
+          "कुषाण काल, शुंग काल, मौर्य काल, गुप्त काल",
+          "गुप्त काल, शुंग काल, कुषाण काल, मौर्य काल",
+          "मौर्य काल, गुप्त काल, शुंग काल, कुषाण काल"
+        ],
+        "needs_review": true
+      },
+      "english": {
+        "question": "Select the correct chronological sequence of Indian sculptural styles :",
+        "options": [
+          "Maurya period, Shung period, Kushan period, Gupta period",
+          "Kushan period, Shung period, Maurya period, Gupta period",
+          "Gupta period, Shung period Kushan period, Maurya period",
+          "Maurya period, Gupta period, Shung period, Kushan period"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 105,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "नाट्यशास्त्र किसने लिखा था ?",
+        "options": [
+          "भरतमुनि",
+          "महर्षि पाणिनि",
+          "अरस्तु",
+          "रबिन्द्रनाथ टैगोर"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who wrote the Natyashastra ?",
+        "options": [
+          "Bharat Muni",
+          "Maharshi Panini",
+          "Aristotle",
+          "Rabindranath Tagore"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 106,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "‘कृपाल -कुंभ’ कहाँ अवस्थित है ?",
+        "options": [
+          "जयपुर",
+          "जबलपुर",
+          "जमशेदपुर",
+          "जैसलमेर"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Where is 'Kripal Kumbh' located ?",
+        "options": [
+          "Jaipur",
+          "Jabalpur",
+          "Jamshedpur",
+          "Jaisalmer Level-2/208 P. T. O."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 107,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "सिल्क स्क्रीन प्रिटिंग किस अन्य नाम से भी जानी जाती है ?",
+        "options": [
+          "ओलियोग्राफी",
+          "लिथोग्राफी",
+          "सेरीग्राफी",
+          "कोलोग्राफी"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "By what other name is silk screen printing also known ?",
+        "options": [
+          "Oleography",
+          "Lithography",
+          "Serigraphy",
+          "Collography"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 108,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "चैत्य गुफाओं का उपयोग किस उद्देश्य हेतु होता था ?",
+        "options": [
+          "चित्रण",
+          "क्रीड़ा",
+          "पूजा",
+          "निवास"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Chatiya Caves were used for which purpose ?",
+        "options": [
+          "Painting",
+          "Playing",
+          "Worship",
+          "Residing"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 109,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "प्रसिद्ध ‘नर्तकी’ की मूर्ति सिंधु घाटी सभ्यता में कहाँ पाई गई थी ?",
+        "options": [
+          "मोहनजो-दड़ो",
+          "हड़प्पा",
+          "धोलावीरा",
+          "लरकाना"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Where was the famous sculpture of 'Dancing Girl' of Indus Valley Civilization found ?",
+        "options": [
+          "Mohenjo-daro",
+          "Harappa",
+          "Dholavira",
+          "Larkana"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 110,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "पीले रंग का मानसिक प्रभाव क्या होता है ?",
+        "options": [
+          "प्रेम",
+          "संघर्ष",
+          "प्रकाश",
+          "आनन्द"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "What is the psychological effect of yellow colour ?",
+        "options": [
+          "Love",
+          "Struggle",
+          "Light",
+          "Pleasure"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 111,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "निम्न में से किसने ‘बणी -ठणी’ को राजस्थान की मोनालीसा कहा था ?",
+        "options": [
+          "ऐरिक डिकिंसन",
+          "ब्रुसफुट",
+          "माइकल ओ-डायर",
+          "एडवर्ड हैरी"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who among the following called 'Bani-Thani' as the Monalisa of Rajasthan ?",
+        "options": [
+          "Eric Dickinson",
+          "Brucefoot",
+          "Michael O' Dwyer",
+          "Edward Harry Level-2/208"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 112,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "ज्योतिसार मूर्तिशिल्प किस शहर में है ?",
+        "options": [
+          "पानीपत",
+          "जयपुर",
+          "मणिपुर",
+          "कुरुक्षेत्र"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Jyotisar sculpture is in which city ?",
+        "options": [
+          "Panipat",
+          "Jaipur",
+          "Manipur",
+          "Kurukshetra"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 113,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "दीदारगंज यक्षिणी किस संग्रहालय में रखी हुई है ?",
+        "options": [
+          "राष्ट्रीय संग्रहालय, नई दिल्ली",
+          "अल्बर्ट संग्रहालय, जयपुर, राजस्थान",
+          "पानीपत संग्रहालय, हरियाणा",
+          "पटना संग्रहालय, बिहार"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Didarganj Yakshini is kept in which museum ?",
+        "options": [
+          "National Museum, New Delhi",
+          "Albert Museum, Jaipur, Rajasthan",
+          "Panipat Museum, Haryana",
+          "Patna Museum, Bihar"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 114,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "‘शिव का विषपान’ कृति किसने बनाई ?",
+        "options": [
+          "नन्दलाल बोस",
+          "राजा रवि वर्मा",
+          "के० एच० आरा",
+          "रामकुमार"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who painted the painting 'Shiva ka Vishpan' ?",
+        "options": [
+          "Nandlal Bose",
+          "Raja Ravi Verma",
+          "K. H. Ara",
+          "Ramkumar"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 115,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "लिनसीड ऑयल प्रयुक्त होता है ?",
+        "options": [
+          "तैल रंग में",
+          "एक्रेलिक रंग में",
+          "टेम्परा में",
+          "प्रिन्ट मेंकिग में"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Linseed oil is used in :",
+        "options": [
+          "Oil colour",
+          "Acrylic colour",
+          "Temp era",
+          "Print making"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 116,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "‘थ्री सिस्टर’ नामक चित्र का चित्रकार कौन है ?",
+        "options": [
+          "अमृता शेरगिल",
+          "यामिनी राय",
+          "अर्पिता सिंह",
+          "एम० एफ० हुसैन"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who is the artist of 'Three Sister' painting ?",
+        "options": [
+          "Amrita Shergil",
+          "Yamini Roy",
+          "Arpita Singh",
+          "M. F. Hussain"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 117,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "कल्पसूत्र पोथी किस धर्म से सम्बन्धित है ?",
+        "options": [
+          "बौद्ध",
+          "हिन्दू",
+          "जैन",
+          "सिख"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Kalpa-sutra pothi is related to which religion ?",
+        "options": [
+          "Bauddh",
+          "Hindu",
+          "Jain",
+          "Sikh Level-2/208 P. T. O."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 118,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "अजन्ता गुफाओं की खोज किसने की ?",
+        "options": [
+          "स्टैला क्रेमरिश",
+          "जे० सी० फ्रैंच",
+          "जॉन स्मिथ",
+          "कार्ल जमशेद खण्डालावाला"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who discovered the Ajanta caves ?",
+        "options": [
+          "Stella Kramrisch",
+          "J. C. French",
+          "John Smith",
+          "Karl Jamshed Khandalawala"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 119,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "‘भारत माता’ का चित्र किसने चित्रित किया था ?",
+        "options": [
+          "एम० एफ० हुसैन",
+          "अमृता शेरगिल",
+          "अबनीन्द्रनाथ टैगोर",
+          "राजा रवि वर्मा"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who painted 'Mother India' painting ?",
+        "options": [
+          "M. F. Hussain",
+          "Amrita Shergil",
+          "Abanindranath Tagore",
+          "Raja Ravi Verma"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 120,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "‘हिस्ट्री ऑफ इंडियन आर्ट’ पुस्तक के लेखक कौन हैं ?",
+        "options": [
+          "स्टेला क्रेमरिश",
+          "जे० सी० फ्रैंच",
+          "आर्चर",
+          "आनन्द के० कुमारस्वामी"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who is the author of the book 'History of Indian Art' ?",
+        "options": [
+          "Stella Kramrisch",
+          "J. C. French",
+          "Archer",
+          "Ananda K. Coomaraswamy"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 121,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "रेखा जो असुरक्षा, अस्पष्टता, व्याकुलता, संघर्ष, क्षणिकता व आघात की द्योतक है :",
+        "options": [
+          "कोणीय",
+          "एकपुंजीय",
+          "तिरछी",
+          "चक्राकार"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Line which signifies insecurity, confusion, agitation, struggle, momentum and dash is :",
+        "options": [
+          "Angular",
+          "Radial",
+          "Diagonal",
+          "Spiral"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 122,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "वात्स्यायन के कामसूत्र में वर्णित चौसठ कलाओं में चित्रकला का स्थान कौन -सा है ?",
+        "options": [
+          "3",
+          "2",
+          "4",
+          "1"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "What is the place of painting in the sixty-four arts mentioned in Vatsyayana's Kamasutra ?",
+        "options": [
+          "3",
+          "2",
+          "4",
+          "1"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 123,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "निम्नलिखित में से किसका मेल सही है ?",
+        "options": [
+          "जमीन - एम० एफ० हुसैन",
+          "नृत्य करती लड़की - टेराकोटा",
+          "विकर्ण - एस० एच० रज़ा",
+          "बणी-ठणी - के० के० हेब्बार"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which of the following is correctly matched ?",
+        "options": [
+          "Zameen – M. F. Hussain",
+          "Dancing Girl – Terracotta",
+          "Diagonal – S. H. Raza",
+          "Bani-Thani – K. K. Hebbar Level-2/208"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 124,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "निम्न में से प्रग्रामी (अग्रगामी) रंग कौन -सा है ?",
+        "options": [
+          "सफेद",
+          "लाल",
+          "आसमानी",
+          "हरा"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which of the following is the Advancing colour ?",
+        "options": [
+          "White",
+          "Red",
+          "Sky Blue",
+          "Green"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 125,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "भारतीय चित्रकला के छः अंगों में ‘अनुपात’ शब्द का क्या अर्थ है ?",
+        "options": [
+          "ठीक अनुपात, नाप तथा बनावट",
+          "भाव",
+          "सन्तुलन",
+          "सामंजस्य"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "What is the meaning of 'Proportion' in Six Limbs of Indian painting ?",
+        "options": [
+          "A correct proportion, measure and structure",
+          "Expression",
+          "Balance",
+          "Harmony"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 126,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "रंग जो वर्ण, ज्ञान, वीरता, व प्रेरणा को दर्शाता है :",
+        "options": [
+          "हरा",
+          "पीला",
+          "नारंगी",
+          "नील"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Colour which depicts character, knowledge, bravery and inspiration is :",
+        "options": [
+          "Green",
+          "Yellow",
+          "Orange",
+          "Indigo"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 127,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "निम्नलिखित में से कौन एक प्रागैतिहासिक चित्रकला की विशेषता नहीं है ?",
+        "options": [
+          "प्रतीकात्मकता",
+          "शिकार के दृश्य",
+          "गुहाचित्र",
+          "जलरंग प्रयोग"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which one of the following is not a characteristic of prehistoric paintings ?",
+        "options": [
+          "Symbolism",
+          "Hunting scene",
+          "Cave painting",
+          "Water colour experiment"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 128,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "शरीर पर सुई से गुदवाये हुए पैटर्न को कहा जाता है :",
+        "options": [
+          "फेस पेन्टिंग",
+          "मांडणा",
+          "गोदना",
+          "अल्पना"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "The pattern punctured pricked on the body with a needle is called :",
+        "options": [
+          "Face Painting",
+          "Mandana",
+          "Godna",
+          "Alpana Level-2/208 P. T. O."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 129,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "कालीघाट पेंटिंग के कलाकार के रूप में जाने जाते हैं :",
+        "options": [
+          "पटुआ",
+          "चूनागर",
+          "कारीगर",
+          "चितेरा"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "The artist of Kalighat paintings are known as :",
+        "options": [
+          "Patua",
+          "Chunagar",
+          "Karigar",
+          "Chitera"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 130,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "तान (टोन) द्योतक है ?",
+        "options": [
+          "रंग की तीव्रता",
+          "हल्केपन व गहरेपन का",
+          "प्रकाश का गुण",
+          "स्थितिजन्य लघुता"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "The tone depicts :",
+        "options": [
+          "Intensity of colour",
+          "Lightness & Darkness",
+          "Quality of light",
+          "Foreshortening"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 131,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "भारत कला भवन कहाँ अवस्थित है ?",
+        "options": [
+          "भोपाल",
+          "वाराणसी",
+          "दिल्ली",
+          "चण्डीगढ़"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Where is Bharat Kala Bhawan located ?",
+        "options": [
+          "Bhopal",
+          "Varanasi",
+          "Delhi",
+          "Chandigarh"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 132,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "रॉक गार्डन के संस्थापक हैं :",
+        "options": [
+          "नेक चन्द सैनी",
+          "गुलाब चन्द",
+          "फूल चन्द",
+          "टेक चन्द"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "The founder of Rock Garden is :",
+        "options": [
+          "Nek Chand Saini",
+          "Gulab Chand",
+          "Phool Chand",
+          "Tek Chand"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 133,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "ड्राई-प्वाइंट सम्बन्धित है :",
+        "options": [
+          "चित्र",
+          "भित्ति चित्र",
+          "प्रिन्ट मेकिंग",
+          "लिथोग्राफी"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Dry-point is related to :",
+        "options": [
+          "Painting",
+          "Wall painting",
+          "Print making",
+          "Lithography"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 134,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "निम्न में कौन -सा एक प्राथमिक रंग है ?",
+        "options": [
+          "गुलाबी",
+          "नीला",
+          "हरा",
+          "सफेद"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which one is primary colour ?",
+        "options": [
+          "Pink",
+          "Blue",
+          "Green",
+          "White Level-2/208"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 135,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "सही युग्म मिलाइए :\n(a) रंगोली (i) गुजरात\n(b) सांथिया (ii) राजस्थान\n(c) माण्डणा (iii) महाराष्ट्र\n(d) अल्पना (iv) बंगाल",
+        "options": [
+          "a-iv, b-iii, c-ii, d-i",
+          "a-iii, b-i, c-ii, d-iv",
+          "a-ii, b-iii c-iv, d-i",
+          "a-i, b-iii, c-ii, d-iv"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Match the correct pairs :\n(a) Rangoli (i) Gujarat\n(b) Santhia (ii) Rajasthan\n(c) Mandana (iii) Maharashtra\n(d) Alpana (iv) Bengal",
+        "options": [
+          "a-iv, b-iii, c-ii, d-i",
+          "a-iii, b-i, c-ii, d-iv",
+          "a-ii, b-iii c-iv, d-i",
+          "a-i, b-iii, c-ii, d-iv"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 136,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "निम्न में काँगड़ा शैली का कलाकार है :",
+        "options": [
+          "पुरखू",
+          "दसवन्त",
+          "मन्सूर",
+          "ईश्वरीलाल"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Among the following is artist of Kangra style :",
+        "options": [
+          "Purkhu",
+          "Daswant",
+          "Mansur",
+          "Ishwarilal"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 137,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "जहाँगीर काल में पक्षी-चित्रण के लिए कौन -सा चित्रकार प्रसिद्ध था ?",
+        "options": [
+          "उस्ताद मंसूर",
+          "दसवन्त",
+          "मानकू",
+          "अबुल हसन"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which painter was famous for bird painting in Jahangir's period ?",
+        "options": [
+          "Ustad Mansur",
+          "Daswant",
+          "Manku",
+          "Abul Hassan"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 138,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "भारत में सर्वप्रथम किस विद्वान ने मद्रास के समीप प्रस्तर युग के औजार की खोज की थी ?",
+        "options": [
+          "निहार रंजन रे",
+          "ब्रुसफुट",
+          "सी० शिवरामामूर्ति",
+          "स्टेला क्रेमरिश"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Who was the first scholar in India to discover stone age tools near Madras ?",
+        "options": [
+          "Nihar Ranjan Ray",
+          "Brucefoot",
+          "C. Shivramamurti",
+          "Stella Kramrisch Level-2/208 P. T. O."
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 139,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "इन्द्रधनुष के रंगों का सही क्रम पहचानिये :",
+        "options": [
+          "बैंगनी, नील, नीला, हरा, नारंगी, लाल, पीला",
+          "पीला, नील, नीला, हरा, नारंगी, लाल, बैंगनी",
+          "बैंगनी, नील, नीला, हरा, पीला, नारंगी, लाल",
+          "हरा, बैंगनी, नील, नीला, पीला, लाल, नारंगी"
+        ],
+        "needs_review": true
+      },
+      "english": {
+        "question": "Select the correct sequence of colours occurred in Rainbow :",
+        "options": [
+          "Violet, Indigo, Blue, Green, Orange, Red, Yellow",
+          "Yellow, Indigo, Blue, Green, Orange, Red, Violet",
+          "Violet, Indigo, Blue, Green, Yellow, Orange, Red",
+          "Green, Violet, Indigo, Blue, Yellow, Red, Orange"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 140,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "‘स्वर्णिम आयत का सिद्धान्त’ प्रतिपादित किया था :",
+        "options": [
+          "ल्युका पाचिओली",
+          "मुल्कराज आनन्द",
+          "सी० शिवरामामूर्ति",
+          "यूक्लिड"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "'Principal of Golden Section' was propounded by :",
+        "options": [
+          "Luca Pacioli",
+          "Mulk Raj Anand",
+          "C. Shivramamurti",
+          "Euclid"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 141,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "जलरंग की वॉश शैली का प्रचार किस प्रदेश से हुआ ?",
+        "options": [
+          "बंगाल",
+          "दिल्ली",
+          "राजस्थान",
+          "हरियाणा"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "From which state the wash style of watercolor was propagated ?",
+        "options": [
+          "Bengal",
+          "Delhi",
+          "Rajasthan",
+          "Haryana"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 142,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "कौन -सी सभ्यता को पकाई मिट्टी के बर्तनों की सभ्यता कहा जाता है ?",
+        "options": [
+          "मेसोपोटामिया",
+          "सिंधुघाटी",
+          "मि ò",
+          "युनान"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which civilization is also known as the civilization of baked pottery ?",
+        "options": [
+          "Mesopotamia",
+          "Indus Valley",
+          "Egypt",
+          "Greek"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 143,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "‘इंडियन सोसाइटी ऑफ ओरियन्टल आर्ट’ की स्थापना किस वर्ष हुई थी ?",
+        "options": [
+          "1906",
+          "1907",
+          "1908",
+          "1909"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "In which year was the 'Indian Society of Oriental Art' established ?",
+        "options": [
+          "1906",
+          "1907",
+          "1908",
+          "1909"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 144,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "लिंगराज मन्दिर कहाँ स्थित है ?",
+        "options": [
+          "भुवनेश्वर",
+          "ओसियां",
+          "कोणार्क",
+          "दिल्ली"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Where Lingaraja temple is situated ?",
+        "options": [
+          "Bhubaneswar",
+          "Osian",
+          "Konark",
+          "Delhi Level-2/208"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 145,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "उस कलाकार का नाम जिसको भारत में घनवाद को विकसित करने हेतु जाना जाता है ?",
+        "options": [
+          "असित कुमार हाल्दार",
+          "नन्दलाल बोस",
+          "गगनेन्द्रनाथ टैगोर",
+          "यामिनी रॉय"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Name the artist who is famous for developing cubism in India ?",
+        "options": [
+          "Asit Kumar Haldar",
+          "Nandlal Bose",
+          "Gaganendranath Tagore",
+          "Yamini Roy"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 146,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "प्रसिद्ध चित्र ‘बोधिसत्व पद्मपाणि’ अजन्ता की कौन -सी गुफा में चित्रित है ?",
+        "options": [
+          "गुफा संख्या – 2",
+          "गुफा संख्या – 1",
+          "गुफा संख्या – 7",
+          "गुफा संख्या – 8"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "In which Cave No. of Ajanta the famous painting of 'Bodhisattva Padmapani' is painted ?",
+        "options": [
+          "Cave No. - 2",
+          "Cave No. - 1",
+          "Cave No. - 7",
+          "Cave No. - 8"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 147,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "किस लघुचित्र शैली में मुख्यतः शिकार विषय से सम्बन्धित चित्रों का निर्माण किया गया है ?",
+        "options": [
+          "कांगड़ा",
+          "कोटा",
+          "पाल",
+          "अपभ्रंश"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Which of the miniature style has largely produced painting on hunting theme ?",
+        "options": [
+          "Kangra",
+          "Kota",
+          "Pal",
+          "Apbhransh"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 148,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "‘अनवार -ए-सुहैली’ पुस्तक किस भारतीय कथा पर आधारित है ?",
+        "options": [
+          "पंचतन्त्र",
+          "जातक",
+          "सुन्दरबन",
+          "नल दमयन्ती"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "On which Indian story is 'Anwar-A- Suheli' based ?",
+        "options": [
+          "Panchatantra",
+          "Jataka",
+          "Sundarban",
+          "Nala Damyanti"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 149,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "राजा रवि वर्मा ने लिथोग्राफ प्रेस कहाँ खोला था ?",
+        "options": [
+          "सोनीपत",
+          "मुम्बई",
+          "हैदराबाद",
+          "जयपुर"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Where did Raja Ravi Verma open the lithograph press ?",
+        "options": [
+          "Sonipat",
+          "Mumbai",
+          "Hyderabad",
+          "Jaipur"
+        ],
+        "needs_review": false
+      }
+    },
+    {
+      "number": 150,
+      "part": "IV",
+      "subject": null,
+      "hindi": {
+        "question": "चित्रकला के तत्त्वों को सही क्रम में चुनिये :",
+        "options": [
+          "पोत, रेखा, अन्तराल, रंग, तान, रूप",
+          "तान, पोत, अन्तराल, रेखा, रंग, रूप",
+          "रेखा, रूप, रंग, तान, पोत, अन्तराल",
+          "अन्तराल, रंग, रूप, तान, पोत, रेखा"
+        ],
+        "needs_review": false
+      },
+      "english": {
+        "question": "Select the correct order of elements of painting :",
+        "options": [
+          "Texture, Line, Space, Colour, Tone, Form",
+          "Tone, Texture, Space, Line, Colour, Form",
+          "Line, Form, Colour, Tone, Texture, Space",
+          "Space, Colour, Form, Tone, Texture, Line"
+        ],
+        "needs_review": false
+      }
+    }
+  ]
+}

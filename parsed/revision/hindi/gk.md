@@ -1,11 +1,13 @@
 # HTET लेवल-2 (TGT) – मुख्य विषय (भाषा और सामान्य अध्ययन)
 
-गहन रिवीजन अध्याय: [gk/](gk/)
+> **खंड II — भाषाएँ:** 30 प्रश्न · 30 अंक · 20% भार  
+> हिंदी: 15 प्रश्न · अंग्रेज़ी: 15 प्रश्न  
+> **खंड III — सामान्य अध्ययन:** 30 प्रश्न · 30 अंक · 20% भार  
+> गणित: 10 प्रश्न · तर्कशक्ति: 10 प्रश्न · हरियाणा GK: 10 प्रश्न
 
 ## खंड II: भाषाएँ (हिंदी और अंग्रेज़ी)
 
-30 प्रश्न | 30 अंक | 20% भार
-(15 प्रश्न हिंदी + 15 प्रश्न अंग्रेज़ी; कक्षा 6–8 के शिक्षण स्तर के अनुसार बुनियादी भाषा दक्षता पर केंद्रित)
+कक्षा 6–8 के शिक्षण स्तर के अनुसार बुनियादी भाषा दक्षता पर केंद्रित।
 
 ### हिंदी – उच्च प्राथमिकता वाले विषय
 
@@ -45,7 +47,7 @@
 
 ## खंड III: सामान्य अध्ययन (General Studies)
 
-30 प्रश्न | 30 अंक | 20% भार (10-10 प्रश्नों के 3 बराबर भागों में विभाजित)
+तीन समान भागों में विभाजित: गणित, तर्कशक्ति और हरियाणा GK — प्रत्येक से 10 प्रश्न।
 
 ### 1. मात्रात्मक अभियोग्यता / गणित (Quantitative Aptitude – 10 प्रश्न)
 
@@ -91,3 +93,33 @@
 | अर्थव्यवस्था | कृषि (प्रमुख फसलें), उद्योग, राष्ट्रीय उद्यान और वन्यजीव अभयारण्य। |
 | समसामयिकी (Current Affairs) | हरियाणा सरकार की नवीनतम योजनाएँ (शिक्षा, कृषि, महिला सशक्तिकरण), हालिया नियुक्तियाँ, खेल, पुरस्कार (पिछले 6–8 माह)। |
 | विविध | विश्वविद्यालय, स्टेडियम, हरियाणा के प्रसिद्ध व्यक्तित्व। |
+
+## गहन अध्ययन के लिए फ़ाइलें
+
+पूरा अध्याय क्रम और अध्ययन मार्गदर्शिका: [विषय-सूची और अध्ययन क्रम](gk/README.md)
+
+### भाषाएँ
+
+- [हिंदी व्याकरण — शब्द और वाक्य](gk/01-hindi-grammar.md)
+- [हिंदी शब्दावली, वर्तनी और साहित्यिक बिंब](gk/02-hindi-vocabulary.md)
+- [English Grammar — Tenses to Narration](gk/03-english-grammar.md)
+- [English Vocabulary and Comprehension](gk/04-english-vocabulary.md)
+
+### गणित
+
+- [Percentage, Ratio and Proportion](gk/05-percentage-ratio.md)
+- [Profit-Loss, Interest and Average](gk/06-profit-interest-average.md)
+- [Time-Work and Time-Speed-Distance](gk/07-time-work-speed.md)
+- [Number System, Fractions, Mensuration and Ages](gk/08-number-fractions-mensuration.md)
+
+### तर्कशक्ति
+
+- [Coding, Series and Analogies](gk/09-coding-series-analogy.md)
+- [Blood Relations, Directions and Ranking](gk/10-relations-directions-ranking.md)
+- [Syllogism, Seating, Venn and Classification](gk/11-logic-seating-venn.md)
+
+### हरियाणा GK और अभ्यास
+
+- [हरियाणा का इतिहास और भूगोल](gk/12-haryana-history-geography.md)
+- [हरियाणा संस्कृति, शासन, अर्थव्यवस्था और समसामयिकी](gk/13-haryana-culture-polity-economy.md)
+- [अभ्यास बैंक, स्मृति-सूत्र और अंतिम रणनीति](gk/14-practice-strategy.md)

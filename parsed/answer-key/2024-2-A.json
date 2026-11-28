@@ -43,7 +43,7 @@
     },
     {
       "number": 10,
-      "option": 3
+      "option": 2
     },
     {
       "number": 11,
@@ -131,11 +131,11 @@
     },
     {
       "number": 32,
-      "option": 2
+      "option": 3
     },
     {
       "number": 33,
-      "option": 1
+      "option": 2
     },
     {
       "number": 34,
@@ -147,19 +147,19 @@
     },
     {
       "number": 36,
-      "option": 4
+      "option": 1
     },
     {
       "number": 37,
-      "option": 3
+      "option": 4
     },
     {
       "number": 38,
-      "option": 3
+      "option": 2
     },
     {
       "number": 39,
-      "option": 4
+      "option": 2
     },
     {
       "number": 40,
@@ -175,15 +175,15 @@
     },
     {
       "number": 43,
-      "option": 1
+      "option": 2
     },
     {
       "number": 44,
-      "option": 4
+      "option": 1
     },
     {
       "number": 45,
-      "option": 4
+      "option": 1
     },
     {
       "number": 46,
@@ -203,35 +203,35 @@
     },
     {
       "number": 50,
-      "option": 4
-    },
-    {
-      "number": 51,
-      "option": 3
-    },
-    {
-      "number": 52,
-      "option": 2
-    },
-    {
-      "number": 53,
-      "option": 4
-    },
-    {
-      "number": 54,
-      "option": 2
-    },
-    {
-      "number": 55,
       "option": 1
     },
     {
-      "number": 56,
+      "number": 51,
+      "option": 2
+    },
+    {
+      "number": 52,
+      "option": 4
+    },
+    {
+      "number": 53,
       "option": 3
     },
     {
-      "number": 57,
+      "number": 54,
+      "option": 1
+    },
+    {
+      "number": 55,
+      "option": 3
+    },
+    {
+      "number": 56,
       "option": 2
+    },
+    {
+      "number": 57,
+      "option": 1
     },
     {
       "number": 58,
@@ -239,11 +239,11 @@
     },
     {
       "number": 59,
-      "option": 4
+      "option": 2
     },
     {
       "number": 60,
-      "option": 2
+      "option": 4
     },
     {
       "number": 61,
@@ -259,7 +259,7 @@
     },
     {
       "number": 64,
-      "option": 4
+      "option": 3
     },
     {
       "number": 65,
@@ -275,16 +275,15 @@
     },
     {
       "number": 68,
-      "option": null,
-      "note": "Coding rule is not determinable from the supplied text."
+      "option": 1
     },
     {
       "number": 69,
-      "option": 2
+      "option": 1
     },
     {
       "number": 70,
-      "option": 3
+      "option": 2
     },
     {
       "number": 71,
@@ -292,7 +291,7 @@
     },
     {
       "number": 72,
-      "option": 2
+      "option": 4
     },
     {
       "number": 73,
@@ -300,20 +299,19 @@
     },
     {
       "number": 74,
-      "option": 2
+      "option": 1
     },
     {
       "number": 75,
-      "option": null,
-      "note": "The OCR/LaTeX rendering of the trigonometric expression is ambiguous."
+      "option": 4
     },
     {
       "number": 76,
-      "option": 1
+      "option": 3
     },
     {
       "number": 77,
-      "option": 1
+      "option": 3
     },
     {
       "number": 78,
@@ -321,24 +319,23 @@
     },
     {
       "number": 79,
-      "option": null,
-      "note": "The radical expression is malformed in the parsed question."
+      "option": 1
     },
     {
       "number": 80,
-      "option": 1
+      "option": 2
     },
     {
       "number": 81,
-      "option": 1
+      "option": 4
     },
     {
       "number": 82,
-      "option": 1
+      "option": 2
     },
     {
       "number": 83,
-      "option": 3
+      "option": 1
     },
     {
       "number": 84,
@@ -354,11 +351,11 @@
     },
     {
       "number": 87,
-      "option": 1
+      "option": 4
     },
     {
       "number": 88,
-      "option": 4
+      "option": 3
     },
     {
       "number": 89,
@@ -366,7 +363,7 @@
     },
     {
       "number": 90,
-      "option": 1
+      "option": 2
     },
     {
       "number": 91,
@@ -390,15 +387,15 @@
     },
     {
       "number": 96,
-      "option": 3
-    },
-    {
-      "number": 97,
       "option": 4
     },
     {
-      "number": 98,
+      "number": 97,
       "option": 2
+    },
+    {
+      "number": 98,
+      "option": 3
     },
     {
       "number": 99,
@@ -410,7 +407,7 @@
     },
     {
       "number": 101,
-      "option": 2
+      "option": 3
     },
     {
       "number": 102,
@@ -418,23 +415,23 @@
     },
     {
       "number": 103,
-      "option": 3
-    },
-    {
-      "number": 104,
-      "option": 1
-    },
-    {
-      "number": 105,
       "option": 2
     },
     {
+      "number": 104,
+      "option": 3
+    },
+    {
+      "number": 105,
+      "option": 3
+    },
+    {
       "number": 106,
-      "option": 4
+      "option": 3
     },
     {
       "number": 107,
-      "option": 3
+      "option": 1
     },
     {
       "number": 108,
@@ -442,7 +439,7 @@
     },
     {
       "number": 109,
-      "option": 3
+      "option": 4
     },
     {
       "number": 110,
@@ -450,11 +447,11 @@
     },
     {
       "number": 111,
-      "option": 3
+      "option": 1
     },
     {
       "number": 112,
-      "option": 2
+      "option": 3
     },
     {
       "number": 113,
@@ -462,15 +459,15 @@
     },
     {
       "number": 114,
-      "option": 4
-    },
-    {
-      "number": 115,
       "option": 3
     },
     {
+      "number": 115,
+      "option": 2
+    },
+    {
       "number": 116,
-      "option": 4
+      "option": 2
     },
     {
       "number": 117,
@@ -478,7 +475,7 @@
     },
     {
       "number": 118,
-      "option": 2
+      "option": 4
     },
     {
       "number": 119,
@@ -486,23 +483,23 @@
     },
     {
       "number": 120,
-      "option": 2
+      "option": 4
     },
     {
       "number": 121,
-      "option": 2
+      "option": 1
     },
     {
       "number": 122,
-      "option": 3
+      "option": 2
     },
     {
       "number": 123,
-      "option": 3
+      "option": 2
     },
     {
       "number": 124,
-      "option": 1
+      "option": 2
     },
     {
       "number": 125,
@@ -510,11 +507,11 @@
     },
     {
       "number": 126,
-      "option": 4
+      "option": 1
     },
     {
       "number": 127,
-      "option": 1
+      "option": 4
     },
     {
       "number": 128,
@@ -522,35 +519,35 @@
     },
     {
       "number": 129,
-      "option": 2
+      "option": 1
     },
     {
       "number": 130,
-      "option": 3
+      "option": 1
     },
     {
       "number": 131,
-      "option": 3
-    },
-    {
-      "number": 132,
       "option": 4
     },
     {
-      "number": 133,
+      "number": 132,
       "option": 2
+    },
+    {
+      "number": 133,
+      "option": 1
     },
     {
       "number": 134,
-      "option": 1
+      "option": 3
     },
     {
       "number": 135,
-      "option": 1
+      "option": 3
     },
     {
       "number": 136,
-      "option": 2
+      "option": 1
     },
     {
       "number": 137,
@@ -558,27 +555,27 @@
     },
     {
       "number": 138,
-      "option": 1
+      "option": 3
     },
     {
       "number": 139,
-      "option": 3
-    },
-    {
-      "number": 140,
-      "option": 2
-    },
-    {
-      "number": 141,
       "option": 1
     },
     {
+      "number": 140,
+      "option": 4
+    },
+    {
+      "number": 141,
+      "option": 4
+    },
+    {
       "number": 142,
-      "option": 3
+      "option": 2
     },
     {
       "number": 143,
-      "option": 4
+      "option": 1
     },
     {
       "number": 144,
@@ -586,11 +583,11 @@
     },
     {
       "number": 145,
-      "option": 3
+      "option": 1
     },
     {
       "number": 146,
-      "option": 1
+      "option": 2
     },
     {
       "number": 147,
@@ -611,6 +608,8 @@
   ],
   "review_questions": [
     68,
+    71,
+    73,
     75,
     79
   ]

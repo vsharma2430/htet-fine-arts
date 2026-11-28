@@ -56,9 +56,6 @@ const elements = {
   nav: document.querySelector("#question-nav"),
   shuffle: document.querySelector("#shuffle-button"),
   questionLabel: document.querySelector("#question-label"),
-  group: document.querySelector("#group-label"),
-  subject: document.querySelector("#subject-label"),
-  source: document.querySelector("#source-label"),
   question: document.querySelector("#question-text"),
   selectionHint: document.querySelector("#selection-hint"),
   passage: document.querySelector("#passage"),
@@ -132,9 +129,16 @@ document.addEventListener("change", (event) => {
   if (disclosure) disclosure.open = false;
 });
 document.addEventListener("click", (event) => {
-  if (!mobileViewport.matches || !event.target.closest("button")) return;
-  const disclosure = event.target.closest("details");
-  if (disclosure) disclosure.open = false;
+  if (!mobileViewport.matches) return;
+  const disclosure = event.target.closest("#topbar-disclosure, #mobile-control-drawer");
+  if (!disclosure) {
+    elements.topbarDisclosure.open = false;
+    elements.mobileControlDrawer.open = false;
+    return;
+  }
+  if (!event.target.closest("button")) return;
+  const disclosureContainer = event.target.closest("details");
+  if (disclosureContainer) disclosureContainer.open = false;
 });
 
 function setStorageWarning(message) {
@@ -512,15 +516,14 @@ function renderQuestion() {
   const multipleCorrect = Array.isArray(answerEntry?.option);
   const showAnswers = elements.showAnswers.checked;
 
-  elements.questionLabel.textContent = mode === "mixed"
-    ? `Mixed question ${currentIndex + 1} of ${questions.length}`
+  const questionNumber = mode === "mixed"
+    ? `Mixed ${currentIndex + 1}/${questions.length}`
     : `Question ${question.number}`;
-  elements.group.textContent = `${groups[activeRange]} · Questions ${ranges[activeRange][0]}–${ranges[activeRange][1]}`;
-  elements.subject.textContent = question.subject || "";
-  elements.source.hidden = mode !== "mixed";
-  elements.source.textContent = mode === "mixed"
-    ? `From ${currentPaper.paper.year} · Level ${currentPaper.paper.level} · Set ${currentPaper.paper.set}`
+  const subject = question.subject ? ` · ${question.subject}` : "";
+  const source = mode === "mixed"
+    ? ` · ${currentPaper.paper.year} · Level ${currentPaper.paper.level} · Set ${currentPaper.paper.set}`
     : "";
+  elements.questionLabel.textContent = `${questionNumber} · ${groups[activeRange]}${subject}${source}`;
   elements.question.textContent = content?.question || "Question text is not available in this language.";
   if (languageFallback) elements.question.textContent += " (shown in the other available language)";
   elements.selectionHint.textContent = multipleCorrect
@@ -641,7 +644,6 @@ function updateYearQuestions(savePrevious = true) {
   if (savePrevious) saveCurrentProgress();
   activeRange = elements.range.value;
   const [start, end] = ranges[activeRange];
-  elements.group.textContent = `${groups[activeRange]} · Questions ${start}–${end}`;
   questions = currentPaper.paper.questions
     .filter((question) => question.number >= start && question.number <= end)
     .sort((a, b) => a.number - b.number);

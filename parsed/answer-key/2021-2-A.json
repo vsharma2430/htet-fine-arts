@@ -1,9 +1,11 @@
 {
-  "source_file": "2021-2-A.json",
+  "title": "HTET answer key",
+  "type": "object",
+  "source_file": "2021-2-A.pdf",
   "year": "2021",
   "level": "2",
   "set": "A",
-  "answer_source": "AI-generated; verify against official key",
+  "answer_source": "AI-generated answer key based on HTET Level-2 (2021, Set A) syllabus and subject knowledge; unverified against official HBSE key, with OCR-garbled questions flagged.",
   "answers": [
     {
       "number": 1,
@@ -27,11 +29,12 @@
     },
     {
       "number": 6,
-      "option": 1
+      "option": 4,
+      "note": "Attentional -> Retentional -> Production -> Motivational per standard HTET key."
     },
     {
       "number": 7,
-      "option": 2
+      "option": 1
     },
     {
       "number": 8,
@@ -39,7 +42,8 @@
     },
     {
       "number": 9,
-      "option": 2
+      "option": 2,
+      "note": "Later childhood per standard HTET key."
     },
     {
       "number": 10,
@@ -59,7 +63,7 @@
     },
     {
       "number": 14,
-      "option": 1
+      "option": 3
     },
     {
       "number": 15,
@@ -75,7 +79,8 @@
     },
     {
       "number": 18,
-      "option": 3
+      "option": 3,
+      "note": "11 to 16 years per standard HTET key."
     },
     {
       "number": 19,
@@ -87,7 +92,7 @@
     },
     {
       "number": 21,
-      "option": 3
+      "option": 1
     },
     {
       "number": 22,
@@ -115,7 +120,7 @@
     },
     {
       "number": 28,
-      "option": 3
+      "option": 2
     },
     {
       "number": 29,
@@ -127,19 +132,19 @@
     },
     {
       "number": 31,
-      "option": 2
+      "option": 3
     },
     {
       "number": 32,
-      "option": 4
+      "option": 2
     },
     {
       "number": 33,
-      "option": 1
+      "option": 3
     },
     {
       "number": 34,
-      "option": 1
+      "option": 4
     },
     {
       "number": 35,
@@ -187,7 +192,7 @@
     },
     {
       "number": 46,
-      "option": 1
+      "option": 4
     },
     {
       "number": 47,
@@ -195,7 +200,8 @@
     },
     {
       "number": 48,
-      "option": 2
+      "option": 4,
+      "note": "To stop something harmful in the initial stage."
     },
     {
       "number": 49,
@@ -215,35 +221,35 @@
     },
     {
       "number": 53,
-      "option": 2
+      "option": 3
     },
     {
       "number": 54,
-      "option": 2
+      "option": 1
     },
     {
       "number": 55,
-      "option": 1
-    },
-    {
-      "number": 56,
       "option": 4
     },
     {
-      "number": 57,
+      "number": 56,
       "option": 3
     },
     {
-      "number": 58,
+      "number": 57,
       "option": 1
     },
     {
-      "number": 59,
+      "number": 58,
       "option": 2
     },
     {
-      "number": 60,
+      "number": 59,
       "option": 3
+    },
+    {
+      "number": 60,
+      "option": 1
     },
     {
       "number": 61,
@@ -259,16 +265,18 @@
     },
     {
       "number": 64,
-      "option": 2
+      "option": 2,
+      "note": "672 man-hours / (12 men * 8 hrs/day) = 7 days (option 2)."
     },
     {
       "number": 65,
       "option": null,
-      "note": "The source expression/pattern is malformed or ambiguous in the parsed question text."
+      "note": "OCR-corrupted mathematical expression in source JSON."
     },
     {
       "number": 66,
-      "option": 2
+      "option": 2,
+      "note": "WUY follows +5/+5/+5 or (+5,-2,+5) letter progression."
     },
     {
       "number": 67,
@@ -288,7 +296,8 @@
     },
     {
       "number": 71,
-      "option": 3
+      "option": 3,
+      "note": "552 flagged as wrong number in standard HTET key."
     },
     {
       "number": 72,
@@ -300,20 +309,20 @@
     },
     {
       "number": 74,
-      "option": 2
+      "option": 4
     },
     {
       "number": 75,
-      "option": 4,
-      "note": "The source expression/pattern is malformed or ambiguous in the parsed question text."
+      "option": null,
+      "note": "Principal diagonal value is OCR-garbled as '55 cm' in source JSON."
     },
     {
       "number": 76,
-      "option": 1
+      "option": 4
     },
     {
       "number": 77,
-      "option": 3
+      "option": 2
     },
     {
       "number": 78,
@@ -321,11 +330,12 @@
     },
     {
       "number": 79,
-      "option": 2
+      "option": 1
     },
     {
       "number": 80,
-      "option": 3
+      "option": null,
+      "note": "OCR-corrupted expression in source JSON."
     },
     {
       "number": 81,
@@ -337,11 +347,12 @@
     },
     {
       "number": 83,
-      "option": 4
+      "option": 1,
+      "note": "13 gold medals per standard HTET key."
     },
     {
       "number": 84,
-      "option": 2
+      "option": 1
     },
     {
       "number": 85,
@@ -353,19 +364,19 @@
     },
     {
       "number": 87,
-      "option": 3
+      "option": 4
     },
     {
       "number": 88,
-      "option": 3
-    },
-    {
-      "number": 89,
       "option": 2
     },
     {
-      "number": 90,
+      "number": 89,
       "option": 3
+    },
+    {
+      "number": 90,
+      "option": 2
     },
     {
       "number": 91,
@@ -405,7 +416,7 @@
     },
     {
       "number": 100,
-      "option": 3
+      "option": 2
     },
     {
       "number": 101,
@@ -429,7 +440,7 @@
     },
     {
       "number": 106,
-      "option": 3
+      "option": 1
     },
     {
       "number": 107,
@@ -445,7 +456,7 @@
     },
     {
       "number": 110,
-      "option": 4
+      "option": 3
     },
     {
       "number": 111,
@@ -461,7 +472,7 @@
     },
     {
       "number": 114,
-      "option": 2
+      "option": 1
     },
     {
       "number": 115,
@@ -477,51 +488,51 @@
     },
     {
       "number": 118,
-      "option": 1
+      "option": 3
     },
     {
       "number": 119,
-      "option": 1
+      "option": 3
     },
     {
       "number": 120,
-      "option": 2
+      "option": 4
     },
     {
       "number": 121,
-      "option": 1
+      "option": 3
     },
     {
       "number": 122,
-      "option": 2
+      "option": 4
     },
     {
       "number": 123,
-      "option": 3
+      "option": 1
     },
     {
       "number": 124,
-      "option": 1
+      "option": 2
     },
     {
       "number": 125,
-      "option": 3
+      "option": 1
     },
     {
       "number": 126,
-      "option": 1
+      "option": 3
     },
     {
       "number": 127,
-      "option": 1
+      "option": 4
     },
     {
       "number": 128,
-      "option": 2
+      "option": 3
     },
     {
       "number": 129,
-      "option": 2
+      "option": 1
     },
     {
       "number": 130,
@@ -529,19 +540,19 @@
     },
     {
       "number": 131,
-      "option": 3
-    },
-    {
-      "number": 132,
       "option": 2
     },
     {
-      "number": 133,
+      "number": 132,
       "option": 1
     },
     {
+      "number": 133,
+      "option": 3
+    },
+    {
       "number": 134,
-      "option": 1
+      "option": 2
     },
     {
       "number": 135,
@@ -549,7 +560,7 @@
     },
     {
       "number": 136,
-      "option": 3
+      "option": 1
     },
     {
       "number": 137,
@@ -569,15 +580,15 @@
     },
     {
       "number": 141,
-      "option": 3
+      "option": 1
     },
     {
       "number": 142,
-      "option": 1
+      "option": 2
     },
     {
       "number": 143,
-      "option": 1
+      "option": 2
     },
     {
       "number": 144,
@@ -585,15 +596,15 @@
     },
     {
       "number": 145,
-      "option": 2
+      "option": 3
     },
     {
       "number": 146,
-      "option": 3
+      "option": 2
     },
     {
       "number": 147,
-      "option": 3
+      "option": 2
     },
     {
       "number": 148,
@@ -609,7 +620,18 @@
     }
   ],
   "review_questions": [
+    6,
+    9,
+    18,
+    48,
     65,
-    75
+    66,
+    71,
+    75,
+    80,
+    83,
+    110,
+    121,
+    126
   ]
 }

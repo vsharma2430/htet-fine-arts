@@ -22,6 +22,11 @@ const letters = ["A", "B", "C", "D", "E", "F"];
 const elements = {
   status: document.querySelector("#status"),
   practiceSettings: document.querySelector("#practice-settings"),
+  progressPanel: document.querySelector(".progress-panel"),
+  revisionSidebar: document.querySelector(".revision-sidebar"),
+  topbarDisclosure: document.querySelector("#topbar-disclosure"),
+  mobileControlDrawer: document.querySelector("#mobile-control-drawer"),
+  mobileControlContent: document.querySelector("#mobile-control-content"),
   yearLevelField: document.querySelector("#year-level-field"),
   yearFilterField: document.querySelector("#year-filter-field"),
   yearPaperField: document.querySelector("#year-paper-field"),
@@ -79,6 +84,35 @@ let revisionDocsByPath = new Map();
 let revisionTextCache = new Map();
 let visibleRevisionDocs = [];
 let activeRevisionPath = null;
+const mobileViewport = window.matchMedia("(max-width: 767.98px)");
+const controlOrigins = [
+  elements.practiceSettings,
+  elements.progressPanel,
+  elements.revisionSidebar,
+].map((element) => ({
+  element,
+  parent: element.parentNode,
+  nextSibling: element.nextSibling,
+}));
+
+function updateResponsiveLayout() {
+  const isMobile = mobileViewport.matches;
+  elements.topbarDisclosure.open = !isMobile;
+
+  for (const { element, parent, nextSibling } of controlOrigins) {
+    if (isMobile) {
+      elements.mobileControlContent.append(element);
+    } else if (element.parentNode !== parent) {
+      parent.insertBefore(element, nextSibling?.parentNode === parent ? nextSibling : null);
+    }
+  }
+
+  elements.progressPanel.hidden = mode === "revision";
+  elements.revisionSidebar.hidden = mode !== "revision";
+}
+
+mobileViewport.addEventListener("change", updateResponsiveLayout);
+updateResponsiveLayout();
 
 function setStorageWarning(message) {
   elements.storageStatus.textContent = message;
@@ -616,6 +650,8 @@ async function activateView(nextMode, { savePrevious = true } = {}) {
   elements.yearPaperField.hidden = mode !== "year";
   elements.practice.hidden = isRevision;
   elements.revision.hidden = !isRevision;
+  elements.progressPanel.hidden = isRevision;
+  elements.revisionSidebar.hidden = !isRevision;
   elements.status.hidden = true;
 
   if (isRevision) {
@@ -855,7 +891,10 @@ async function start() {
     if (!renderPaperOptions()) throw new Error("No question papers are available for the selected type level.");
 
     elements.modeButtons.forEach((button) => {
-      button.addEventListener("click", () => activateView(button.dataset.view));
+      button.addEventListener("click", () => {
+        if (mobileViewport.matches) elements.topbarDisclosure.open = false;
+        activateView(button.dataset.view);
+      });
     });
     elements.level.addEventListener("change", () => {
       if (!renderYearOptions()) {

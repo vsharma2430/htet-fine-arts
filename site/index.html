@@ -25,31 +25,40 @@
           <img class="brand-mark" src="assets/app.svg" alt="" width="72" height="29">
           <span>TET <span class="brand-muted">/ Practice</span></span>
         </a>
-        <div class="view-nav" role="group" aria-label="Choose a study mode">
-          <button class="view-button active" type="button" data-view="year" aria-current="page">Year-wise</button>
-          <button class="view-button" type="button" data-view="mixed" aria-current="false">Mixed / Random</button>
-          <button class="view-button" type="button" data-view="revision" aria-current="false">Revision</button>
-        </div>
-        <div class="header-preferences" role="group" aria-label="Display preferences">
-          <div class="header-preference">
-            <label for="language-select">Language</label>
-            <select class="form-select form-select-sm" id="language-select">
-              <option value="hindi">हिन्दी</option>
-              <option value="english">English</option>
-            </select>
+        <details id="topbar-disclosure" class="topbar-disclosure">
+          <summary>Menu</summary>
+          <div class="topbar-content">
+            <div class="view-nav" role="group" aria-label="Choose a study mode">
+              <button class="view-button active" type="button" data-view="year" aria-current="page">Year-wise</button>
+              <button class="view-button" type="button" data-view="mixed" aria-current="false">Mixed / Random</button>
+              <button class="view-button" type="button" data-view="revision" aria-current="false">Revision</button>
+            </div>
+            <div class="header-preferences" role="group" aria-label="Display preferences">
+              <div class="header-preference">
+                <label for="language-select">Language</label>
+                <select class="form-select form-select-sm" id="language-select">
+                  <option value="hindi">हिन्दी</option>
+                  <option value="english">English</option>
+                </select>
+              </div>
+              <div class="header-preference">
+                <label for="theme-select">Theme</label>
+                <select class="form-select form-select-sm" id="theme-select">
+                  <option value="light">Light</option>
+                  <option value="dark">Dark</option>
+                </select>
+              </div>
+            </div>
           </div>
-          <div class="header-preference">
-            <label for="theme-select">Theme</label>
-            <select class="form-select form-select-sm" id="theme-select">
-              <option value="light">Light</option>
-              <option value="dark">Dark</option>
-            </select>
-          </div>
-        </div>
+        </details>
       </nav>
     </header>
 
     <main class="container py-4 py-lg-5">
+      <details id="mobile-control-drawer" class="mobile-control-drawer">
+        <summary>Controls</summary>
+        <div id="mobile-control-content" class="mobile-control-content"></div>
+      </details>
       <section id="practice-settings" class="toolbar card border-0 tw-rounded-xl tw-shadow-sm mb-4" aria-label="Practice settings">
         <div class="card-body row g-3 align-items-end">
           <div id="year-level-field" class="col-12 col-md-3">
@@ -145,7 +154,7 @@
         </div>
       </section>
     </main>
-    <footer class="site-footer container py-4 text-center">Made with love ❤️ by Vaibhav</footer>
+    <footer class="site-footer text-center">Made with love ❤️ by Vaibhav</footer>
     <script src="assets/app.js" defer></script>
   </body>
 </html>

@@ -7,7 +7,8 @@ from unittest.mock import patch
 
 from pypdf import PdfReader
 
-from src.answer_key_pdf import generate_answer_key_pdf
+from src.pdf.answer_key_pdf import generate_answer_key_pdf
+from src.pdf.blank_answer_sheet_pdf import generate_blank_answer_sheet_pdf
 from src.cli import load_config, main
 
 
@@ -100,6 +101,52 @@ class AnswerKeyPdfTests(unittest.TestCase):
             self.assertIn("2: -?", page_text)
             self.assertIn("Q1? Pattern is unclear.", page_text)
             self.assertIn("Q2? No option is supported.", page_text)
+
+    def test_blank_answer_sheet_contains_question_numbers_and_paginates(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            output_path = Path(temporary_directory) / "nested" / "blank-sheet.pdf"
+
+            page_count = generate_blank_answer_sheet_pdf(81, output_path)
+
+            self.assertEqual(page_count, 1)
+            pages = PdfReader(output_path).pages
+            self.assertEqual(len(pages), 1)
+            first_page_text = pages[0].extract_text()
+            self.assertIn("Name:", first_page_text)
+            self.assertIn("1.", first_page_text)
+            self.assertIn("80.", first_page_text)
+            self.assertIn("81.", first_page_text)
+            self.assertNotIn("82.", first_page_text)
+
+    def test_blank_answer_sheet_splits_longer_question_counts(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            output_path = Path(temporary_directory) / "blank-sheet.pdf"
+
+            page_count = generate_blank_answer_sheet_pdf(151, output_path)
+
+            self.assertEqual(page_count, 2)
+            pages = PdfReader(output_path).pages
+            self.assertEqual(len(pages), 2)
+            self.assertIn("150.", pages[0].extract_text())
+            self.assertIn("151.", pages[1].extract_text())
+
+    def test_blank_answer_sheet_cli_uses_default_question_count(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            output_path = Path(temporary_directory) / "blank-sheet.pdf"
+            with patch.object(
+                sys,
+                "argv",
+                ["main.py", "--blank-answer-sheet", "--blank-answer-sheet-output", str(output_path)],
+            ):
+                exit_code = main()
+
+            self.assertEqual(exit_code, 0)
+            self.assertEqual(len(PdfReader(output_path).pages), 1)
+
+    def test_blank_answer_sheet_requires_positive_question_count(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            with self.assertRaisesRegex(ValueError, "positive integer"):
+                generate_blank_answer_sheet_pdf(0, Path(temporary_directory) / "sheet.pdf")
 
 
 if __name__ == "__main__":

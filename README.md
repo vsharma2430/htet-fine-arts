@@ -10,6 +10,7 @@ The included question-paper collection covers Set A for both levels from 2018 th
 - **Bilingual extraction:** Store Hindi and English questions and options separately, converting legacy Kruti Dev Hindi text to Unicode Devanagari.
 - **Question structure:** Detect four-option choices, reading passages and their question ranges, and repeated part/subject headings.
 - **Quality signals:** Report missing question numbers or options and flag question text that may need manual review.
+- **PDF utilities:** Generate a combined answer-key PDF and a printable blank A–D answer sheet.
 - **Question-paper archive:** Source PDFs and parsed JSON for Set A, Levels 2 and 3, 2018–2024.
 - **Answer-key data:** JSON answer sets for the same years and levels, with the source and review information recorded in each file. Official answer-key PDFs are included for 2020 and 2022.
 - **Revision notes:** HTET study summaries in English and Hindi, including detailed Hindi chapters for pedagogy, general studies/languages, and fine arts.
@@ -119,6 +120,24 @@ The configured `answer_folder` in `config/paths.json` is used as the input folde
 python main.py --answer-key-pdf --answer-key-pdf-output output/answer-keys.pdf
 ```
 
+### Create a blank student answer sheet
+
+Create a printable A–D multiple-choice answer sheet for 150 questions:
+
+```bash
+python main.py --blank-answer-sheet
+```
+
+By default, this writes `blank-answer-sheet.pdf` in the current directory. Set a different question count or output path with:
+
+```bash
+python main.py --blank-answer-sheet --blank-answer-sheet-questions 100 \
+  --blank-answer-sheet-output output/student-answer-sheet.pdf
+```
+
+The sheet uses a compact three-column layout, so all 150 questions fit on one A4 page.
+Longer sheets are split across pages.
+
 ## Question JSON format
 
 Each parsed question-paper JSON file contains exam metadata and a `questions` array. The parser identifies metadata from the paper and, when needed, the filename.
@@ -165,6 +184,7 @@ Treat `needs_review` and parser warnings as prompts to check the original PDF; t
 The test suite uses Python's built-in `unittest` runner and requires no external test framework. Install the project dependencies first, then run:
 
 ```bash
+source .venv/bin/activate
 python -m unittest discover -s tests -v
 ```
 
@@ -200,7 +220,10 @@ The notes are study aids based on previous papers, not official HTET material or
 │       └── hindi/                  # Hindi summaries and detailed chapters
 ├── src/
 │   ├── cli.py                      # CLI arguments, config, and batch processing
-│   ├── pdf/reader.py               # PDF text extraction and exam metadata
+│   ├── pdf/
+│   │   ├── reader.py               # PDF text extraction and exam metadata
+│   │   ├── answer_key_pdf.py       # Combined answer-key PDF generation
+│   │   └── blank_answer_sheet_pdf.py # Printable blank answer-sheet generation
 │   ├── parser/booklet.py           # Questions, options, parts, subjects, passages
 │   └── text/
 │       ├── cleanup.py              # Extracted-text cleanup and language detection

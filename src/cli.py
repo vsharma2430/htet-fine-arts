@@ -7,7 +7,8 @@ import json
 import sys
 from pathlib import Path
 
-from .answer_key_pdf import generate_answer_key_pdf
+from .pdf.answer_key_pdf import generate_answer_key_pdf
+from .pdf.blank_answer_sheet_pdf import generate_blank_answer_sheet_pdf
 from .pdf.reader import PdfReadError, parse_pdf
 
 def collect_pdfs(paths: list[Path]) -> list[Path]:
@@ -77,12 +78,51 @@ def main() -> int:
         "--answer-key-pdf-output", type=Path,
         help="output PDF path (used with --answer-key-pdf; default: answer-keys.pdf in the configured answer folder)",
     )
+    parser.add_argument(
+        "--blank-answer-sheet", action="store_true",
+        help="create a printable blank multiple-choice answer sheet instead of parsing question papers",
+    )
+    parser.add_argument(
+        "--blank-answer-sheet-output", type=Path,
+        help="output PDF path (used with --blank-answer-sheet; default: blank-answer-sheet.pdf)",
+    )
+    parser.add_argument(
+        "--blank-answer-sheet-questions", type=int,
+        help="number of questions on the blank answer sheet (default: 150)",
+    )
     args = parser.parse_args()
 
     if args.answer_key_pdf_output is not None and not args.answer_key_pdf:
         parser.error("--answer-key-pdf-output requires --answer-key-pdf")
+    if args.blank_answer_sheet_output is not None and not args.blank_answer_sheet:
+        parser.error("--blank-answer-sheet-output requires --blank-answer-sheet")
+    if args.blank_answer_sheet_questions is not None and not args.blank_answer_sheet:
+        parser.error("--blank-answer-sheet-questions requires --blank-answer-sheet")
+    if args.answer_key_pdf and args.blank_answer_sheet:
+        parser.error("--answer-key-pdf and --blank-answer-sheet cannot be used together")
+    if args.blank_answer_sheet:
+        if args.inputs or args.output is not None or args.answer_key_pdf_output is not None:
+            parser.error("--blank-answer-sheet cannot be combined with parser inputs, --output, or answer-key PDF options")
+        output_path = args.blank_answer_sheet_output or Path("blank-answer-sheet.pdf")
+        if not output_path.is_absolute():
+            output_path = Path.cwd() / output_path
+        question_count = (
+            args.blank_answer_sheet_questions
+            if args.blank_answer_sheet_questions is not None
+            else 150
+        )
+        try:
+            page_count = generate_blank_answer_sheet_pdf(
+                question_count,
+                output_path,
+            )
+        except (OSError, ValueError) as error:
+            print(f"Could not create blank answer sheet: {error}", file=sys.stderr)
+            return 1
+        print(f"Wrote {question_count} questions across {page_count} pages to {output_path}")
+        return 0
     if args.answer_key_pdf:
-        if args.inputs or args.output is not None:
+        if args.inputs or args.output is not None or args.blank_answer_sheet_output is not None:
             parser.error("--answer-key-pdf cannot be combined with parser inputs or --output")
         try:
             config = load_config(project_dir, args.config)

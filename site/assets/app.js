@@ -10,6 +10,7 @@ const storageKey = "htet-practice-state-v1";
 const defaultPreferences = {
   language: "hindi",
   theme: "light",
+  level: "all",
   paperId: null,
   range: "1-30",
   mode: "year",
@@ -20,6 +21,7 @@ const letters = ["A", "B", "C", "D", "E", "F"];
 const elements = {
   status: document.querySelector("#status"),
   practiceSettings: document.querySelector("#practice-settings"),
+  yearLevelField: document.querySelector("#year-level-field"),
   yearPaperField: document.querySelector("#year-paper-field"),
   rangeField: document.querySelector("#range-field"),
   practice: document.querySelector("#practice"),
@@ -28,6 +30,7 @@ const elements = {
   revisionContent: document.querySelector("#revision-content"),
   modeButtons: [...document.querySelectorAll("[data-view]")],
   paper: document.querySelector("#paper-select"),
+  level: document.querySelector("#level-select"),
   range: document.querySelector("#range-select"),
   language: document.querySelector("#language-select"),
   theme: document.querySelector("#theme-select"),
@@ -95,6 +98,7 @@ function readPreferences() {
     return {
       language: stored.language === "english" ? "english" : "hindi",
       theme: stored.theme === "dark" ? "dark" : "light",
+      level: ["all", "2", "3"].includes(stored.level) ? stored.level : "all",
       paperId: typeof stored.paperId === "string" ? stored.paperId : null,
       range: Object.hasOwn(ranges, stored.range) ? stored.range : "1-30",
       mode: stored.mode === "mixed" ? "mixed" : "year",
@@ -111,6 +115,7 @@ function readPreferences() {
 function persistPreferences() {
   preferences.language = elements.language.value;
   preferences.theme = elements.theme.value;
+  preferences.level = elements.level.value;
   preferences.range = activeRange;
   if (mode !== "revision") preferences.mode = mode;
   if (mode === "year" && currentPaper) preferences.paperId = currentPaper.id;
@@ -179,6 +184,32 @@ function loadPaper(paperInfo) {
     request.catch(() => paperCache.delete(paperInfo.id));
   }
   return paperCache.get(paperInfo.id);
+}
+
+function levelFromPaperId(id) {
+  return id.match(/^\d{4}-(\d+)-/)?.[1] || null;
+}
+
+function renderPaperOptions() {
+  const selectedPaperId = papers.some((paper) => paper.id === elements.paper.value)
+    ? elements.paper.value
+    : preferences.paperId;
+  const availablePapers = papers.filter((paper) =>
+    elements.level.value === "all" || levelFromPaperId(paper.id) === elements.level.value
+  );
+  elements.paper.replaceChildren(...availablePapers.map((entry) => {
+    const option = document.createElement("option");
+    option.value = entry.id;
+    const [, year, level, set] = entry.id.match(/^(\d{4})-(\d+)-(.+)$/) || [];
+    option.textContent = year ? `${year} · Level ${level} · Set ${set}` : entry.id;
+    return option;
+  }));
+  elements.paper.disabled = !availablePapers.length;
+  const nextPaper = availablePapers.some((paper) => paper.id === selectedPaperId)
+    ? selectedPaperId
+    : availablePapers[0]?.id;
+  if (nextPaper) elements.paper.value = nextPaper;
+  return nextPaper;
 }
 
 function restoreYearProgress() {
@@ -551,6 +582,7 @@ async function activateView(nextMode, { savePrevious = true } = {}) {
     button.setAttribute("aria-current", active ? "page" : "false");
   });
   elements.rangeField.hidden = isRevision;
+  elements.yearLevelField.hidden = mode !== "year";
   elements.yearPaperField.hidden = mode !== "year";
   elements.practice.hidden = isRevision;
   elements.revision.hidden = !isRevision;
@@ -774,6 +806,7 @@ async function start() {
   try {
     preferences = readPreferences();
     elements.language.value = preferences.language;
+    elements.level.value = preferences.level;
     elements.range.value = preferences.range;
     elements.theme.value = preferences.theme;
     applyTheme(preferences.theme);
@@ -787,20 +820,18 @@ async function start() {
     );
     if (!papers.length) throw new Error("No matching question-paper and answer-key JSON pairs are available.");
     papersById = new Map(papers.map((paper) => [paper.id, paper]));
-    elements.paper.replaceChildren(...papers.map((entry) => {
-      const option = document.createElement("option");
-      option.value = entry.id;
-      const [, year, level, set] = entry.id.match(/^(\d{4})-(\d+)-(.+)$/) || [];
-      option.textContent = year ? `${year} · Level ${level} · Set ${set}` : entry.id;
-      return option;
-    }));
-    elements.paper.disabled = false;
-    elements.paper.value = papers.some((paper) => paper.id === preferences.paperId)
-      ? preferences.paperId
-      : papers[0].id;
+    if (!renderPaperOptions()) throw new Error("No question papers are available for the selected type level.");
 
     elements.modeButtons.forEach((button) => {
       button.addEventListener("click", () => activateView(button.dataset.view));
+    });
+    elements.level.addEventListener("change", () => {
+      const selectedPaper = renderPaperOptions();
+      if (!selectedPaper) {
+        showError("No question papers are available for the selected type level.");
+        return;
+      }
+      selectPaper(selectedPaper);
     });
     elements.paper.addEventListener("change", () => selectPaper(elements.paper.value));
     elements.range.addEventListener("change", () => {

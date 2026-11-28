@@ -34,7 +34,15 @@
     <main class="container py-4 py-lg-5">
       <section id="practice-settings" class="toolbar card border-0 tw-rounded-xl tw-shadow-sm mb-4" aria-label="Practice settings">
         <div class="card-body row g-3 align-items-end">
-          <div id="year-paper-field" class="col-12 col-md-4">
+          <div id="year-level-field" class="col-12 col-md-3">
+            <label class="form-label" for="level-select">Type level</label>
+            <select class="form-select" id="level-select">
+              <option value="all">All levels</option>
+              <option value="2">Type 2 · TGT</option>
+              <option value="3">Type 3 · PGT</option>
+            </select>
+          </div>
+          <div id="year-paper-field" class="col-12 col-md-3">
             <label class="form-label" for="paper-select">Question paper</label>
             <select class="form-select" id="paper-select" disabled>
               <option>Loading papers…</option>
@@ -47,7 +55,7 @@
               <option value="91-150">Fine Arts · Questions 91–150</option>
             </select>
           </div>
-          <div class="col-12 col-md-5">
+          <div class="col-12 col-md-3">
             <div class="row g-2">
               <div class="col-6">
                 <label class="form-label" for="language-select">Language</label>

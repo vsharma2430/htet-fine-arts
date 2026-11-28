@@ -71,6 +71,7 @@ let revisionLoaded = false;
 let revisionDocs = [];
 let revisionDocsByPath = new Map();
 let revisionTextCache = new Map();
+let visibleRevisionDocs = [];
 let activeRevisionPath = null;
 
 function setStorageWarning(message) {
@@ -598,7 +599,13 @@ async function loadRevisionLibrary() {
 
 function renderRevisionNavigation() {
   const language = elements.language.value;
-  const docs = revisionDocs.filter((entry) => entry.language === "all" || entry.language === language);
+  let docs = revisionDocs.filter((entry) => entry.language === "all" || entry.language === language);
+  const hasLocalizedOverview = docs.some(
+    (entry) => entry.category === "Overview" && entry.language === language,
+  );
+  if (hasLocalizedOverview) {
+    docs = docs.filter((entry) => entry.category !== "Overview" || entry.language !== "all");
+  }
   const categories = ["Overview", "Pedagogy", "General Studies", "Fine Arts"];
   const categoryFolders = {
     Pedagogy: "pedagogy",
@@ -606,23 +613,30 @@ function renderRevisionNavigation() {
     "Fine Arts": "fine-arts",
   };
   const fragment = document.createDocumentFragment();
+  const orderedDocs = [];
 
   for (const category of categories) {
     const items = docs.filter((entry) => entry.category === category);
     if (!items.length) continue;
     const heading = document.createElement("h3");
     heading.className = "revision-category";
-    heading.textContent = category;
+    heading.textContent = category === "Overview" && language === "hindi" ? "अवलोकन" : category;
     fragment.append(heading);
 
     const folder = categoryFolders[category];
     if (!folder) {
-      items.forEach((entry) => fragment.append(createRevisionLink(entry)));
+      items.forEach((entry) => {
+        orderedDocs.push(entry);
+        fragment.append(createRevisionLink(entry));
+      });
       continue;
     }
 
     const mainTopic = items.find((entry) => entry.path.endsWith(`/${folder}.md`));
-    if (mainTopic) fragment.append(createRevisionLink(mainTopic, "Overview"));
+    if (mainTopic) {
+      orderedDocs.push(mainTopic);
+      fragment.append(createRevisionLink(mainTopic, language === "hindi" ? "अवलोकन" : "Overview"));
+    }
 
     const subtopics = items.filter((entry) => entry.path.includes(`/${folder}/`));
     if (subtopics.length) {
@@ -636,15 +650,17 @@ function renderRevisionNavigation() {
 
       for (const entry of subtopics) {
         const label = entry.path.endsWith("/README.md") ? "Chapter index" : entry.title;
+        orderedDocs.push(entry);
         disclosure.append(createRevisionLink(entry, label));
       }
       fragment.append(disclosure);
     }
   }
+  visibleRevisionDocs = orderedDocs;
   elements.revisionNav.replaceChildren(fragment);
 
-  if (!docs.some((entry) => entry.path === activeRevisionPath)) {
-    const first = docs.find((entry) => entry.language === language) || docs[0];
+  if (!visibleRevisionDocs.some((entry) => entry.path === activeRevisionPath)) {
+    const first = visibleRevisionDocs[0];
     if (first) showRevisionDocument(first.path);
   }
 }
@@ -687,6 +703,7 @@ async function showRevisionDocument(path) {
     }
     elements.revisionContent.innerHTML = window.DOMPurify.sanitize(window.marked.parse(markdown));
     prepareRevisionLinks(entry);
+    renderRevisionPagination(path);
     elements.revisionContent.scrollIntoView({ block: "start", behavior: "smooth" });
     elements.revisionNav.querySelectorAll(".revision-link").forEach((button) => {
       button.classList.toggle("active", button.dataset.revisionPath === path);
@@ -696,6 +713,41 @@ async function showRevisionDocument(path) {
       elements.revisionContent.textContent = `Unable to display this note: ${error.message}`;
     }
   }
+}
+
+function renderRevisionPagination(path) {
+  const index = visibleRevisionDocs.findIndex((entry) => entry.path === path);
+  if (index < 0) return;
+
+  const language = elements.language.value;
+  const previous = visibleRevisionDocs[index - 1];
+  const next = visibleRevisionDocs[index + 1];
+  const navigation = document.createElement("nav");
+  navigation.className = "revision-pagination";
+  navigation.setAttribute("aria-label", language === "hindi" ? "रिवीजन पृष्ठ नेविगेशन" : "Revision page navigation");
+
+  const previousButton = document.createElement("button");
+  previousButton.type = "button";
+  previousButton.className = "btn btn-outline-secondary";
+  previousButton.textContent = language === "hindi" ? "← पिछला" : "← Previous";
+  previousButton.disabled = !previous;
+  if (previous) {
+    previousButton.title = previous.title;
+    previousButton.addEventListener("click", () => showRevisionDocument(previous.path));
+  }
+
+  const nextButton = document.createElement("button");
+  nextButton.type = "button";
+  nextButton.className = "btn btn-outline-primary";
+  nextButton.textContent = language === "hindi" ? "अगला →" : "Next →";
+  nextButton.disabled = !next;
+  if (next) {
+    nextButton.title = next.title;
+    nextButton.addEventListener("click", () => showRevisionDocument(next.path));
+  }
+
+  navigation.append(previousButton, nextButton);
+  elements.revisionContent.append(navigation);
 }
 
 function prepareRevisionLinks(entry) {

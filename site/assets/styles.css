@@ -196,22 +196,44 @@ h1 { margin: .35rem 0 .65rem; font-size: clamp(2rem, 5vw, 3.2rem); letter-spacin
 }
 
 @media (max-width: 767.98px) {
-  .top-nav { display: grid; grid-template-columns: 1fr auto; }
-  .topbar-disclosure { display: contents; }
-  .topbar-disclosure > summary {
-    display: block;
-    grid-column: 2;
+  .top-nav { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 2.75rem 2.75rem; gap: .5rem; }
+  .brand { gap: .45rem; font-size: .9rem; white-space: nowrap; }
+  .brand-mark { width: 3.5rem; }
+  .topbar-disclosure { position: static; display: block; grid-column: 2; grid-row: 1; }
+  .mobile-control-drawer { position: static; display: block; grid-column: 3; grid-row: 1; }
+  .topbar-disclosure > summary,
+  .mobile-control-drawer > summary {
+    display: grid;
+    width: 2.75rem;
+    height: 2.75rem;
+    place-items: center;
     border: 1px solid var(--line);
     border-radius: .7rem;
     background: var(--surface);
-    padding: .55rem .8rem;
     color: var(--ink);
     cursor: pointer;
-    font-size: .85rem;
-    font-weight: 700;
     list-style: none;
   }
-  .topbar-content { grid-column: 1 / -1; flex-wrap: wrap; justify-content: space-between; }
+  .topbar-disclosure > summary svg,
+  .mobile-control-drawer > summary svg { width: 1.25rem; height: 1.25rem; }
+  .topbar-disclosure > summary:focus-visible,
+  .mobile-control-drawer > summary:focus-visible { outline: 3px solid rgba(85, 72, 217, .35); outline-offset: 2px; }
+  .mobile-control-drawer > summary::-webkit-details-marker { display: none; }
+  .topbar-content {
+    position: absolute;
+    z-index: 1040;
+    top: 100%;
+    right: 0;
+    left: 0;
+    display: grid;
+    justify-items: stretch;
+    gap: .75rem;
+    border: 1px solid var(--line);
+    border-radius: .8rem;
+    background: var(--surface);
+    padding: .75rem;
+    box-shadow: 0 8px 32px rgba(20, 32, 55, .24);
+  }
   .practice-layout { grid-template-columns: 1fr; }
   .revision-layout { grid-template-columns: 1fr; }
   .question-card { order: 1; }
@@ -221,43 +243,20 @@ h1 { margin: .35rem 0 .65rem; font-size: clamp(2rem, 5vw, 3.2rem); letter-spacin
   .revision-nav { max-height: 34vh; }
   .question-controls { gap: .5rem; }
   .question-controls .btn { padding-right: .65rem !important; padding-left: .65rem !important; font-size: .84rem; }
-  .mobile-control-drawer {
+  .mobile-control-drawer[open] > .mobile-control-content {
     position: fixed;
     z-index: 1050;
-    top: .75rem;
-    left: .75rem;
-    display: block;
-    width: max-content;
-    max-width: calc(100vw - 1.5rem);
-    max-height: calc(100vh - 1.5rem);
-  }
-  .mobile-control-drawer > summary {
-    position: relative;
-    z-index: 1;
-    border: 1px solid var(--line);
-    border-radius: .7rem;
-    background: var(--surface);
-    padding: .6rem .85rem;
-    color: var(--ink);
-    cursor: pointer;
-    font-size: .85rem;
-    font-weight: 700;
-    list-style: none;
-    box-shadow: 0 3px 14px rgba(20, 32, 55, .14);
-  }
-  .mobile-control-drawer > summary::-webkit-details-marker { display: none; }
-  .mobile-control-drawer > summary::after { margin-left: .5rem; content: "+"; color: var(--accent); }
-  .mobile-control-drawer[open] {
+    top: 4.25rem;
+    right: .75rem;
     width: min(22rem, calc(100vw - 1.5rem));
-    overflow: hidden;
+    max-height: calc(100vh - 5rem);
+    overflow-y: auto;
     border: 1px solid var(--line);
     border-radius: .8rem;
     background: var(--page-bg);
     box-shadow: 0 8px 32px rgba(20, 32, 55, .24);
+    padding: .75rem;
   }
-  .mobile-control-drawer[open] > summary { border: 0; border-radius: 0; box-shadow: none; }
-  .mobile-control-drawer[open] > summary::after { content: "−"; }
-  .mobile-control-content { max-height: calc(100vh - 5rem); overflow-y: auto; padding: 0 .75rem .75rem; }
   .mobile-control-content > .toolbar { margin-bottom: .75rem !important; }
   .mobile-control-content .card-body { padding: 1rem; }
   .mobile-control-content .progress-panel,
@@ -265,7 +264,6 @@ h1 { margin: .35rem 0 .65rem; font-size: clamp(2rem, 5vw, 3.2rem); letter-spacin
 }
 
 @media (max-width: 575.98px) {
-  .topbar-content { display: grid; justify-items: stretch; gap: .75rem; padding-top: .75rem; }
   .view-nav { width: 100%; }
   .view-button { flex: 1; }
   .header-preferences { width: 100%; }

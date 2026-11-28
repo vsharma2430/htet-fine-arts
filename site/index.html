@@ -25,8 +25,22 @@
           <img class="brand-mark" src="assets/app.svg" alt="" width="72" height="29">
           <span>TET <span class="brand-muted">/ Practice</span></span>
         </a>
+        <details id="mobile-control-drawer" class="mobile-control-drawer">
+          <summary aria-label="Filter / Progress" title="Filter / Progress">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 7h6m4 0h6M4 17h2m4 0h10"></path>
+              <circle cx="12" cy="7" r="2"></circle>
+              <circle cx="8" cy="17" r="2"></circle>
+            </svg>
+          </summary>
+          <div id="mobile-control-content" class="mobile-control-content"></div>
+        </details>
         <details id="topbar-disclosure" class="topbar-disclosure">
-          <summary>Menu</summary>
+          <summary aria-label="Menu" title="Menu">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <path d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </summary>
           <div class="topbar-content">
             <div class="view-nav" role="group" aria-label="Choose a study mode">
               <button class="view-button active" type="button" data-view="year" aria-current="page">Year-wise</button>
@@ -55,10 +69,6 @@
     </header>
 
     <main class="container py-4 py-lg-5">
-      <details id="mobile-control-drawer" class="mobile-control-drawer">
-        <summary>Controls</summary>
-        <div id="mobile-control-content" class="mobile-control-content"></div>
-      </details>
       <section id="practice-settings" class="toolbar card border-0 tw-rounded-xl tw-shadow-sm mb-4" aria-label="Practice settings">
         <div class="card-body row g-3 align-items-end">
           <div id="year-level-field" class="col-12 col-md-3">

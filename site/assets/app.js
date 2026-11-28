@@ -15,6 +15,8 @@ const defaultPreferences = {
   paperId: null,
   range: "1-30",
   mode: "year",
+  revisionPath: null,
+  revisionScrollY: 0,
   progress: {},
 };
 const letters = ["A", "B", "C", "D", "E", "F"];
@@ -84,6 +86,7 @@ let revisionDocsByPath = new Map();
 let revisionTextCache = new Map();
 let visibleRevisionDocs = [];
 let activeRevisionPath = null;
+let revisionScrollTimer;
 const mobileViewport = window.matchMedia("(max-width: 767.98px)");
 const controlOrigins = [
   elements.practiceSettings,
@@ -140,6 +143,10 @@ function readPreferences() {
       paperId: typeof stored.paperId === "string" ? stored.paperId : null,
       range: Object.hasOwn(ranges, stored.range) ? stored.range : "1-30",
       mode: stored.mode === "mixed" ? "mixed" : "year",
+      revisionPath: typeof stored.revisionPath === "string" ? stored.revisionPath : null,
+      revisionScrollY: Number.isFinite(stored.revisionScrollY) && stored.revisionScrollY >= 0
+        ? stored.revisionScrollY
+        : 0,
       progress: stored.progress && typeof stored.progress === "object" && !Array.isArray(stored.progress)
         ? stored.progress
         : {},
@@ -165,6 +172,21 @@ function persistPreferences() {
     setStorageWarning("Settings and progress could not be saved in this browser.");
   }
 }
+
+function saveRevisionPosition() {
+  window.clearTimeout(revisionScrollTimer);
+  if (mode === "revision") {
+    preferences.revisionScrollY = window.scrollY;
+    persistPreferences();
+  }
+}
+
+window.addEventListener("scroll", () => {
+  if (mode !== "revision") return;
+  window.clearTimeout(revisionScrollTimer);
+  revisionScrollTimer = window.setTimeout(saveRevisionPosition, 150);
+}, { passive: true });
+window.addEventListener("pagehide", saveRevisionPosition);
 
 function progressKey(range = activeRange, targetMode = mode) {
   return targetMode === "mixed"
@@ -652,14 +674,15 @@ async function activateView(nextMode, { savePrevious = true } = {}) {
   elements.revision.hidden = !isRevision;
   elements.progressPanel.hidden = isRevision;
   elements.revisionSidebar.hidden = !isRevision;
+  elements.practiceSettings.hidden = isRevision;
   elements.status.hidden = true;
 
   if (isRevision) {
-    elements.practiceSettings.hidden = false;
+    activeRevisionPath = preferences.revisionPath;
     elements.revisionContent.replaceChildren(document.createTextNode("Loading revision notes…"));
     try {
       await loadRevisionLibrary();
-      if (mode === "revision") renderRevisionNavigation();
+      if (mode === "revision") renderRevisionNavigation({ openActive: true, restorePosition: true });
     } catch (error) {
       elements.revisionContent.textContent = `Unable to load revision notes: ${error.message}`;
     }
@@ -695,7 +718,7 @@ async function loadRevisionLibrary() {
   revisionLoaded = true;
 }
 
-function renderRevisionNavigation() {
+function renderRevisionNavigation({ openActive = false, restorePosition = false } = {}) {
   const language = elements.language.value;
   let docs = revisionDocs.filter((entry) => entry.language === "all" || entry.language === language);
   const hasLocalizedOverview = docs.some(
@@ -760,6 +783,8 @@ function renderRevisionNavigation() {
   if (!visibleRevisionDocs.some((entry) => entry.path === activeRevisionPath)) {
     const first = visibleRevisionDocs[0];
     if (first) showRevisionDocument(first.path);
+  } else if (openActive) {
+    showRevisionDocument(activeRevisionPath, { restorePosition });
   }
 }
 
@@ -776,10 +801,13 @@ function createRevisionLink(entry, label = entry.title) {
   return button;
 }
 
-async function showRevisionDocument(path) {
+async function showRevisionDocument(path, { restorePosition = false } = {}) {
   const entry = revisionDocsByPath.get(path);
   if (!entry) return;
   activeRevisionPath = path;
+  preferences.revisionPath = path;
+  if (!restorePosition) preferences.revisionScrollY = 0;
+  persistPreferences();
   elements.revisionNav.querySelectorAll(".revision-link").forEach((button) => {
     button.classList.toggle("active", button.dataset.revisionPath === path);
     if (button.dataset.revisionPath === path) button.setAttribute("aria-current", "page");
@@ -802,7 +830,15 @@ async function showRevisionDocument(path) {
     elements.revisionContent.innerHTML = window.DOMPurify.sanitize(window.marked.parse(markdown));
     prepareRevisionLinks(entry);
     renderRevisionPagination(path);
-    elements.revisionContent.scrollIntoView({ block: "start", behavior: "smooth" });
+    if (restorePosition) {
+      window.requestAnimationFrame(() => {
+        if (request === revisionRequest && mode === "revision") {
+          window.scrollTo(0, preferences.revisionScrollY);
+        }
+      });
+    } else {
+      elements.revisionContent.scrollIntoView({ block: "start", behavior: "smooth" });
+    }
     elements.revisionNav.querySelectorAll(".revision-link").forEach((button) => {
       button.classList.toggle("active", button.dataset.revisionPath === path);
     });

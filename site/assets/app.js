@@ -15,6 +15,7 @@ const defaultPreferences = {
   paperId: null,
   range: "1-30",
   mode: "year",
+  showAnswers: false,
   revisionPath: null,
   revisionScrollY: 0,
   progress: {},
@@ -44,6 +45,8 @@ const elements = {
   range: document.querySelector("#range-select"),
   language: document.querySelector("#language-select"),
   theme: document.querySelector("#theme-select"),
+  showAnswers: document.querySelector("#show-answers-toggle"),
+  resetProgress: document.querySelector("#reset-progress-button"),
   storageStatus: document.querySelector("#storage-status"),
   score: document.querySelector("#score"),
   progressTitle: document.querySelector("#progress-title"),
@@ -160,6 +163,7 @@ function readPreferences() {
       paperId: typeof stored.paperId === "string" ? stored.paperId : null,
       range: Object.hasOwn(ranges, stored.range) ? stored.range : "1-30",
       mode: ["year", "mixed", "revision"].includes(stored.mode) ? stored.mode : "year",
+      showAnswers: stored.showAnswers === true,
       revisionPath: typeof stored.revisionPath === "string" ? stored.revisionPath : null,
       revisionScrollY: Number.isFinite(stored.revisionScrollY) && stored.revisionScrollY >= 0
         ? stored.revisionScrollY
@@ -181,6 +185,7 @@ function persistPreferences() {
   preferences.year = elements.year.value;
   preferences.range = activeRange;
   preferences.mode = mode;
+  preferences.showAnswers = elements.showAnswers.checked;
   if (mode === "year" && currentPaper) preferences.paperId = currentPaper.id;
   try {
     window.localStorage.setItem(storageKey, JSON.stringify(preferences));
@@ -228,6 +233,28 @@ function saveCurrentProgress() {
   }
   preferences.progress[progressKey()] = record;
   persistPreferences();
+}
+
+async function resetProgress() {
+  if (!window.confirm("Reset saved progress for all papers and practice modes? This cannot be undone.")) return;
+  preferences.progress = {};
+  answers = new Map();
+  currentIndex = 0;
+
+  if (mode === "year") {
+    currentQuestionData = questions[0];
+    renderQuestion();
+    refreshScore();
+    persistPreferences();
+  } else if (mode === "mixed") {
+    if (!await startMixed(false, true)) return;
+  } else {
+    persistPreferences();
+  }
+
+  elements.status.className = "alert alert-success";
+  elements.status.textContent = "All saved practice progress has been reset.";
+  elements.status.hidden = false;
 }
 
 function selectedQuestion() {
@@ -483,6 +510,7 @@ function renderQuestion() {
     ? answerEntry.option.map(Number)
     : answerEntry?.option == null ? [] : [Number(answerEntry.option)];
   const multipleCorrect = Array.isArray(answerEntry?.option);
+  const showAnswers = elements.showAnswers.checked;
 
   elements.questionLabel.textContent = mode === "mixed"
     ? `Mixed question ${currentIndex + 1} of ${questions.length}`
@@ -498,16 +526,17 @@ function renderQuestion() {
   elements.selectionHint.textContent = multipleCorrect
     ? (language === "hindi" ? "सभी सही उत्तर चुनें।" : "Select all correct answers.")
     : "";
-  elements.selectionHint.hidden = !multipleCorrect;
+  elements.selectionHint.hidden = !multipleCorrect || showAnswers;
   elements.passage.textContent = content?.passage || "";
   elements.passage.hidden = !content?.passage;
 
   const fragment = document.createDocumentFragment();
   (content?.options || []).forEach((option, index) => {
+    const optionNumber = index + 1;
+    if (showAnswers && !correctOptions.includes(optionNumber)) return;
     const button = document.createElement("button");
     const letter = document.createElement("span");
     const text = document.createElement("span");
-    const optionNumber = index + 1;
     button.type = "button";
     button.className = "option-button";
     letter.className = "option-letter";
@@ -515,10 +544,10 @@ function renderQuestion() {
     text.textContent = option ?? "Option text unavailable";
     button.append(letter, text);
     if (state?.selected?.includes(optionNumber)) button.classList.add("selected");
-    if (state?.checked && correctOptions.includes(optionNumber)) button.classList.add("is-correct");
+    if ((showAnswers || state?.checked) && correctOptions.includes(optionNumber)) button.classList.add("is-correct");
     if (state?.checked && state.selected.includes(optionNumber) &&
         state.correct === false && !correctOptions.includes(optionNumber)) button.classList.add("is-wrong");
-    button.disabled = Boolean(state?.checked);
+    button.disabled = showAnswers || Boolean(state?.checked);
     if (multipleCorrect) button.setAttribute("aria-pressed", String(Boolean(state?.selected?.includes(optionNumber))));
     button.addEventListener("click", () => {
       if (state?.checked) return;
@@ -537,12 +566,18 @@ function renderQuestion() {
   });
   elements.options.replaceChildren(fragment);
 
-  elements.feedback.hidden = !state?.checked;
-  const feedbackClass = state?.correct === null
-    ? "unscored"
-    : state?.correct ? "correct" : "incorrect";
+  elements.feedback.hidden = !showAnswers && !state?.checked;
+  const feedbackClass = showAnswers && correctOptions.length
+    ? "correct"
+    : state?.correct === null
+      ? "unscored"
+      : state?.correct ? "correct" : "incorrect";
   elements.feedback.className = `feedback mt-3 ${feedbackClass}`;
-  if (state?.checked) {
+  if (showAnswers) {
+    elements.feedback.textContent = correctOptions.length
+      ? `Correct answer${multipleCorrect ? "s" : ""}: ${correctOptions.map((option) => letters[option - 1] || option).join(" / ")}.`
+      : "The answer key does not specify an option.";
+  } else if (state?.checked) {
     const correctText = correctOptions.length
       ? `Correct answer${multipleCorrect ? "s" : ""}: ${correctOptions.map((option) => letters[option - 1] || option).join(" / ")}.`
       : "The answer key does not specify an option.";
@@ -551,7 +586,8 @@ function renderQuestion() {
       ? `Unscored. ${correctText}${note}`
       : `${state.correct ? "Correct!" : "Not quite."} ${correctText}${note}`;
   }
-  elements.check.disabled = !state || !state.selected.length || state.checked;
+  elements.check.hidden = showAnswers;
+  elements.check.disabled = showAnswers || !state || !state.selected.length || state.checked;
   elements.previous.disabled = currentIndex === 0;
   elements.next.disabled = currentIndex === questions.length - 1;
   renderNavigation();
@@ -659,18 +695,19 @@ async function startMixed(savePrevious = true, newDeck = false) {
   elements.nav.replaceChildren();
   if (!questions.length) {
     showError(`No questions from ${ranges[activeRange][0]} to ${ranges[activeRange][1]} were found.`);
-    return;
+    return false;
   }
   elements.status.className = "alert alert-info";
   elements.status.textContent = "Preparing a shuffled set from all paired papers…";
   elements.status.hidden = false;
   elements.practice.hidden = true;
   const loaded = await loadCurrentMixedQuestion();
-  if (!loaded || mode !== "mixed") return;
+  if (!loaded || mode !== "mixed") return false;
   elements.status.hidden = true;
   elements.practice.hidden = false;
   refreshScore();
   saveCurrentProgress();
+  return true;
 }
 
 async function activateView(nextMode, { savePrevious = true } = {}) {
@@ -822,6 +859,7 @@ function createRevisionLink(entry, label = entry.title) {
 async function showRevisionDocument(path, { restorePosition = false } = {}) {
   const entry = revisionDocsByPath.get(path);
   if (!entry) return;
+  if (mobileViewport.matches && !restorePosition) elements.mobileControlDrawer.open = false;
   activeRevisionPath = path;
   preferences.revisionPath = path;
   if (!restorePosition) preferences.revisionScrollY = 0;
@@ -931,6 +969,7 @@ async function start() {
     elements.year.value = preferences.year;
     elements.range.value = preferences.range;
     elements.theme.value = preferences.theme;
+    elements.showAnswers.checked = preferences.showAnswers;
     applyTheme(preferences.theme);
 
     const manifest = await loadJson("manifest.json");
@@ -985,6 +1024,11 @@ async function start() {
       applyTheme(elements.theme.value);
       persistPreferences();
     });
+    elements.showAnswers.addEventListener("change", () => {
+      persistPreferences();
+      if (mode !== "revision") renderQuestion();
+    });
+    elements.resetProgress.addEventListener("click", resetProgress);
     elements.check.addEventListener("click", () => {
       const question = selectedQuestion();
       const state = question && answerFor(question);

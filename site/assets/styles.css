@@ -45,6 +45,8 @@ main.container { flex: 1 0 auto; width: 100%; }
 .header-preference { display: grid; gap: .2rem; }
 .header-preference label { color: var(--muted); font-size: .72rem; font-weight: 700; }
 .header-preference .form-select { width: 7.5rem; min-height: 2.25rem; font-size: .82rem; }
+.header-actions { display: flex; align-items: center; gap: .75rem; }
+.header-actions .form-check-label { color: var(--ink); font-size: .82rem; }
 .view-button { border: 0; border-radius: .55rem; background: transparent; padding: .55rem .85rem; color: var(--muted); font-size: .86rem; font-weight: 650; }
 .view-button.active { background: var(--surface); color: var(--accent); box-shadow: 0 1px 3px rgba(20, 32, 55, .12); }
 .view-button:focus-visible, .revision-link:focus-visible { outline: 3px solid rgba(85, 72, 217, .35); outline-offset: 2px; }
@@ -267,6 +269,7 @@ h1 { margin: .35rem 0 .65rem; font-size: clamp(2rem, 5vw, 3.2rem); letter-spacin
   .view-nav { width: 100%; }
   .view-button { flex: 1; }
   .header-preferences { width: 100%; }
+  .header-actions { justify-content: space-between; }
   .header-preference { flex: 1; }
   .header-preference .form-select { width: 100%; }
   .question-controls { display: grid !important; grid-template-columns: 1fr 1fr; }

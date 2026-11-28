@@ -200,6 +200,7 @@ h1 { margin: .35rem 0 .65rem; font-size: clamp(2rem, 5vw, 3.2rem); letter-spacin
 @media (max-width: 767.98px) {
   .top-nav { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 2.75rem 2.75rem; gap: .5rem; }
   .brand { gap: .45rem; font-size: .9rem; white-space: nowrap; }
+  .brand > span { display: none; }
   .brand-mark { width: 3.5rem; }
   .topbar-disclosure { position: static; display: block; grid-column: 2; grid-row: 1; }
   .mobile-control-drawer { position: static; display: block; grid-column: 3; grid-row: 1; }

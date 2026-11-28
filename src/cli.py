@@ -7,6 +7,7 @@ import json
 import sys
 from pathlib import Path
 
+from .answer_key_pdf import generate_answer_key_pdf
 from .pdf.reader import PdfReadError, parse_pdf
 
 def collect_pdfs(paths: list[Path]) -> list[Path]:
@@ -32,11 +33,18 @@ def load_config(project_dir: Path, config_path: Path) -> dict[str, str]:
 
     input_folder = config.get("input_folder")
     output_folder = config.get("output_folder")
+    answer_folder = config.get("answer_folder", "parsed/answer-key")
     if not isinstance(input_folder, str) or not input_folder:
         raise ValueError(f"Missing string 'input_folder' in {resolved_config}")
     if not isinstance(output_folder, str) or not output_folder:
         raise ValueError(f"Missing string 'output_folder' in {resolved_config}")
-    return {"input_folder": input_folder, "output_folder": output_folder}
+    if not isinstance(answer_folder, str) or not answer_folder:
+        raise ValueError(f"Missing string 'answer_folder' in {resolved_config}")
+    return {
+        "input_folder": input_folder,
+        "output_folder": output_folder,
+        "answer_folder": answer_folder,
+    }
 
 
 def resolve_project_path(project_dir: Path, value: str | Path) -> Path:
@@ -61,7 +69,37 @@ def main() -> int:
         "--config", type=Path, default=Path("config") / "paths.json",
         help="JSON config file (default: ./config/paths.json)",
     )
+    parser.add_argument(
+        "--answer-key-pdf", action="store_true",
+        help="create one concise PDF from the configured answer folder instead of parsing question papers",
+    )
+    parser.add_argument(
+        "--answer-key-pdf-output", type=Path,
+        help="output PDF path (used with --answer-key-pdf; default: answer-keys.pdf in the configured answer folder)",
+    )
     args = parser.parse_args()
+
+    if args.answer_key_pdf_output is not None and not args.answer_key_pdf:
+        parser.error("--answer-key-pdf-output requires --answer-key-pdf")
+    if args.answer_key_pdf:
+        if args.inputs or args.output is not None:
+            parser.error("--answer-key-pdf cannot be combined with parser inputs or --output")
+        try:
+            config = load_config(project_dir, args.config)
+        except ValueError as error:
+            print(error, file=sys.stderr)
+            return 1
+        input_dir = resolve_project_path(project_dir, config["answer_folder"])
+        output_path = args.answer_key_pdf_output or input_dir / "answer-keys.pdf"
+        if not output_path.is_absolute():
+            output_path = Path.cwd() / output_path
+        try:
+            key_count = generate_answer_key_pdf(input_dir, output_path)
+        except (OSError, ValueError) as error:
+            print(f"Could not create answer-key PDF: {error}", file=sys.stderr)
+            return 1
+        print(f"Wrote {key_count} answer keys to {output_path}")
+        return 0
 
     try:
         config = load_config(project_dir, args.config)

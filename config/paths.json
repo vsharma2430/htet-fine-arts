@@ -1,4 +1,5 @@
 {
   "input_folder": "database/question-paper",
-  "output_folder": "parsed/question-paper"
+  "output_folder": "parsed/question-paper",
+  "answer_folder": "parsed/answer-key"
 }

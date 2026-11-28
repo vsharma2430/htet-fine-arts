@@ -110,13 +110,12 @@ def build_side(body: str, language: str) -> dict:
 def parse_booklet(stream: str) -> tuple[list[dict], list[str]]:
     warnings: list[str] = []
     markers: list[tuple[int, int, int]] = []
-    last, seen = 0, defaultdict(int)
+    seen = defaultdict(int)
     for m in _MARKER_RE.finditer(stream):
         n = int(m.group(1))
-        if n in (last, last + 1) and n >= 1 and seen[n] < 2:
+        if n >= 1 and seen[n] < 2:
             markers.append((n, m.start(), m.end()))
             seen[n] += 1
-            last = n
     if not markers:
         return [], ["no question markers found"]
 

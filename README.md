@@ -17,7 +17,7 @@ The included question-paper collection covers Set A for both levels from 2018 th
 ## Requirements
 
 - Python 3.10 or newer
-- Dependencies listed in [`requirements.txt`](requirements.txt): `pypdf` and `fonttools`
+- Dependencies listed in [`requirements.txt`](requirements.txt): `pypdf`, `fonttools`, and `reportlab`
 
 ## Installation
 
@@ -97,13 +97,27 @@ Use a different JSON config file with `--config`:
 python main.py --config config/custom-paths.json
 ```
 
-The config file must provide non-empty string values for `input_folder` and `output_folder`. See all CLI options with:
+The config file must provide non-empty string values for `input_folder` and `output_folder`. It may also provide `answer_folder` (default: `parsed/answer-key`) for the answer-key PDF mode. See all CLI options with:
 
 ```bash
 python main.py --help
 ```
 
 Read and parse warnings are written to stderr. A problem with one PDF does not prevent the parser from continuing with the others; the command returns a non-zero status if any PDF could not be read.
+
+### Create a combined answer-key PDF
+
+Create one concise PDF with a page per answer key. Answers with a non-empty `note` are highlighted and marked with `?`; the note text is included below the answer grid.
+
+```bash
+python main.py --answer-key-pdf
+```
+
+The configured `answer_folder` in `config/paths.json` is used as the input folder and, by default, as the PDF output folder (`answer-keys.pdf`). Choose a different output path with:
+
+```bash
+python main.py --answer-key-pdf --answer-key-pdf-output output/answer-keys.pdf
+```
 
 ## Question JSON format
 
@@ -146,6 +160,16 @@ Fields that cannot be identified may be `null`; either language object can also 
 
 Treat `needs_review` and parser warnings as prompts to check the original PDF; they do not guarantee that all extraction errors have been detected.
 
+## Running tests
+
+The test suite uses Python's built-in `unittest` runner and requires no external test framework. Install the project dependencies first, then run:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+The tests cover configuration and CLI validation, PDF collection and answer-key rendering, booklet splitting, language/option detection, text cleanup, and Kruti Dev conversion.
+
 ## Answer-key data
 
 The repository includes one answer-key JSON file for each included year and level under `parsed/answer-key/`. These are **reference data**, not output produced by the question-paper CLI. Answer entries use one-based question numbers and one-based option positions. An entry can also contain multiple accepted option positions, or a `null` option with a note when no option is specified.
@@ -181,6 +205,8 @@ The notes are study aids based on previous papers, not official HTET material or
 │   └── text/
 │       ├── cleanup.py              # Extracted-text cleanup and language detection
 │       └── kruti.py                # Kruti Dev to Unicode conversion
+├── tests/
+│   └── test_*.py                   # CLI, parser, text, conversion, and PDF tests
 ├── main.py                         # Script entry point
 ├── requirements.txt
 └── README.md

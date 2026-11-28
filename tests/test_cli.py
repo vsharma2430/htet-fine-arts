@@ -47,6 +47,27 @@ class CliTests(unittest.TestCase):
             config = load_config(root, config_path)
 
             self.assertEqual(config["answer_folder"], "parsed/answer-key")
+            self.assertEqual(config["input_folder_ocr"], "questions")
+            self.assertEqual(config["output_folder_ocr"], "parsed/ocr")
+
+    def test_load_config_reads_ocr_folders(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            root = Path(temporary_directory)
+            config_path = root / "paths.json"
+            config_path.write_text(
+                json.dumps({
+                    "input_folder": "questions",
+                    "output_folder": "parsed",
+                    "input_folder_ocr": "scanned",
+                    "output_folder_ocr": "ocr-output",
+                }),
+                encoding="utf-8",
+            )
+
+            config = load_config(root, config_path)
+
+            self.assertEqual(config["input_folder_ocr"], "scanned")
+            self.assertEqual(config["output_folder_ocr"], "ocr-output")
 
     def test_load_config_rejects_missing_required_folder(self):
         with tempfile.TemporaryDirectory() as temporary_directory:

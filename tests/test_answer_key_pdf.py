@@ -84,9 +84,11 @@ class AnswerKeyPdfTests(unittest.TestCase):
                     "level": "2",
                     "set": "A",
                     "answer_source": "AI-generated",
+                    "review_questions": [1, 3],
                     "answers": [
                         {"number": 1, "option": 2, "note": "Pattern is unclear."},
                         {"number": 2, "option": None, "note": "No option is supported."},
+                        {"number": 3, "option": 4},
                     ],
                 }),
                 encoding="utf-8",
@@ -99,8 +101,10 @@ class AnswerKeyPdfTests(unittest.TestCase):
             page_text = PdfReader(output_path).pages[0].extract_text()
             self.assertIn("1: B?", page_text)
             self.assertIn("2: -?", page_text)
+            self.assertIn("3: D?", page_text)
             self.assertIn("Q1? Pattern is unclear.", page_text)
             self.assertIn("Q2? No option is supported.", page_text)
+            self.assertIn("Q3? Flagged for review.", page_text)
 
     def test_blank_answer_sheet_contains_question_numbers_and_paginates(self):
         with tempfile.TemporaryDirectory() as temporary_directory:

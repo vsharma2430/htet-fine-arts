@@ -14,7 +14,7 @@ This repository contains HTET Level 2 and Level 3 question papers, parsed questi
 - `parsed/question-paper/` - parsed question-paper JSON
 - `parsed/answer-key/` - answer-key reference JSON
 - `parsed/revision/` - revision notes by language
-- `src/` - parser implementation
+- `src/` - parser and OCR implementation
 - `tests/` - automated tests
 
 The notes are study aids and are not official HTET material. The parser relies on extractable PDF text and does not perform OCR.

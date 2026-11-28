@@ -1,5 +1,7 @@
 {
   "input_folder": "database/question-paper",
+  "input_folder_ocr": "database/question-paper-ocr",
   "output_folder": "parsed/question-paper",
+  "output_folder_ocr": "parsed/question-paper-ocr",
   "answer_folder": "parsed/answer-key"
 }

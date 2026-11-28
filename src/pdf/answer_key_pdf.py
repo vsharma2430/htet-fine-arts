@@ -67,6 +67,12 @@ def _draw_key(canvas: Canvas, data: dict[str, Any], page_number: int) -> None:
     content_width = page_width - 2 * _MARGIN
     source_file = str(data.get("source_file", "unknown"))
     answers = data["answers"]
+    review_questions = data.get("review_questions", [])
+    if not isinstance(review_questions, list) or any(
+        type(number) is not int for number in review_questions
+    ):
+        raise ValueError(f"Invalid review_questions in {source_file}")
+    reviewed_questions = set(review_questions)
     row_count = math.ceil(len(answers) / _COLUMNS)
 
     canvas.setFillColor(colors.HexColor("#18324b"))
@@ -94,12 +100,18 @@ def _draw_key(canvas: Canvas, data: dict[str, Any], page_number: int) -> None:
         raise ValueError(f"Too many answers to fit on one page for {source_file}")
     grid_bottom = grid_top - row_count * cell_height
 
+    note_entries = []
+    answer_numbers = set()
     for index, answer in enumerate(answers):
         number = answer.get("number", index + 1)
+        answer_numbers.add(number)
         note = answer.get("note")
         if note is not None and not isinstance(note, str):
             raise ValueError(f"Invalid note for question {number} in {source_file}")
-        uncertain = bool(note and note.strip())
+        note_text = note.strip() if isinstance(note, str) else ""
+        uncertain = bool(note_text) or number in reviewed_questions
+        if uncertain:
+            note_entries.append((number, note_text or "Flagged for review."))
         option_text = _option_text(answer.get("option"), source_file, number)
         label = f"{number}: {option_text}{'?' if uncertain else ''}"
         row, column = divmod(index, _COLUMNS)
@@ -117,11 +129,10 @@ def _draw_key(canvas: Canvas, data: dict[str, Any], page_number: int) -> None:
         canvas.setFont("Helvetica-Bold" if uncertain else _FONT, 7)
         canvas.drawCentredString(x + cell_width / 2, bottom + (cell_height - 7) / 2 + 1, label)
 
-    note_entries = [
-        (answer.get("number", index + 1), answer["note"].strip())
-        for index, answer in enumerate(answers)
-        if isinstance(answer.get("note"), str) and answer["note"].strip()
-    ]
+    note_entries.extend(
+        (number, "Flagged for review.")
+        for number in sorted(reviewed_questions - answer_numbers)
+    )
     notes_y = grid_bottom - 17
     if note_entries:
         canvas.setFillColor(colors.HexColor("#18324b"))

@@ -35,16 +35,24 @@ def load_config(project_dir: Path, config_path: Path) -> dict[str, str]:
     input_folder = config.get("input_folder")
     output_folder = config.get("output_folder")
     answer_folder = config.get("answer_folder", "parsed/answer-key")
+    input_folder_ocr = config.get("input_folder_ocr", input_folder)
+    output_folder_ocr = config.get("output_folder_ocr", "parsed/ocr")
     if not isinstance(input_folder, str) or not input_folder:
         raise ValueError(f"Missing string 'input_folder' in {resolved_config}")
     if not isinstance(output_folder, str) or not output_folder:
         raise ValueError(f"Missing string 'output_folder' in {resolved_config}")
     if not isinstance(answer_folder, str) or not answer_folder:
         raise ValueError(f"Missing string 'answer_folder' in {resolved_config}")
+    if not isinstance(input_folder_ocr, str) or not input_folder_ocr:
+        raise ValueError(f"Missing string 'input_folder_ocr' in {resolved_config}")
+    if not isinstance(output_folder_ocr, str) or not output_folder_ocr:
+        raise ValueError(f"Missing string 'output_folder_ocr' in {resolved_config}")
     return {
         "input_folder": input_folder,
         "output_folder": output_folder,
         "answer_folder": answer_folder,
+        "input_folder_ocr": input_folder_ocr,
+        "output_folder_ocr": output_folder_ocr,
     }
 
 

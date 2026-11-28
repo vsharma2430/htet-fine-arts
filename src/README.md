@@ -5,7 +5,8 @@ This document describes setup and development for the HTET question-paper parser
 ## Requirements
 
 - Python 3.10 or newer
-- Dependencies in [`requirements.txt`](../requirements.txt): `pypdf`, `fonttools`, and `reportlab`
+- Dependencies in [`requirements.txt`](../requirements.txt): `pypdf`, `fonttools`, `reportlab`, `pymupdf`, `pytesseract`, and `Pillow`
+- The OCR command also requires the Tesseract OCR executable and language data for the requested languages (`eng` and `hin` by default)
 
 ## Installation
 
@@ -22,6 +23,15 @@ On Windows PowerShell, activate the environment with:
 ```powershell
 .venv\Scripts\Activate.ps1
 ```
+
+Install the native Tesseract engine separately. On macOS, for example:
+
+```bash
+brew install tesseract
+brew install tesseract-lang
+```
+
+Check that the `eng` and `hin` language data are available with `tesseract --list-langs`.
 
 ## Parse question papers
 
@@ -60,7 +70,9 @@ The default paths are set in [`config/paths.json`](../config/paths.json):
 ```json
 {
   "input_folder": "database/question-paper",
-  "output_folder": "parsed/question-paper"
+  "output_folder": "parsed/question-paper",
+  "input_folder_ocr": "database/question-paper-ocr",
+  "output_folder_ocr": "parsed/question-paper-ocr"
 }
 ```
 
@@ -70,7 +82,7 @@ Use a different JSON config file with `--config`:
 python main.py --config config/custom-paths.json
 ```
 
-The config must provide non-empty string values for `input_folder` and `output_folder`. It may also provide `answer_folder`, which defaults to `parsed/answer-key`.
+The config must provide non-empty string values for `input_folder` and `output_folder`. It may also provide `answer_folder` (default: `parsed/answer-key`), `input_folder_ocr` (default: `input_folder`), and `output_folder_ocr` (default: `parsed/ocr`).
 
 See all CLI options with:
 
@@ -79,6 +91,27 @@ python main.py --help
 ```
 
 Read and parse warnings are written to stderr. A problem with one PDF does not stop the parser from processing the remaining PDFs; the command returns a non-zero status if any PDF could not be read.
+
+## Extract text from scanned PDFs
+
+Use the OCR package for scanned or image-only question papers. With no input
+arguments, it reads PDFs from `input_folder_ocr` and writes text files to
+`output_folder_ocr` in `config/paths.json`. It recognizes English and Hindi by
+default:
+
+```bash
+python -m src.ocr
+```
+
+Pass PDF files or folders to override the configured source, or choose another
+output folder, OCR language, or render resolution:
+
+```bash
+python -m src.ocr scanned-paper.pdf --output output/ocr --language eng+hin --dpi 300
+```
+
+OCR results may contain recognition errors. Review the generated text against
+the scanned paper before using it as source data.
 
 ## Create a combined answer-key PDF
 
@@ -94,7 +127,7 @@ The configured `answer_folder` is used as the input folder and, by default, as t
 python main.py --answer-key-pdf --answer-key-pdf-output output/answer-keys.pdf
 ```
 
-Answers with notes are highlighted and marked with `?`; note text appears below the answer grid.
+Answers with notes or listed in `review_questions` are highlighted and marked with `?`; note text (or a review flag) appears below the answer grid.
 
 ## Create a blank student answer sheet
 
@@ -176,6 +209,9 @@ The tests cover configuration and CLI validation, PDF collection and answer-key 
 ```text
 src/
 ├── cli.py                      # CLI arguments, config, and batch processing
+├── ocr/
+│   ├── __init__.py             # Scanned-PDF rendering and Tesseract OCR
+│   └── __main__.py             # python -m src.ocr entry point
 ├── parser/
 │   └── booklet.py              # Questions, options, parts, subjects, passages
 ├── pdf/
@@ -191,4 +227,4 @@ tests/
 
 ## Limitations
 
-The parser relies on extractable PDF text; it does not perform OCR. Scanned or image-heavy PDFs, encrypted files, unusual fonts, and damaged text extraction may produce incomplete or inaccurate results. Formulae and special glyphs can also be affected. Always compare generated JSON with the source paper.
+The standard parser relies on extractable PDF text; use the separate OCR module for scanned or image-heavy PDFs. Encrypted files, unusual fonts, and damaged text extraction may produce incomplete or inaccurate results. Formulae and special glyphs can also be affected. Always compare generated text and JSON with the source paper.

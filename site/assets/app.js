@@ -533,7 +533,6 @@ function renderQuestion() {
   const fragment = document.createDocumentFragment();
   (content?.options || []).forEach((option, index) => {
     const optionNumber = index + 1;
-    if (showAnswers && !correctOptions.includes(optionNumber)) return;
     const button = document.createElement("button");
     const letter = document.createElement("span");
     const text = document.createElement("span");

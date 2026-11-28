@@ -40,9 +40,10 @@ question-paper year (or all years). Language, theme, level, year, paper,
 question range, selected study mode, revision note, and practice progress are
 saved in the browser's local storage on the device. On phones, the menu and
 practice controls close after a selection and only one panel can be open at a
-time. The top menu can reset all saved practice progress without changing
-settings, or reveal only the correct answer for each question. The paper-set
-selector is hidden when the selected filters leave only one paper.
+time. The filter bar can reset all saved practice progress without changing
+settings or reveal the correct answer for each question while keeping all
+answer options visible. The paper-set selector is hidden when the selected
+filters leave only one paper.
 
 To preview locally, build and serve the generated directory (do not open
 `index.html` directly, since the browser needs to fetch JSON files):

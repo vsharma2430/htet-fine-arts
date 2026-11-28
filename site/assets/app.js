@@ -233,6 +233,7 @@ function renderPaperOptions() {
     return option;
   }));
   elements.paper.disabled = !availablePapers.length;
+  elements.yearPaperField.hidden = mode !== "year" || availablePapers.length <= 1;
   const nextPaper = availablePapers.some((paper) => paper.id === selectedPaperId)
     ? selectedPaperId
     : availablePapers[0]?.id;

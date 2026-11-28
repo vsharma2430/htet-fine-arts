@@ -38,7 +38,8 @@ the Markdown notes from `parsed/revision/`. Hindi is the default language;
 the year-wise view can filter papers by Type 2 (TGT) or Type 3 (PGT) and by
 question-paper year (or all years). Language, theme, level, year, paper,
 question range, and practice progress are saved in the browser's local storage
-on the device.
+on the device. The paper-set selector is hidden when the selected filters leave
+only one paper.
 
 To preview locally, build and serve the generated directory (do not open
 `index.html` directly, since the browser needs to fetch JSON files):

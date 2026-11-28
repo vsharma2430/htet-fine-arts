@@ -83,15 +83,23 @@ def build(output: Path) -> int:
     (output / "parsed" / "revision").mkdir(parents=True)
     app_script = ROOT / "site" / "assets" / "app.js"
     styles = ROOT / "site" / "assets" / "styles.css"
+    app_icon = ROOT / "site" / "assets" / "app.svg"
     asset_version = hashlib.sha256(
-        app_script.read_bytes() + b"\0" + styles.read_bytes()
+        app_script.read_bytes()
+        + b"\0"
+        + styles.read_bytes()
+        + b"\0"
+        + app_icon.read_bytes()
     ).hexdigest()[:12]
     index_html = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
     index_html = index_html.replace('src="assets/app.js"', f'src="assets/app.js?v={asset_version}"')
     index_html = index_html.replace('href="assets/styles.css"', f'href="assets/styles.css?v={asset_version}"')
+    index_html = index_html.replace('href="assets/app.svg"', f'href="assets/app.svg?v={asset_version}"')
+    index_html = index_html.replace('src="assets/app.svg"', f'src="assets/app.svg?v={asset_version}"')
     (output / "index.html").write_text(index_html, encoding="utf-8")
     shutil.copy2(app_script, output / "assets" / "app.js")
     shutil.copy2(styles, output / "assets" / "styles.css")
+    shutil.copy2(app_icon, output / "assets" / "app.svg")
     for paper in papers:
         shutil.copy2(paper, output / "parsed" / "question-paper" / paper.name)
         shutil.copy2(answer_dir / paper.name, output / "parsed" / "answer-key" / paper.name)

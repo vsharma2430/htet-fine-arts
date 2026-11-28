@@ -24,7 +24,8 @@ The notes are study aids and are not official HTET material. The parser relies o
 
 ## Practice site
 
-The static site practices questions 1–30 and 91–150 in English or Hindi. It
+The static site practices Pedagogy questions 1–30 and Fine Arts questions
+91–150 in English or Hindi. It
 matches question papers and answer keys by identical JSON filename; only pairs
 from `parsed/question-paper/` and `parsed/answer-key/` are included in the
 published artifact. PDFs, OCR text, revision notes, and unmatched JSON files are

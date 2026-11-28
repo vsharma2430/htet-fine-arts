@@ -2,6 +2,10 @@ const ranges = {
   "1-30": [1, 30],
   "91-150": [91, 150],
 };
+const groups = {
+  "1-30": "Pedagogy",
+  "91-150": "Fine Arts",
+};
 const letters = ["A", "B", "C", "D", "E", "F"];
 
 const elements = {
@@ -16,6 +20,7 @@ const elements = {
   progressBar: document.querySelector("#progress-bar"),
   nav: document.querySelector("#question-nav"),
   questionLabel: document.querySelector("#question-label"),
+  group: document.querySelector("#group-label"),
   subject: document.querySelector("#subject-label"),
   question: document.querySelector("#question-text"),
   selectionHint: document.querySelector("#selection-hint"),
@@ -204,7 +209,9 @@ async function selectPaper(id) {
 
 function updateRange() {
   if (!currentPaper) return;
-  const [start, end] = ranges[elements.range.value];
+  const range = elements.range.value;
+  const [start, end] = ranges[range];
+  elements.group.textContent = `${groups[range]} · Questions ${start}–${end}`;
   questions = (currentPaper.paper.questions || [])
     .filter((question) => question.number >= start && question.number <= end)
     .sort((a, b) => a.number - b.number);

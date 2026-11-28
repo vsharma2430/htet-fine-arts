@@ -37,10 +37,12 @@ h1 { margin: .35rem 0 .65rem; font-size: clamp(2rem, 5vw, 3.2rem); letter-spacin
 .progress-bar { background: var(--accent); }
 .question-nav { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .4rem; }
 .question-jump { aspect-ratio: 1; border: 1px solid var(--line); border-radius: .55rem; background: #fff; color: #526078; font-size: .76rem; }
+.question-jump { min-width: 0; padding: 0; }
 .question-jump.current { border-color: var(--accent); background: var(--accent); color: #fff; }
 .question-jump.correct { border-color: #b6e2ca; background: #eaf8ef; color: #257447; }
 .question-jump.incorrect { border-color: #f1c3c0; background: #fff0ef; color: #a73d38; }
 .question-label { color: var(--accent); font-size: .83rem; font-weight: 750; }
+.group-label { border-radius: 999px; background: #eeecff; padding: .3rem .55rem; color: var(--accent); font-size: .72rem; font-weight: 700; }
 .subject-label { color: var(--muted); font-size: .75rem; text-align: right; }
 .question-text { margin: 0 0 1.3rem; font-size: clamp(1.05rem, 2vw, 1.25rem); font-weight: 650; line-height: 1.65; white-space: pre-line; }
 .selection-hint { margin: -.7rem 0 1rem; color: var(--accent); font-size: .82rem; font-weight: 650; }
@@ -67,8 +69,17 @@ h1 { margin: .35rem 0 .65rem; font-size: clamp(2rem, 5vw, 3.2rem); letter-spacin
   .practice-layout { grid-template-columns: 1fr; }
   .progress-panel { order: 2; }
   .question-card { order: 1; }
-  .question-nav { grid-template-columns: repeat(10, minmax(0, 1fr)); }
+  .question-nav { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .question-jump { min-height: 2.5rem; font-size: .75rem; }
   .question-controls { gap: .5rem; }
   .question-controls .btn { padding-right: .65rem !important; padding-left: .65rem !important; font-size: .84rem; }
   .header-caption { font-size: .75rem; }
+}
+
+@media (max-width: 575.98px) {
+  .question-controls { display: grid !important; grid-template-columns: 1fr 1fr; }
+  .question-controls #check-button { grid-column: 1 / -1; grid-row: 1; }
+  .question-controls #previous-button { grid-column: 1; grid-row: 2; }
+  .question-controls #next-button { grid-column: 2; grid-row: 2; }
+  .question-controls .btn { min-height: 2.75rem; }
 }

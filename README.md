@@ -1,59 +1,88 @@
-# PYQ
+# HTET Previous-Year Questions
 
-PYQ converts bilingual Haryana Teacher Eligibility Test (HTET) question-paper PDFs into structured JSON.
+This repository brings together HTET Level 2 and Level 3 question papers, parsed question and answer data, a PDF-to-JSON parser, and revision notes in Hindi and English.
 
-The parser reads extracted PDF text, separates each question into Hindi and English records, detects the part and subject, and converts legacy Kruti Dev Hindi text to Unicode Devanagari. The repository includes sample PDFs and previously generated JSON output for 2018-2024.
+The included question-paper collection covers Set A for both levels from 2018 through 2024. The parser extracts bilingual question text from text-based PDFs and writes structured JSON; it does not currently parse answer-key PDFs or combine answers with questions.
 
-## Features
+## What’s included
 
-- Batch-processes PDF folders or individual PDFs
-- Extracts exam metadata such as year, level, set, subject, and subject code
-- Produces separate Hindi and English question and option fields
-- Detects exam parts and subjects
-- Associates reading passages with their question ranges
-- Flags questions with missing options, missing sequence numbers, or text that may need manual review
-- Removes repeated overstrike text and PDF page markers
-- Supports legacy Kruti Dev text encoded in PDFs
+- **Question-paper parser:** Batch-process PDFs, extract exam metadata, and organize questions by number, part, and subject.
+- **Bilingual extraction:** Store Hindi and English questions and options separately, converting legacy Kruti Dev Hindi text to Unicode Devanagari.
+- **Question structure:** Detect four-option choices, reading passages and their question ranges, and repeated part/subject headings.
+- **Quality signals:** Report missing question numbers or options and flag question text that may need manual review.
+- **Question-paper archive:** Source PDFs and parsed JSON for Set A, Levels 2 and 3, 2018–2024.
+- **Answer-key data:** JSON answer sets for the same years and levels, with the source and review information recorded in each file. Official answer-key PDFs are included for 2020 and 2022.
+- **Revision notes:** HTET study summaries in English and Hindi, including detailed Hindi chapters for pedagogy, general studies/languages, and fine arts.
 
 ## Requirements
 
 - Python 3.10 or newer
-- `pypdf`
-- `fonttools`
+- Dependencies listed in [`requirements.txt`](requirements.txt): `pypdf` and `fonttools`
 
 ## Installation
-
-Clone the repository, enter it, and install the dependencies:
 
 ```bash
 git clone <repository-url>
 cd pyq
 python3 -m venv .venv
+```
+
+Activate the virtual environment:
+
+```bash
+# macOS / Linux
 source .venv/bin/activate
-python3 -m pip install -r requirements.txt
+
+# Windows PowerShell
+.venv\Scripts\Activate.ps1
 ```
 
-On Windows, activate the virtual environment with:
-
-```powershell
-.venv\Scripts\activate
-```
-
-## Usage
-
-Process every PDF under the default input folder:
+Install the dependencies:
 
 ```bash
-python3 main.py
+python -m pip install -r requirements.txt
 ```
 
-You can also use the package entry point:
+## Parse question papers
+
+Run the parser on the default input folder (`database/question-paper`):
 
 ```bash
-python3 -m src
+python main.py
 ```
 
-The default input and output folders are configured in `config/paths.json`:
+The same command is available as a module:
+
+```bash
+python -m src
+```
+
+Pass one or more PDF files or directories to select inputs. Directories are searched recursively for PDF files:
+
+```bash
+python main.py database/question-paper/2024-3-A.pdf
+python main.py database/question-paper/2023-3-A.pdf database/question-paper/2024-3-A.pdf
+python main.py database/question-paper
+```
+
+By default, output JSON is written to `parsed/question-paper`. Override the output folder with `-o` or `--output`:
+
+```bash
+python main.py -o output/json database/question-paper
+```
+
+Each output file uses the source PDF’s basename:
+
+```text
+database/question-paper/2024-3-A.pdf
+  -> parsed/question-paper/2024-3-A.json
+```
+
+Input paths and `--output` paths are resolved from the current working directory. Default folders and the config file are resolved from the project root.
+
+### Configuration and help
+
+The default paths are set in [`config/paths.json`](config/paths.json):
 
 ```json
 {
@@ -62,50 +91,23 @@ The default input and output folders are configured in `config/paths.json`:
 }
 ```
 
-### Process specific PDFs or folders
-
-Passing one or more paths overrides `input_folder`:
+Use a different JSON config file with `--config`:
 
 ```bash
-python3 main.py database/question-paper/2024-3-A.pdf
-python3 main.py database/question-paper/2023-3-A.pdf database/question-paper/2024-3-A.pdf
-python3 main.py database/question-paper
+python main.py --config config/custom-paths.json
 ```
 
-Folders are scanned recursively for `.pdf` files.
-
-### Choose an output folder
-
-Use `-o` or `--output` to override `output_folder`:
+The config file must provide non-empty string values for `input_folder` and `output_folder`. See all CLI options with:
 
 ```bash
-python3 main.py -o output/json database/question-paper
+python main.py --help
 ```
 
-Each PDF is written to a JSON file with the same base name, for example:
+Read and parse warnings are written to stderr. A problem with one PDF does not prevent the parser from continuing with the others; the command returns a non-zero status if any PDF could not be read.
 
-```text
-database/question-paper/2024-3-A.pdf
-  -> output/json/2024-3-A.json
-```
+## Question JSON format
 
-### Use another config file
-
-```bash
-python3 main.py --config config/custom-paths.json
-```
-
-Relative config paths and folder values are resolved from the repository root.
-
-### CLI help
-
-```bash
-python3 main.py --help
-```
-
-## JSON output
-
-The generated JSON contains exam metadata followed by a `questions` array:
+Each parsed question-paper JSON file contains exam metadata and a `questions` array. The parser identifies metadata from the paper and, when needed, the filename.
 
 ```json
 {
@@ -136,43 +138,54 @@ The generated JSON contains exam metadata followed by a `questions` array:
 }
 ```
 
-Either language field can be `null` when the parser cannot identify that language. A language side may also include:
+Fields that cannot be identified may be `null`; either language object can also be `null` if that language was not found. A language object may additionally include:
 
-- `passage`: text from a reading comprehension passage
-- `passage_range`: the inclusive question-number range, such as `[20, 24]`
-- `needs_review`: `true` when the parser detects short text, formula-like glyphs, or fewer/missing options
+- `passage`: a reading passage associated with the question
+- `passage_range`: the inclusive question-number range for that passage, such as `[20, 24]`
+- `needs_review`: a flag for short or formula-like extracted text, or missing/unrecognized options
 
-Answer keys are stored separately under `parsed/answer-key/` using the same basename as the question paper. Each JSON file contains exam metadata and an `answers` array with one-based question numbers and one-based option positions. Multiple accepted options are represented as an array; `null` with a note represents an official key that awards credit without specifying an option. The `answer_source` field distinguishes official answer-key PDFs from AI-generated keys, which also include a `review_questions` list for low-confidence answers. Keys transcribed from official PDFs also include an `ai_review` object with independent AI answers and comparisons to the official key; `uncertain_questions` lists low-confidence question numbers. Verify AI-generated answers against an official key before relying on them.
+Treat `needs_review` and parser warnings as prompts to check the original PDF; they do not guarantee that all extraction errors have been detected.
 
-Warnings are printed to stderr and do not stop the remaining PDFs from being processed.
+## Answer-key data
+
+The repository includes one answer-key JSON file for each included year and level under `parsed/answer-key/`. These are **reference data**, not output produced by the question-paper CLI. Answer entries use one-based question numbers and one-based option positions. An entry can also contain multiple accepted option positions, or a `null` option with a note when no option is specified.
+
+Check `answer_source` in each file before using it. The collection includes AI-generated answers that must be verified against an official key, as well as official-key transcriptions for 2020 (draft) and 2022 (final). Official-key files also include an independent AI review and comparisons; AI-generated files may list questions for review. These datasets are not merged into the question-paper JSON.
+
+## Revision notes
+
+The notes are study aids based on previous papers, not official HTET material or a substitute for the current syllabus and textbooks. Review facts against trusted sources, especially where a note marks uncertainty.
+
+- [English revision summaries](parsed/revision/english/README.md): General Studies and Languages, Child Development and Pedagogy, and Fine Arts.
+- [Hindi revision summaries and detailed chapters](parsed/revision/hindi/README.md): the same subject areas, with chapter-by-chapter material.
 
 ## Repository layout
 
 ```text
 .
 ├── config/
-│   └── paths.json             # Default input and output directories
+│   └── paths.json                  # Default parser input/output folders
 ├── database/
-│   ├── question-paper/        # Source HTET question-paper PDFs
-│   └── answer-key/            # Answer-key PDFs (not currently imported)
+│   ├── question-paper/             # Source question-paper PDFs (2018–2024)
+│   └── answer-key/                 # Available official answer-key PDFs
 ├── parsed/
-│   ├── question-paper/        # Generated question-paper JSON files
-│   └── answer-key/            # Answer-key JSON files matched by filename
+│   ├── question-paper/             # Parsed question-paper JSON
+│   ├── answer-key/                 # Answer-key reference JSON
+│   └── revision/
+│       ├── english/                # English revision summaries
+│       └── hindi/                  # Hindi summaries and detailed chapters
 ├── src/
-│   ├── cli.py                 # Argument parsing and batch processing
-│   ├── pdf/reader.py          # PDF text extraction and metadata parsing
-│   ├── parser/booklet.py      # Question, option, part, subject, and passage parsing
+│   ├── cli.py                      # CLI arguments, config, and batch processing
+│   ├── pdf/reader.py               # PDF text extraction and exam metadata
+│   ├── parser/booklet.py           # Questions, options, parts, subjects, passages
 │   └── text/
-│       ├── cleanup.py         # Page-marker removal and language detection
-│       └── kruti.py           # Kruti Dev to Unicode conversion
-├── main.py                    # Compatibility entry point
-└── requirements.txt
+│       ├── cleanup.py              # Extracted-text cleanup and language detection
+│       └── kruti.py                # Kruti Dev to Unicode conversion
+├── main.py                         # Script entry point
+├── requirements.txt
+└── README.md
 ```
 
-## Data quality and limitations
+## Limitations
 
-This is a text-based parser for PDFs with extractable text. Scanned PDFs, encrypted PDFs, unusual fonts, and heavily image-based pages may not parse reliably.
-
-PDF extraction can produce formula or special-character artifacts. Use `needs_review` and the CLI warnings as a signal to verify the generated JSON against the original PDF rather than as proof of perfect extraction.
-
-The answer-key PDFs under `database/answer-key/` are stored as reference files; the current CLI does not parse or merge answers into the JSON output.
+The parser relies on extractable PDF text; it does not perform OCR. Scanned or image-heavy PDFs, encrypted files, unusual fonts, or damaged text extraction may produce incomplete or inaccurate results. Formulae and special glyphs can also be affected during extraction. Always compare generated JSON with the source paper before relying on it.

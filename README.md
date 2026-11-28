@@ -6,6 +6,7 @@ This repository contains HTET Level 2 and Level 3 question papers, parsed questi
 
 - [Developer documentation](src/README.md) - setup, parser usage, CLI options, JSON format, testing, and project structure
 - [Revision notes](parsed/revision/README.md) - language-wise English and Hindi study material
+- [Practice site](site/) - static GitHub Pages question practice site
 
 ## Repository overview
 
@@ -14,7 +15,31 @@ This repository contains HTET Level 2 and Level 3 question papers, parsed questi
 - `parsed/question-paper/` - parsed question-paper JSON
 - `parsed/answer-key/` - answer-key reference JSON
 - `parsed/revision/` - revision notes by language
+- `site/` - responsive practice interface (Bootstrap and Tailwind CSS)
+- `.github/workflows/pages.yml` - builds and deploys the practice site to GitHub Pages
 - `src/` - parser and OCR implementation
 - `tests/` - automated tests
 
 The notes are study aids and are not official HTET material. The parser relies on extractable PDF text and does not perform OCR.
+
+## Practice site
+
+The static site practices questions 1–30 and 91–150 in English or Hindi. It
+matches question papers and answer keys by identical JSON filename; only pairs
+from `parsed/question-paper/` and `parsed/answer-key/` are included in the
+published artifact. PDFs, OCR text, revision notes, and unmatched JSON files are
+not published. The interface uses Bootstrap components and prefixed Tailwind
+utilities together.
+
+To preview locally, build and serve the generated directory (do not open
+`index.html` directly, since the browser needs to fetch JSON files):
+
+```bash
+.venv/bin/python scripts/build_site.py
+.venv/bin/python -m http.server --directory dist
+```
+
+GitHub Actions deploys the site when changes are pushed to `main`. In the
+repository settings, set **Pages → Build and deployment → Source** to **GitHub
+Actions**. Answer-key files include their source caveats in the practice view;
+verify answers marked AI-generated against official keys.

@@ -1,3 +1,4 @@
+import hashlib
 import json
 import tempfile
 import unittest
@@ -20,9 +21,15 @@ class BuildSiteTests(unittest.TestCase):
             }
             revision_files = list((ROOT / "parsed" / "revision").rglob("*.md"))
             revision_manifest = json.loads((output / "revision-manifest.json").read_text(encoding="utf-8"))
+            app_script = (ROOT / "site" / "assets" / "app.js").read_bytes()
+            styles = (ROOT / "site" / "assets" / "styles.css").read_bytes()
+            asset_version = hashlib.sha256(app_script + b"\0" + styles).hexdigest()[:12]
+            built_html = (output / "index.html").read_text(encoding="utf-8")
             self.assertEqual(count, len(expected))
             self.assertEqual(len(manifest), count)
             self.assertEqual({entry["id"] for entry in manifest}, expected)
+            self.assertIn(f'assets/app.js?v={asset_version}', built_html)
+            self.assertIn(f'assets/styles.css?v={asset_version}', built_html)
             self.assertEqual(len(revision_manifest), len(revision_files))
             self.assertTrue(all(entry["path"].endswith(".md") for entry in revision_manifest))
             self.assertEqual(

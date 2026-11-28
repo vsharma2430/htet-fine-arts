@@ -2,6 +2,7 @@
 """Build a static GitHub Pages site from paired question data and revision notes."""
 
 import argparse
+import hashlib
 import json
 import shutil
 from pathlib import Path
@@ -80,9 +81,17 @@ def build(output: Path) -> int:
     for folder in ("question-paper", "answer-key"):
         (output / "parsed" / folder).mkdir(parents=True)
     (output / "parsed" / "revision").mkdir(parents=True)
-    shutil.copy2(ROOT / "site" / "index.html", output / "index.html")
-    shutil.copy2(ROOT / "site" / "assets" / "app.js", output / "assets" / "app.js")
-    shutil.copy2(ROOT / "site" / "assets" / "styles.css", output / "assets" / "styles.css")
+    app_script = ROOT / "site" / "assets" / "app.js"
+    styles = ROOT / "site" / "assets" / "styles.css"
+    asset_version = hashlib.sha256(
+        app_script.read_bytes() + b"\0" + styles.read_bytes()
+    ).hexdigest()[:12]
+    index_html = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
+    index_html = index_html.replace('src="assets/app.js"', f'src="assets/app.js?v={asset_version}"')
+    index_html = index_html.replace('href="assets/styles.css"', f'href="assets/styles.css?v={asset_version}"')
+    (output / "index.html").write_text(index_html, encoding="utf-8")
+    shutil.copy2(app_script, output / "assets" / "app.js")
+    shutil.copy2(styles, output / "assets" / "styles.css")
     for paper in papers:
         shutil.copy2(paper, output / "parsed" / "question-paper" / paper.name)
         shutil.copy2(answer_dir / paper.name, output / "parsed" / "answer-key" / paper.name)

@@ -117,6 +117,23 @@ function updateResponsiveLayout() {
 mobileViewport.addEventListener("change", updateResponsiveLayout);
 updateResponsiveLayout();
 
+elements.topbarDisclosure.addEventListener("toggle", () => {
+  if (elements.topbarDisclosure.open) elements.mobileControlDrawer.open = false;
+});
+elements.mobileControlDrawer.addEventListener("toggle", () => {
+  if (elements.mobileControlDrawer.open) elements.topbarDisclosure.open = false;
+});
+document.addEventListener("change", (event) => {
+  if (!mobileViewport.matches) return;
+  const disclosure = event.target.closest("details");
+  if (disclosure) disclosure.open = false;
+});
+document.addEventListener("click", (event) => {
+  if (!mobileViewport.matches || !event.target.closest("button")) return;
+  const disclosure = event.target.closest("details");
+  if (disclosure) disclosure.open = false;
+});
+
 function setStorageWarning(message) {
   elements.storageStatus.textContent = message;
   elements.storageStatus.hidden = false;
@@ -142,7 +159,7 @@ function readPreferences() {
       year: typeof stored.year === "string" ? stored.year : "all",
       paperId: typeof stored.paperId === "string" ? stored.paperId : null,
       range: Object.hasOwn(ranges, stored.range) ? stored.range : "1-30",
-      mode: stored.mode === "mixed" ? "mixed" : "year",
+      mode: ["year", "mixed", "revision"].includes(stored.mode) ? stored.mode : "year",
       revisionPath: typeof stored.revisionPath === "string" ? stored.revisionPath : null,
       revisionScrollY: Number.isFinite(stored.revisionScrollY) && stored.revisionScrollY >= 0
         ? stored.revisionScrollY
@@ -163,7 +180,7 @@ function persistPreferences() {
   preferences.level = elements.level.value;
   preferences.year = elements.year.value;
   preferences.range = activeRange;
-  if (mode !== "revision") preferences.mode = mode;
+  preferences.mode = mode;
   if (mode === "year" && currentPaper) preferences.paperId = currentPaper.id;
   try {
     window.localStorage.setItem(storageKey, JSON.stringify(preferences));
@@ -659,7 +676,8 @@ async function startMixed(savePrevious = true, newDeck = false) {
 async function activateView(nextMode, { savePrevious = true } = {}) {
   if (savePrevious && mode !== "revision") saveCurrentProgress();
   mode = nextMode;
-  if (mode !== "revision") preferences.mode = mode;
+  preferences.mode = mode;
+  persistPreferences();
   const isRevision = mode === "revision";
   elements.modeButtons.forEach((button) => {
     const active = button.dataset.view === mode;
@@ -907,6 +925,7 @@ function prepareRevisionLinks(entry) {
 async function start() {
   try {
     preferences = readPreferences();
+    activeRange = preferences.range;
     elements.language.value = preferences.language;
     elements.level.value = preferences.level;
     elements.year.value = preferences.year;

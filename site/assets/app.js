@@ -11,6 +11,7 @@ const defaultPreferences = {
   language: "hindi",
   theme: "light",
   level: "all",
+  year: "all",
   paperId: null,
   range: "1-30",
   mode: "year",
@@ -22,6 +23,7 @@ const elements = {
   status: document.querySelector("#status"),
   practiceSettings: document.querySelector("#practice-settings"),
   yearLevelField: document.querySelector("#year-level-field"),
+  yearFilterField: document.querySelector("#year-filter-field"),
   yearPaperField: document.querySelector("#year-paper-field"),
   rangeField: document.querySelector("#range-field"),
   practice: document.querySelector("#practice"),
@@ -31,6 +33,7 @@ const elements = {
   modeButtons: [...document.querySelectorAll("[data-view]")],
   paper: document.querySelector("#paper-select"),
   level: document.querySelector("#level-select"),
+  year: document.querySelector("#year-select"),
   range: document.querySelector("#range-select"),
   language: document.querySelector("#language-select"),
   theme: document.querySelector("#theme-select"),
@@ -99,6 +102,7 @@ function readPreferences() {
       language: stored.language === "english" ? "english" : "hindi",
       theme: stored.theme === "dark" ? "dark" : "light",
       level: ["all", "2", "3"].includes(stored.level) ? stored.level : "all",
+      year: typeof stored.year === "string" ? stored.year : "all",
       paperId: typeof stored.paperId === "string" ? stored.paperId : null,
       range: Object.hasOwn(ranges, stored.range) ? stored.range : "1-30",
       mode: stored.mode === "mixed" ? "mixed" : "year",
@@ -116,6 +120,7 @@ function persistPreferences() {
   preferences.language = elements.language.value;
   preferences.theme = elements.theme.value;
   preferences.level = elements.level.value;
+  preferences.year = elements.year.value;
   preferences.range = activeRange;
   if (mode !== "revision") preferences.mode = mode;
   if (mode === "year" && currentPaper) preferences.paperId = currentPaper.id;
@@ -190,12 +195,35 @@ function levelFromPaperId(id) {
   return id.match(/^\d{4}-(\d+)-/)?.[1] || null;
 }
 
+function yearFromPaperId(id) {
+  return id.match(/^(\d{4})-/)?.[1] || null;
+}
+
+function renderYearOptions() {
+  const years = [...new Set(papers
+    .filter((paper) => elements.level.value === "all" ||
+      levelFromPaperId(paper.id) === elements.level.value)
+    .map((paper) => yearFromPaperId(paper.id))
+    .filter(Boolean))]
+    .sort((a, b) => Number(b) - Number(a));
+  const selectedYear = years.includes(elements.year.value)
+    ? elements.year.value
+    : years.includes(preferences.year) ? preferences.year : "all";
+  elements.year.replaceChildren(
+    new Option("All years", "all"),
+    ...years.map((year) => new Option(year, year)),
+  );
+  elements.year.value = selectedYear;
+  return years.length > 0;
+}
+
 function renderPaperOptions() {
   const selectedPaperId = papers.some((paper) => paper.id === elements.paper.value)
     ? elements.paper.value
     : preferences.paperId;
   const availablePapers = papers.filter((paper) =>
-    elements.level.value === "all" || levelFromPaperId(paper.id) === elements.level.value
+    (elements.level.value === "all" || levelFromPaperId(paper.id) === elements.level.value) &&
+    (elements.year.value === "all" || yearFromPaperId(paper.id) === elements.year.value)
   );
   elements.paper.replaceChildren(...availablePapers.map((entry) => {
     const option = document.createElement("option");
@@ -583,6 +611,7 @@ async function activateView(nextMode, { savePrevious = true } = {}) {
   });
   elements.rangeField.hidden = isRevision;
   elements.yearLevelField.hidden = mode !== "year";
+  elements.yearFilterField.hidden = mode !== "year";
   elements.yearPaperField.hidden = mode !== "year";
   elements.practice.hidden = isRevision;
   elements.revision.hidden = !isRevision;
@@ -807,6 +836,7 @@ async function start() {
     preferences = readPreferences();
     elements.language.value = preferences.language;
     elements.level.value = preferences.level;
+    elements.year.value = preferences.year;
     elements.range.value = preferences.range;
     elements.theme.value = preferences.theme;
     applyTheme(preferences.theme);
@@ -820,15 +850,28 @@ async function start() {
     );
     if (!papers.length) throw new Error("No matching question-paper and answer-key JSON pairs are available.");
     papersById = new Map(papers.map((paper) => [paper.id, paper]));
+    if (!renderYearOptions()) throw new Error("No question-paper years are available for the selected type level.");
     if (!renderPaperOptions()) throw new Error("No question papers are available for the selected type level.");
 
     elements.modeButtons.forEach((button) => {
       button.addEventListener("click", () => activateView(button.dataset.view));
     });
     elements.level.addEventListener("change", () => {
+      if (!renderYearOptions()) {
+        showError("No question-paper years are available for the selected type level.");
+        return;
+      }
       const selectedPaper = renderPaperOptions();
       if (!selectedPaper) {
-        showError("No question papers are available for the selected type level.");
+        showError("No question papers are available for the selected type level and year.");
+        return;
+      }
+      selectPaper(selectedPaper);
+    });
+    elements.year.addEventListener("change", () => {
+      const selectedPaper = renderPaperOptions();
+      if (!selectedPaper) {
+        showError("No question papers are available for the selected type level and year.");
         return;
       }
       selectPaper(selectedPaper);

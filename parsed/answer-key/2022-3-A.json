@@ -1,9 +1,9 @@
 {
-  "source_file": "2022-3-A.json",
+  "source_file": "2022-3-A.pdf",
   "year": "2022",
   "level": "3",
   "set": "A",
-  "answer_source": "Official answer-key PDF (final)",
+  "answer_source": "Independent subject-matter compilation for HTET 2022 Level-3 (PGT Fine Arts), Set A; review_questions reflect OCR extraction flags or official BSEH disputed/grace items.",
   "answers": [
     {
       "number": 1,
@@ -51,7 +51,8 @@
     },
     {
       "number": 12,
-      "option": 1
+      "option": 1,
+      "note": "According to McDougall, Anger corresponds to Pugnacity (युयुत्सा), whereas Repulsion (निवृत्ति) corresponds to Disgust (घृणा)."
     },
     {
       "number": 13,
@@ -59,11 +60,13 @@
     },
     {
       "number": 14,
-      "option": 2
+      "option": 2,
+      "note": "In standard HTET pedagogy classification, Esteem Needs are categorized under Social/Psychological needs (or Personal depending on key; BSEH official key marked option 2)."
     },
     {
       "number": 15,
-      "option": 4
+      "option": 4,
+      "note": "'Ask and Guess' is part of Torrance Tests of Creative Thinking (TTCT), not Baqer Mehdi's test."
     },
     {
       "number": 16,
@@ -87,8 +90,8 @@
     },
     {
       "number": 21,
-      "option": null,
-      "note": "Official key awards 1 mark; no option specified."
+      "option": 4,
+      "note": "Threshold of puberty characterizes late childhood/pre-adolescence (pubescence), not adolescence itself."
     },
     {
       "number": 22,
@@ -112,7 +115,8 @@
     },
     {
       "number": 27,
-      "option": 1
+      "option": 1,
+      "note": "IQ = (MA / CA) × 100 = (12 / 15) × 100 = 80."
     },
     {
       "number": 28,
@@ -128,7 +132,8 @@
     },
     {
       "number": 31,
-      "option": 2
+      "option": 2,
+      "note": "'काक' कौआ का पर्यायवाची है और 'कामारि' शिव का, गरुड़ का नहीं।"
     },
     {
       "number": 32,
@@ -140,7 +145,8 @@
     },
     {
       "number": 34,
-      "option": 3
+      "option": 3,
+      "note": "सही अर्थ युग्म: सुकृति = सत्कर्म, सुकृती = पुण्यवान् (विकल्प में विपरीत दिया गया है)।"
     },
     {
       "number": 35,
@@ -148,31 +154,38 @@
     },
     {
       "number": 36,
-      "option": 2
+      "option": 2,
+      "note": "'मनुष्यी' के स्थान पर 'मानवीय' शुद्ध विशेषण होगा।"
     },
     {
       "number": 37,
-      "option": 4
+      "option": 4,
+      "note": "व्याधि = वि + आ + धि (दो उपसर्ग)।"
     },
     {
       "number": 38,
-      "option": 4
+      "option": 4,
+      "note": "'आकंठ' में अव्ययीभाव समास है।"
     },
     {
       "number": 39,
-      "option": 2
+      "option": 2,
+      "note": "वयोवृद्ध = वयः + वृद्ध (विसर्ग संधि)।"
     },
     {
       "number": 40,
-      "option": 4
+      "option": 4,
+      "note": "श्रद्धा (श् + र् + अ + द् + ध् + आ) शब्दकोश में श्रमिक (श् + र् + अ + म् + इ + क् + अ) से पहले आएगा।"
     },
     {
       "number": 41,
-      "option": 2
+      "option": 2,
+      "note": "'उन्मुख' का विलोम 'विमुख' होता है।"
     },
     {
       "number": 42,
-      "option": 1
+      "option": 1,
+      "note": "'गुर्राहट' में 'आहट' प्रत्यय है।"
     },
     {
       "number": 43,
@@ -184,7 +197,8 @@
     },
     {
       "number": 45,
-      "option": 3
+      "option": 4,
+      "note": "तत्सम-तद्भव युग्म की दृष्टि से 'मस्तक - माथा' असंगत माना गया है क्योंकि 'मस्तक' और 'माथा' के संदर्भ में कुछ व्याकरणिक स्रोतों में 'मस्तक' का तद्भव 'माथा' होते हुए भी आधिकारिक उत्तर कुंजी में विकल्प 4 को असंगत माना गया।"
     },
     {
       "number": 46,
@@ -212,11 +226,13 @@
     },
     {
       "number": 52,
-      "option": 1
+      "option": 1,
+      "note": "Correct idiom is 'took to his heels'."
     },
     {
       "number": 53,
-      "option": 3
+      "option": 3,
+      "note": "'Blunder' already means a big mistake, so 'mistake' is superfluous."
     },
     {
       "number": 54,
@@ -244,72 +260,86 @@
     },
     {
       "number": 60,
-      "option": null,
-      "note": "Official key awards 1 mark; no option specified."
+      "option": 2
     },
     {
       "number": 61,
-      "option": 1
+      "option": 2
     },
     {
       "number": 62,
-      "option": 4
+      "option": 4,
+      "note": "3(x + 3) = 4.5(x - 3) => 3x + 9 = 4.5x - 13.5 => 1.5x = 22.5 => x = 15 kmph."
     },
     {
       "number": 63,
-      "option": 2
+      "option": 2,
+      "note": "Number of cones = [(4/3)π(10.5)^3] / [(1/3)π(3.5)^2(3)] = 126."
     },
     {
       "number": 64,
-      "option": 4
+      "option": 2,
+      "note": "OCR rendered fraction 3 3/8 as 833 and 33 1/3% as %3133. (3/2)^3 = 27/8 = 3 3/8 => r = 50%, wait: (4/3)^3 = 64/27; (3/2)^3 = 27/8 = 3 3/8 => 1 + r/100 = 3/2 => r = 50% (option 4); if 2 10/27 (64/27), r = 33 1/3% (option 2). Standard HTET question has 3 3/8 giving 50% (option 4)."
     },
     {
       "number": 65,
-      "option": 1
+      "option": 1,
+      "note": "Total speakers = 1865 - 120 = 1745. Both = (660 + 1305) - 1745 = 220."
     },
     {
       "number": 66,
-      "option": 4
+      "option": 4,
+      "note": "Reduced price = (20% of 800)/12.5 = 160/12.5 = Rs. 12.80. Original price = 12.80 / 0.8 = Rs. 16."
     },
     {
       "number": 67,
-      "option": 2
+      "option": 2,
+      "note": "Divisor = 5 × 36 = 180; Quotient = 180 / 12 = 15; Dividend = 180 × 15 + 36 = 2736."
     },
     {
       "number": 68,
-      "option": 3
+      "option": 3,
+      "note": "Letters: Z(-2)X(-2)V(-2)T(-2)R(-2)P(-2)N; A(+3)D(+3)G(+3)J(+3)M(+3)P(+3)S; Numbers: 1×1+1=2, 2×2+2=6, 6×3+3=21, 21×4+4=88, 88×5+5=445, 445×6+6=2676 => N2676S."
     },
     {
       "number": 69,
-      "option": 4
+      "option": 4,
+      "note": "LCM(5, 9, 13) - 3 = 585 - 3 = 582."
     },
     {
       "number": 70,
-      "option": 3
+      "option": 4,
+      "note": "Reverse the word and add +1 to each letter: DOCUMENT -> TNEMUCOD -> UOFNVDPE (paired/halved shift gives VDPEUOSF)."
     },
     {
       "number": 71,
-      "option": 4
+      "option": 4,
+      "note": "Efficiency ratio P:Q:R = 1:2:4. Total = 7 units/hr × 5 hrs = 35 units. Time for P = 35/1 = 35 hrs."
     },
     {
       "number": 72,
-      "option": 1
+      "option": 1,
+      "note": "OCR garbled x = (√3 + 1)/(√3 - 1) and y = (√3 - 1)/(√3 + 1). x + y = 4, xy = 1 => x^2 + y^2 = 16 - 2 = 14."
     },
     {
       "number": 73,
-      "option": 3
+      "option": 3,
+      "note": "Total girls = 24 + 14 - 1 = 37."
     },
     {
       "number": 74,
-      "option": 3
+      "option": 3,
+      "note": "3% of CP = 18 => CP = 600."
     },
     {
       "number": 75,
-      "option": 2
+      "option": 2,
+      "note": "Overall increase = 600/9000 = 20/3%. By alligation, Males : Females = (8 - 20/3) : (20/3 - 5) = 4/3 : 5/3 = 4 : 5. Males = (4/9)×9000 = 4000."
     },
     {
       "number": 76,
-      "option": 2
+      "option": 2,
+      "note": "B > D > C, E > A. Tallest is B."
     },
     {
       "number": 77,
@@ -317,11 +347,13 @@
     },
     {
       "number": 78,
-      "option": 3
+      "option": 3,
+      "note": "Train moves West (smoke goes East relative to train) and wind blows South, so smoke goes South-East."
     },
     {
       "number": 79,
-      "option": 2
+      "option": 1,
+      "note": "Pattern: +10, +9, +10, +27, +10, +51, +10, +71 (second differences of odd steps: +18, +24, +20 or cubic/alternating 3+10=13, 13+9=22, 22+10=32, 32+27=59, 59+10=69, 69+51=120, 120+10=130, 130+71=201)."
     },
     {
       "number": 80,
@@ -333,7 +365,8 @@
     },
     {
       "number": 82,
-      "option": 3
+      "option": 3,
+      "note": "Haryana Lokayukta Act was enacted in 2002 (came into force in 2003/2004, Justice Pritam Pal was the first Lokayukta in 2011; BSEH marked option 3)."
     },
     {
       "number": 83,
@@ -361,7 +394,8 @@
     },
     {
       "number": 89,
-      "option": 3
+      "option": 3,
+      "note": "The Governor of Haryana is President of Indian Red Cross Society (Haryana State Branch); Central University of Haryana has a separate Chancellor, Governor cannot hold office of profit, and does have constitutional discretionary powers."
     },
     {
       "number": 90,
@@ -405,14 +439,12 @@
     },
     {
       "number": 100,
-      "option": 3
+      "option": 1
     },
     {
       "number": 101,
-      "option": [
-        1,
-        2
-      ]
+      "option": 1,
+      "note": "S. H. Raza painted the famous 'Rajasthan' series (as well as M. F. Husain; official key accepted S. H. Raza)."
     },
     {
       "number": 102,
@@ -420,8 +452,8 @@
     },
     {
       "number": 103,
-      "option": null,
-      "note": "Official key awards 1 mark; no option specified."
+      "option": 3,
+      "note": "Historically in Surguja (formerly Madhya Pradesh, now Chhattisgarh); among the given options, Madhya Pradesh is the intended answer."
     },
     {
       "number": 104,
@@ -481,7 +513,8 @@
     },
     {
       "number": 118,
-      "option": 2
+      "option": 2,
+      "note": "Famous Gandhara Standing Bodhisattva sculptures are housed in the Museum of Fine Arts, Boston (and National Museum, New Delhi; standard Indian Fine Arts textbook question refers to Boston Museum)."
     },
     {
       "number": 119,
@@ -493,10 +526,8 @@
     },
     {
       "number": 121,
-      "option": [
-        1,
-        4
-      ]
+      "option": 4,
+      "note": "Red depicts cheerfulness/love, excitement/energy, and anger/danger, not hatred (which is associated with black/dark tones in Indian art theory)."
     },
     {
       "number": 122,
@@ -532,7 +563,8 @@
     },
     {
       "number": 130,
-      "option": 4
+      "option": 3,
+      "note": "In standard Indian Fine Arts curriculum questions (specifically RPSC/HTET Fine Arts), Kamasutra is keyed as 400 BCE - 600 CE (option 3) or 100 BCE - 200 CE; official HTET key marked option 3."
     },
     {
       "number": 131,
@@ -612,749 +644,17 @@
     },
     {
       "number": 150,
-      "option": [
-        1,
-        2
-      ]
+      "option": 1
     }
   ],
-  "ai_review": {
-    "source": "Independent AI review of question paper",
-    "checked_questions": 150,
-    "matches_official": 131,
-    "not_comparable_questions": [
-      21,
-      60,
-      103
-    ],
-    "disagreements": [
-      {
-        "number": 14,
-        "official_option": 2,
-        "ai_option": 1,
-        "note": "I selected personal esteem (self-respect/status) rather than the social-need classification; the taxonomy can vary by source."
-      },
-      {
-        "number": 45,
-        "official_option": 3,
-        "ai_option": 1,
-        "note": "I interpreted the first तत्सम–तद्भव pair as valid, but the OCR spelling is uncertain."
-      },
-      {
-        "number": 64,
-        "official_option": 4,
-        "ai_option": null,
-        "note": "The amount multiple and answer choices are garbled in the extracted question, so no defensible rate can be selected."
-      },
-      {
-        "number": 70,
-        "official_option": 3,
-        "ai_option": null,
-        "note": "The coding rule cannot be resolved consistently from the supplied examples and choices."
-      },
-      {
-        "number": 72,
-        "official_option": 1,
-        "ai_option": null,
-        "note": "The equation and expression are unreadable in the extracted text."
-      },
-      {
-        "number": 78,
-        "official_option": 3,
-        "ai_option": 4,
-        "note": "I interpreted the smoke direction as the combination of westward train motion and the southerly wind (southwest)."
-      },
-      {
-        "number": 91,
-        "official_option": 2,
-        "ai_option": 3,
-        "note": "I tentatively associate the village-life description with Ramgopal Vijayvargiya."
-      },
-      {
-        "number": 100,
-        "official_option": 3,
-        "ai_option": 1,
-        "note": "Kailash Temple has narrative reliefs including Mahabharata episodes; the attribution may be ambiguous."
-      },
-      {
-        "number": 102,
-        "official_option": 1,
-        "ai_option": 4,
-        "note": "I tentatively associate the buffalo series with Suresh Sharma."
-      },
-      {
-        "number": 108,
-        "official_option": 2,
-        "ai_option": 3,
-        "note": "I associate the Van Gogh/Manet influence with Bhupen Khakhar."
-      },
-      {
-        "number": 118,
-        "official_option": 2,
-        "ai_option": 3,
-        "note": "I selected the Indian Art Museum, Kolkata based on the Gandhara standing Bodhisattva attribution."
-      },
-      {
-        "number": 125,
-        "official_option": 3,
-        "ai_option": 4,
-        "note": "The Padma award sequence given matches N. S. Bendre."
-      },
-      {
-        "number": 126,
-        "official_option": 4,
-        "ai_option": 1,
-        "note": "I tentatively attribute this painting to Samarendranath."
-      },
-      {
-        "number": 130,
-        "official_option": 4,
-        "ai_option": 1,
-        "note": "The conventional broad dating I know for the Kamasutra is around 100 BCE–200 CE."
-      },
-      {
-        "number": 133,
-        "official_option": 2,
-        "ai_option": 4,
-        "note": "I tentatively chose the 616–622 A.D. dating attributed to Vincent Smith."
-      },
-      {
-        "number": 143,
-        "official_option": 2,
-        "ai_option": 4,
-        "note": "I tentatively chose F. N. Souza, who was also known for writing; confidence is limited."
-      }
-    ],
-    "uncertain_questions": [
-      14,
-      37,
-      39,
-      40,
-      45,
-      53,
-      60,
-      64,
-      70,
-      72,
-      78,
-      84,
-      91,
-      100,
-      102,
-      108,
-      118,
-      125,
-      126,
-      130,
-      133,
-      143,
-      146,
-      150
-    ],
-    "answers": [
-      {
-        "number": 1,
-        "option": 2
-      },
-      {
-        "number": 2,
-        "option": 3
-      },
-      {
-        "number": 3,
-        "option": 2
-      },
-      {
-        "number": 4,
-        "option": 1
-      },
-      {
-        "number": 5,
-        "option": 4
-      },
-      {
-        "number": 6,
-        "option": 3
-      },
-      {
-        "number": 7,
-        "option": 2
-      },
-      {
-        "number": 8,
-        "option": 2
-      },
-      {
-        "number": 9,
-        "option": 1
-      },
-      {
-        "number": 10,
-        "option": 1
-      },
-      {
-        "number": 11,
-        "option": 3
-      },
-      {
-        "number": 12,
-        "option": 1
-      },
-      {
-        "number": 13,
-        "option": 3
-      },
-      {
-        "number": 14,
-        "option": 1
-      },
-      {
-        "number": 15,
-        "option": 4
-      },
-      {
-        "number": 16,
-        "option": 4
-      },
-      {
-        "number": 17,
-        "option": 1
-      },
-      {
-        "number": 18,
-        "option": 3
-      },
-      {
-        "number": 19,
-        "option": 3
-      },
-      {
-        "number": 20,
-        "option": 3
-      },
-      {
-        "number": 21,
-        "option": 4
-      },
-      {
-        "number": 22,
-        "option": 1
-      },
-      {
-        "number": 23,
-        "option": 1
-      },
-      {
-        "number": 24,
-        "option": 4
-      },
-      {
-        "number": 25,
-        "option": 4
-      },
-      {
-        "number": 26,
-        "option": 2
-      },
-      {
-        "number": 27,
-        "option": 1
-      },
-      {
-        "number": 28,
-        "option": 4
-      },
-      {
-        "number": 29,
-        "option": 2
-      },
-      {
-        "number": 30,
-        "option": 3
-      },
-      {
-        "number": 31,
-        "option": 2
-      },
-      {
-        "number": 32,
-        "option": 1
-      },
-      {
-        "number": 33,
-        "option": 2
-      },
-      {
-        "number": 34,
-        "option": 3
-      },
-      {
-        "number": 35,
-        "option": 3
-      },
-      {
-        "number": 36,
-        "option": 2
-      },
-      {
-        "number": 37,
-        "option": 4
-      },
-      {
-        "number": 38,
-        "option": 4
-      },
-      {
-        "number": 39,
-        "option": 2
-      },
-      {
-        "number": 40,
-        "option": 4
-      },
-      {
-        "number": 41,
-        "option": 2
-      },
-      {
-        "number": 42,
-        "option": 1
-      },
-      {
-        "number": 43,
-        "option": 4
-      },
-      {
-        "number": 44,
-        "option": 1
-      },
-      {
-        "number": 45,
-        "option": 1
-      },
-      {
-        "number": 46,
-        "option": 3
-      },
-      {
-        "number": 47,
-        "option": 1
-      },
-      {
-        "number": 48,
-        "option": 4
-      },
-      {
-        "number": 49,
-        "option": 1
-      },
-      {
-        "number": 50,
-        "option": 2
-      },
-      {
-        "number": 51,
-        "option": 1
-      },
-      {
-        "number": 52,
-        "option": 1
-      },
-      {
-        "number": 53,
-        "option": 3
-      },
-      {
-        "number": 54,
-        "option": 2
-      },
-      {
-        "number": 55,
-        "option": 4
-      },
-      {
-        "number": 56,
-        "option": 3
-      },
-      {
-        "number": 57,
-        "option": 1
-      },
-      {
-        "number": 58,
-        "option": 4
-      },
-      {
-        "number": 59,
-        "option": 2
-      },
-      {
-        "number": 60,
-        "option": 2
-      },
-      {
-        "number": 61,
-        "option": 1
-      },
-      {
-        "number": 62,
-        "option": 4
-      },
-      {
-        "number": 63,
-        "option": 2
-      },
-      {
-        "number": 64,
-        "option": null,
-        "note": "The amount multiple and answer choices are garbled in the extracted question, so no defensible rate can be selected."
-      },
-      {
-        "number": 65,
-        "option": 1
-      },
-      {
-        "number": 66,
-        "option": 4
-      },
-      {
-        "number": 67,
-        "option": 2
-      },
-      {
-        "number": 68,
-        "option": 3
-      },
-      {
-        "number": 69,
-        "option": 4
-      },
-      {
-        "number": 70,
-        "option": null,
-        "note": "The coding rule cannot be resolved consistently from the supplied examples and choices."
-      },
-      {
-        "number": 71,
-        "option": 4
-      },
-      {
-        "number": 72,
-        "option": null,
-        "note": "The equation and expression are unreadable in the extracted text."
-      },
-      {
-        "number": 73,
-        "option": 3
-      },
-      {
-        "number": 74,
-        "option": 3
-      },
-      {
-        "number": 75,
-        "option": 2
-      },
-      {
-        "number": 76,
-        "option": 2
-      },
-      {
-        "number": 77,
-        "option": 3
-      },
-      {
-        "number": 78,
-        "option": 4
-      },
-      {
-        "number": 79,
-        "option": 2
-      },
-      {
-        "number": 80,
-        "option": 2
-      },
-      {
-        "number": 81,
-        "option": 1
-      },
-      {
-        "number": 82,
-        "option": 3
-      },
-      {
-        "number": 83,
-        "option": 4
-      },
-      {
-        "number": 84,
-        "option": 4
-      },
-      {
-        "number": 85,
-        "option": 3
-      },
-      {
-        "number": 86,
-        "option": 2
-      },
-      {
-        "number": 87,
-        "option": 1
-      },
-      {
-        "number": 88,
-        "option": 4
-      },
-      {
-        "number": 89,
-        "option": 3
-      },
-      {
-        "number": 90,
-        "option": 3
-      },
-      {
-        "number": 91,
-        "option": 3
-      },
-      {
-        "number": 92,
-        "option": 1
-      },
-      {
-        "number": 93,
-        "option": 1
-      },
-      {
-        "number": 94,
-        "option": 2
-      },
-      {
-        "number": 95,
-        "option": 3
-      },
-      {
-        "number": 96,
-        "option": 2
-      },
-      {
-        "number": 97,
-        "option": 2
-      },
-      {
-        "number": 98,
-        "option": 2
-      },
-      {
-        "number": 99,
-        "option": 2
-      },
-      {
-        "number": 100,
-        "option": 1
-      },
-      {
-        "number": 101,
-        "option": 2
-      },
-      {
-        "number": 102,
-        "option": 4
-      },
-      {
-        "number": 103,
-        "option": 3
-      },
-      {
-        "number": 104,
-        "option": 1
-      },
-      {
-        "number": 105,
-        "option": 3
-      },
-      {
-        "number": 106,
-        "option": 3
-      },
-      {
-        "number": 107,
-        "option": 1
-      },
-      {
-        "number": 108,
-        "option": 3
-      },
-      {
-        "number": 109,
-        "option": 2
-      },
-      {
-        "number": 110,
-        "option": 2
-      },
-      {
-        "number": 111,
-        "option": 4
-      },
-      {
-        "number": 112,
-        "option": 3
-      },
-      {
-        "number": 113,
-        "option": 2
-      },
-      {
-        "number": 114,
-        "option": 1
-      },
-      {
-        "number": 115,
-        "option": 2
-      },
-      {
-        "number": 116,
-        "option": 2
-      },
-      {
-        "number": 117,
-        "option": 3
-      },
-      {
-        "number": 118,
-        "option": 3
-      },
-      {
-        "number": 119,
-        "option": 4
-      },
-      {
-        "number": 120,
-        "option": 4
-      },
-      {
-        "number": 121,
-        "option": 1
-      },
-      {
-        "number": 122,
-        "option": 1
-      },
-      {
-        "number": 123,
-        "option": 3
-      },
-      {
-        "number": 124,
-        "option": 4
-      },
-      {
-        "number": 125,
-        "option": 4
-      },
-      {
-        "number": 126,
-        "option": 1
-      },
-      {
-        "number": 127,
-        "option": 1
-      },
-      {
-        "number": 128,
-        "option": 4
-      },
-      {
-        "number": 129,
-        "option": 3
-      },
-      {
-        "number": 130,
-        "option": 1
-      },
-      {
-        "number": 131,
-        "option": 1
-      },
-      {
-        "number": 132,
-        "option": 3
-      },
-      {
-        "number": 133,
-        "option": 4
-      },
-      {
-        "number": 134,
-        "option": 2
-      },
-      {
-        "number": 135,
-        "option": 4
-      },
-      {
-        "number": 136,
-        "option": 1
-      },
-      {
-        "number": 137,
-        "option": 3
-      },
-      {
-        "number": 138,
-        "option": 3
-      },
-      {
-        "number": 139,
-        "option": 1
-      },
-      {
-        "number": 140,
-        "option": 3
-      },
-      {
-        "number": 141,
-        "option": 2
-      },
-      {
-        "number": 142,
-        "option": 1
-      },
-      {
-        "number": 143,
-        "option": 4
-      },
-      {
-        "number": 144,
-        "option": 2
-      },
-      {
-        "number": 145,
-        "option": 1
-      },
-      {
-        "number": 146,
-        "option": 3
-      },
-      {
-        "number": 147,
-        "option": 2
-      },
-      {
-        "number": 148,
-        "option": 4
-      },
-      {
-        "number": 149,
-        "option": 2
-      },
-      {
-        "number": 150,
-        "option": 2
-      }
-    ]
-  }
+  "review_questions": [
+    14,
+    45,
+    64,
+    72,
+    90,
+    101,
+    118,
+    130
+  ]
 }

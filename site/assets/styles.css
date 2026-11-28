@@ -39,7 +39,7 @@ body {
 .view-button.active { background: var(--surface); color: var(--accent); box-shadow: 0 1px 3px rgba(20, 32, 55, .12); }
 .view-button:focus-visible, .revision-link:focus-visible { outline: 3px solid rgba(85, 72, 217, .35); outline-offset: 2px; }
 .brand { display: inline-flex; align-items: center; gap: .65rem; color: var(--ink); text-decoration: none; }
-.brand-mark { display: grid; width: 2rem; height: 2rem; place-items: center; border-radius: .65rem; background: #eeecff; color: var(--accent); font-weight: 800; }
+.brand-mark { width: 4.5rem; height: 1.8rem; display: block; border-radius: .45rem; object-fit: contain; }
 .brand-muted, .header-caption, .muted-copy, .footer-note { color: var(--muted); }
 .header-caption { font-size: .88rem; }
 .intro { max-width: 700px; }
@@ -123,7 +123,6 @@ h1 { margin: .35rem 0 .65rem; font-size: clamp(2rem, 5vw, 3.2rem); letter-spacin
 .markdown-body code { color: var(--accent); }
 .site-footer { color: var(--muted); font-size: .85rem; }
 
-:root[data-theme="dark"] .brand-mark,
 :root[data-theme="dark"] .score-pill,
 :root[data-theme="dark"] .group-label { background: #373253; color: #d0caff; }
 :root[data-theme="dark"] .view-button.active,

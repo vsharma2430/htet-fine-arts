@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 120" width="300" height="120">
+  <defs>
+    <linearGradient id="tetGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+  </defs>
+  
+  
+  <rect x="10" y="10" width="280" height="100" rx="20" fill="#0F172A" />
+  <rect x="14" y="14" width="272" height="92" rx="16" fill="none" stroke="url(#tetGrad)" stroke-width="2.5" />
+
+  
+  <path d="M 55 38 H 105 V 50 H 86 V 86 H 74 V 50 H 55 Z" fill="#FFFFFF" />
+  
+  
+  <path d="M 125 38 H 175 V 50 H 137 V 56 H 168 V 67 H 137 V 74 H 175 V 86 H 125 Z" fill="url(#tetGrad)" />
+  
+  
+  <path d="M 195 38 H 245 V 50 H 226 V 86 H 214 V 50 H 195 Z" fill="#FFFFFF" />
+</svg>

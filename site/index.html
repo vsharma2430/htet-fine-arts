@@ -28,6 +28,22 @@
           <button class="view-button" type="button" data-view="mixed" aria-current="false">Mixed / Random</button>
           <button class="view-button" type="button" data-view="revision" aria-current="false">Revision</button>
         </div>
+        <div class="header-preferences" role="group" aria-label="Display preferences">
+          <div class="header-preference">
+            <label for="language-select">Language</label>
+            <select class="form-select form-select-sm" id="language-select">
+              <option value="hindi">हिन्दी</option>
+              <option value="english">English</option>
+            </select>
+          </div>
+          <div class="header-preference">
+            <label for="theme-select">Theme</label>
+            <select class="form-select form-select-sm" id="theme-select">
+              <option value="light">Light</option>
+              <option value="dark">Dark</option>
+            </select>
+          </div>
+        </div>
       </nav>
     </header>
 
@@ -60,24 +76,6 @@
               <option value="1-30">Pedagogy · Questions 1–30</option>
               <option value="91-150">Fine Arts · Questions 91–150</option>
             </select>
-          </div>
-          <div class="col-12 col-md-3">
-            <div class="row g-2">
-              <div class="col-6">
-                <label class="form-label" for="language-select">Language</label>
-                <select class="form-select" id="language-select">
-                  <option value="hindi">हिन्दी</option>
-                  <option value="english">English</option>
-                </select>
-              </div>
-              <div class="col-6">
-                <label class="form-label" for="theme-select">Theme</label>
-                <select class="form-select" id="theme-select">
-                  <option value="light">Light</option>
-                  <option value="dark">Dark</option>
-                </select>
-              </div>
-            </div>
           </div>
           <div class="col-12">
             <p id="storage-status" class="storage-status mb-0" role="status" hidden></p>

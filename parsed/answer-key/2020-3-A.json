@@ -1,0 +1,1312 @@
+{
+  "source_file": "2020-3-A.json",
+  "year": "2020",
+  "level": "3",
+  "set": "A",
+  "answer_source": "Official answer-key PDF (draft)",
+  "answers": [
+    {
+      "number": 1,
+      "option": 3
+    },
+    {
+      "number": 2,
+      "option": 1
+    },
+    {
+      "number": 3,
+      "option": 3
+    },
+    {
+      "number": 4,
+      "option": 2
+    },
+    {
+      "number": 5,
+      "option": 2
+    },
+    {
+      "number": 6,
+      "option": 4
+    },
+    {
+      "number": 7,
+      "option": 3
+    },
+    {
+      "number": 8,
+      "option": 2
+    },
+    {
+      "number": 9,
+      "option": 1
+    },
+    {
+      "number": 10,
+      "option": 3
+    },
+    {
+      "number": 11,
+      "option": 2
+    },
+    {
+      "number": 12,
+      "option": 2
+    },
+    {
+      "number": 13,
+      "option": 1
+    },
+    {
+      "number": 14,
+      "option": 2
+    },
+    {
+      "number": 15,
+      "option": 2
+    },
+    {
+      "number": 16,
+      "option": 4
+    },
+    {
+      "number": 17,
+      "option": 2
+    },
+    {
+      "number": 18,
+      "option": 1
+    },
+    {
+      "number": 19,
+      "option": 4
+    },
+    {
+      "number": 20,
+      "option": 1
+    },
+    {
+      "number": 21,
+      "option": 1
+    },
+    {
+      "number": 22,
+      "option": 2
+    },
+    {
+      "number": 23,
+      "option": 4
+    },
+    {
+      "number": 24,
+      "option": 4
+    },
+    {
+      "number": 25,
+      "option": 2
+    },
+    {
+      "number": 26,
+      "option": 1
+    },
+    {
+      "number": 27,
+      "option": 1
+    },
+    {
+      "number": 28,
+      "option": 4
+    },
+    {
+      "number": 29,
+      "option": 3
+    },
+    {
+      "number": 30,
+      "option": 4
+    },
+    {
+      "number": 31,
+      "option": 2
+    },
+    {
+      "number": 32,
+      "option": 1
+    },
+    {
+      "number": 33,
+      "option": 3
+    },
+    {
+      "number": 34,
+      "option": 2
+    },
+    {
+      "number": 35,
+      "option": 1
+    },
+    {
+      "number": 36,
+      "option": 4
+    },
+    {
+      "number": 37,
+      "option": 2
+    },
+    {
+      "number": 38,
+      "option": 4
+    },
+    {
+      "number": 39,
+      "option": 1
+    },
+    {
+      "number": 40,
+      "option": 3
+    },
+    {
+      "number": 41,
+      "option": 4
+    },
+    {
+      "number": 42,
+      "option": 4
+    },
+    {
+      "number": 43,
+      "option": 3
+    },
+    {
+      "number": 44,
+      "option": 3
+    },
+    {
+      "number": 45,
+      "option": 2
+    },
+    {
+      "number": 46,
+      "option": 2
+    },
+    {
+      "number": 47,
+      "option": 2
+    },
+    {
+      "number": 48,
+      "option": 1
+    },
+    {
+      "number": 49,
+      "option": 2
+    },
+    {
+      "number": 50,
+      "option": 4
+    },
+    {
+      "number": 51,
+      "option": 2
+    },
+    {
+      "number": 52,
+      "option": 4
+    },
+    {
+      "number": 53,
+      "option": 4
+    },
+    {
+      "number": 54,
+      "option": 4
+    },
+    {
+      "number": 55,
+      "option": 2
+    },
+    {
+      "number": 56,
+      "option": 2
+    },
+    {
+      "number": 57,
+      "option": 4
+    },
+    {
+      "number": 58,
+      "option": 2
+    },
+    {
+      "number": 59,
+      "option": 3
+    },
+    {
+      "number": 60,
+      "option": 4
+    },
+    {
+      "number": 61,
+      "option": 2
+    },
+    {
+      "number": 62,
+      "option": 3
+    },
+    {
+      "number": 63,
+      "option": 3
+    },
+    {
+      "number": 64,
+      "option": 3
+    },
+    {
+      "number": 65,
+      "option": 2
+    },
+    {
+      "number": 66,
+      "option": 4
+    },
+    {
+      "number": 67,
+      "option": 3
+    },
+    {
+      "number": 68,
+      "option": 2
+    },
+    {
+      "number": 69,
+      "option": 1
+    },
+    {
+      "number": 70,
+      "option": 1
+    },
+    {
+      "number": 71,
+      "option": 3
+    },
+    {
+      "number": 72,
+      "option": 4
+    },
+    {
+      "number": 73,
+      "option": 4
+    },
+    {
+      "number": 74,
+      "option": 1
+    },
+    {
+      "number": 75,
+      "option": 1
+    },
+    {
+      "number": 76,
+      "option": 1
+    },
+    {
+      "number": 77,
+      "option": 1
+    },
+    {
+      "number": 78,
+      "option": 2
+    },
+    {
+      "number": 79,
+      "option": 3
+    },
+    {
+      "number": 80,
+      "option": 4
+    },
+    {
+      "number": 81,
+      "option": 3
+    },
+    {
+      "number": 82,
+      "option": 3
+    },
+    {
+      "number": 83,
+      "option": 3
+    },
+    {
+      "number": 84,
+      "option": 4
+    },
+    {
+      "number": 85,
+      "option": 3
+    },
+    {
+      "number": 86,
+      "option": 1
+    },
+    {
+      "number": 87,
+      "option": 2
+    },
+    {
+      "number": 88,
+      "option": 3
+    },
+    {
+      "number": 89,
+      "option": 3
+    },
+    {
+      "number": 90,
+      "option": 1
+    },
+    {
+      "number": 91,
+      "option": 2
+    },
+    {
+      "number": 92,
+      "option": 2
+    },
+    {
+      "number": 93,
+      "option": 4
+    },
+    {
+      "number": 94,
+      "option": 4
+    },
+    {
+      "number": 95,
+      "option": 2
+    },
+    {
+      "number": 96,
+      "option": 2
+    },
+    {
+      "number": 97,
+      "option": 4
+    },
+    {
+      "number": 98,
+      "option": 3
+    },
+    {
+      "number": 99,
+      "option": 4
+    },
+    {
+      "number": 100,
+      "option": 2
+    },
+    {
+      "number": 101,
+      "option": 4
+    },
+    {
+      "number": 102,
+      "option": 4
+    },
+    {
+      "number": 103,
+      "option": 3
+    },
+    {
+      "number": 104,
+      "option": 2
+    },
+    {
+      "number": 105,
+      "option": 3
+    },
+    {
+      "number": 106,
+      "option": 3
+    },
+    {
+      "number": 107,
+      "option": 2
+    },
+    {
+      "number": 108,
+      "option": 4
+    },
+    {
+      "number": 109,
+      "option": 1
+    },
+    {
+      "number": 110,
+      "option": 4
+    },
+    {
+      "number": 111,
+      "option": 2
+    },
+    {
+      "number": 112,
+      "option": 2
+    },
+    {
+      "number": 113,
+      "option": 2
+    },
+    {
+      "number": 114,
+      "option": 4
+    },
+    {
+      "number": 115,
+      "option": 4
+    },
+    {
+      "number": 116,
+      "option": 3
+    },
+    {
+      "number": 117,
+      "option": 1
+    },
+    {
+      "number": 118,
+      "option": 3
+    },
+    {
+      "number": 119,
+      "option": 2
+    },
+    {
+      "number": 120,
+      "option": 2
+    },
+    {
+      "number": 121,
+      "option": 3
+    },
+    {
+      "number": 122,
+      "option": 3
+    },
+    {
+      "number": 123,
+      "option": 4
+    },
+    {
+      "number": 124,
+      "option": 1
+    },
+    {
+      "number": 125,
+      "option": 3
+    },
+    {
+      "number": 126,
+      "option": 4
+    },
+    {
+      "number": 127,
+      "option": 2
+    },
+    {
+      "number": 128,
+      "option": 1
+    },
+    {
+      "number": 129,
+      "option": 3
+    },
+    {
+      "number": 130,
+      "option": 2
+    },
+    {
+      "number": 131,
+      "option": 1
+    },
+    {
+      "number": 132,
+      "option": 4
+    },
+    {
+      "number": 133,
+      "option": 3
+    },
+    {
+      "number": 134,
+      "option": 3
+    },
+    {
+      "number": 135,
+      "option": 2
+    },
+    {
+      "number": 136,
+      "option": 3
+    },
+    {
+      "number": 137,
+      "option": 2
+    },
+    {
+      "number": 138,
+      "option": 4
+    },
+    {
+      "number": 139,
+      "option": 2
+    },
+    {
+      "number": 140,
+      "option": 2
+    },
+    {
+      "number": 141,
+      "option": 2
+    },
+    {
+      "number": 142,
+      "option": 1
+    },
+    {
+      "number": 143,
+      "option": 3
+    },
+    {
+      "number": 144,
+      "option": 2
+    },
+    {
+      "number": 145,
+      "option": 4
+    },
+    {
+      "number": 146,
+      "option": 4
+    },
+    {
+      "number": 147,
+      "option": 1
+    },
+    {
+      "number": 148,
+      "option": 2
+    },
+    {
+      "number": 149,
+      "option": 1
+    },
+    {
+      "number": 150,
+      "option": 4
+    }
+  ],
+  "ai_review": {
+    "source": "Independent AI review of question paper",
+    "checked_questions": 150,
+    "matches_official": 142,
+    "not_comparable_questions": [],
+    "disagreements": [
+      {
+        "number": 33,
+        "official_option": 3,
+        "ai_option": 1,
+        "note": "The pairs appear to be antonyms; the boundary between exact opposites and near-opposites is unclear."
+      },
+      {
+        "number": 37,
+        "official_option": 2,
+        "ai_option": 4,
+        "note": "Tिरोहित appears to arise through visarga rather than consonant sandhi; the printed classifications may be inconsistent."
+      },
+      {
+        "number": 38,
+        "official_option": 4,
+        "ai_option": 2,
+        "note": "Both the selected sentence and the official sentence read as grammatically acceptable."
+      },
+      {
+        "number": 43,
+        "official_option": 3,
+        "ai_option": 2,
+        "note": "कृपापूर्वक is conventionally an avyayibhava compound; the official alternative is not clearly preferable."
+      },
+      {
+        "number": 45,
+        "official_option": 2,
+        "ai_option": 3,
+        "note": "आलम्बित appears to contain the prefix आ; the other options seem to have different derivations."
+      },
+      {
+        "number": 61,
+        "official_option": 2,
+        "ai_option": 1,
+        "note": "The examples appear corrupted or inconsistent; I selected the adjacent-letter transposition pattern."
+      },
+      {
+        "number": 67,
+        "official_option": 3,
+        "ai_option": 2,
+        "note": "HEARTLESS divides straightforwardly into HEART + LESS, giving two words."
+      },
+      {
+        "number": 74,
+        "official_option": 1,
+        "ai_option": null,
+        "note": "The question expression and answer choices are unreadable/corrupted in the extracted paper."
+      }
+    ],
+    "uncertain_questions": [
+      33,
+      37,
+      38,
+      43,
+      45,
+      61,
+      67,
+      74
+    ],
+    "answers": [
+      {
+        "number": 1,
+        "option": 3
+      },
+      {
+        "number": 2,
+        "option": 1
+      },
+      {
+        "number": 3,
+        "option": 3
+      },
+      {
+        "number": 4,
+        "option": 2
+      },
+      {
+        "number": 5,
+        "option": 2
+      },
+      {
+        "number": 6,
+        "option": 4
+      },
+      {
+        "number": 7,
+        "option": 3
+      },
+      {
+        "number": 8,
+        "option": 2
+      },
+      {
+        "number": 9,
+        "option": 1
+      },
+      {
+        "number": 10,
+        "option": 3
+      },
+      {
+        "number": 11,
+        "option": 2
+      },
+      {
+        "number": 12,
+        "option": 2
+      },
+      {
+        "number": 13,
+        "option": 1
+      },
+      {
+        "number": 14,
+        "option": 2
+      },
+      {
+        "number": 15,
+        "option": 2
+      },
+      {
+        "number": 16,
+        "option": 4
+      },
+      {
+        "number": 17,
+        "option": 2
+      },
+      {
+        "number": 18,
+        "option": 1
+      },
+      {
+        "number": 19,
+        "option": 4
+      },
+      {
+        "number": 20,
+        "option": 1
+      },
+      {
+        "number": 21,
+        "option": 1
+      },
+      {
+        "number": 22,
+        "option": 2
+      },
+      {
+        "number": 23,
+        "option": 4
+      },
+      {
+        "number": 24,
+        "option": 4
+      },
+      {
+        "number": 25,
+        "option": 2
+      },
+      {
+        "number": 26,
+        "option": 1
+      },
+      {
+        "number": 27,
+        "option": 1
+      },
+      {
+        "number": 28,
+        "option": 4
+      },
+      {
+        "number": 29,
+        "option": 3
+      },
+      {
+        "number": 30,
+        "option": 4
+      },
+      {
+        "number": 31,
+        "option": 2
+      },
+      {
+        "number": 32,
+        "option": 1
+      },
+      {
+        "number": 33,
+        "option": 1
+      },
+      {
+        "number": 34,
+        "option": 2
+      },
+      {
+        "number": 35,
+        "option": 1
+      },
+      {
+        "number": 36,
+        "option": 4
+      },
+      {
+        "number": 37,
+        "option": 4
+      },
+      {
+        "number": 38,
+        "option": 2
+      },
+      {
+        "number": 39,
+        "option": 1
+      },
+      {
+        "number": 40,
+        "option": 3
+      },
+      {
+        "number": 41,
+        "option": 4
+      },
+      {
+        "number": 42,
+        "option": 4
+      },
+      {
+        "number": 43,
+        "option": 2
+      },
+      {
+        "number": 44,
+        "option": 3
+      },
+      {
+        "number": 45,
+        "option": 3
+      },
+      {
+        "number": 46,
+        "option": 2
+      },
+      {
+        "number": 47,
+        "option": 2
+      },
+      {
+        "number": 48,
+        "option": 1
+      },
+      {
+        "number": 49,
+        "option": 2
+      },
+      {
+        "number": 50,
+        "option": 4
+      },
+      {
+        "number": 51,
+        "option": 2
+      },
+      {
+        "number": 52,
+        "option": 4
+      },
+      {
+        "number": 53,
+        "option": 4
+      },
+      {
+        "number": 54,
+        "option": 4
+      },
+      {
+        "number": 55,
+        "option": 2
+      },
+      {
+        "number": 56,
+        "option": 2
+      },
+      {
+        "number": 57,
+        "option": 4
+      },
+      {
+        "number": 58,
+        "option": 2
+      },
+      {
+        "number": 59,
+        "option": 3
+      },
+      {
+        "number": 60,
+        "option": 4
+      },
+      {
+        "number": 61,
+        "option": 1
+      },
+      {
+        "number": 62,
+        "option": 3
+      },
+      {
+        "number": 63,
+        "option": 3
+      },
+      {
+        "number": 64,
+        "option": 3
+      },
+      {
+        "number": 65,
+        "option": 2
+      },
+      {
+        "number": 66,
+        "option": 4
+      },
+      {
+        "number": 67,
+        "option": 2
+      },
+      {
+        "number": 68,
+        "option": 2
+      },
+      {
+        "number": 69,
+        "option": 1
+      },
+      {
+        "number": 70,
+        "option": 1
+      },
+      {
+        "number": 71,
+        "option": 3
+      },
+      {
+        "number": 72,
+        "option": 4
+      },
+      {
+        "number": 73,
+        "option": 4
+      },
+      {
+        "number": 74,
+        "option": null,
+        "note": "The mathematical expression and choices are corrupted in the extracted paper, so no defensible option can be read."
+      },
+      {
+        "number": 75,
+        "option": 1
+      },
+      {
+        "number": 76,
+        "option": 1
+      },
+      {
+        "number": 77,
+        "option": 1
+      },
+      {
+        "number": 78,
+        "option": 2
+      },
+      {
+        "number": 79,
+        "option": 3
+      },
+      {
+        "number": 80,
+        "option": 4
+      },
+      {
+        "number": 81,
+        "option": 3
+      },
+      {
+        "number": 82,
+        "option": 3
+      },
+      {
+        "number": 83,
+        "option": 3
+      },
+      {
+        "number": 84,
+        "option": 4
+      },
+      {
+        "number": 85,
+        "option": 3
+      },
+      {
+        "number": 86,
+        "option": 1
+      },
+      {
+        "number": 87,
+        "option": 2
+      },
+      {
+        "number": 88,
+        "option": 3
+      },
+      {
+        "number": 89,
+        "option": 3
+      },
+      {
+        "number": 90,
+        "option": 1
+      },
+      {
+        "number": 91,
+        "option": 2
+      },
+      {
+        "number": 92,
+        "option": 2
+      },
+      {
+        "number": 93,
+        "option": 4
+      },
+      {
+        "number": 94,
+        "option": 4
+      },
+      {
+        "number": 95,
+        "option": 2
+      },
+      {
+        "number": 96,
+        "option": 2
+      },
+      {
+        "number": 97,
+        "option": 4
+      },
+      {
+        "number": 98,
+        "option": 3
+      },
+      {
+        "number": 99,
+        "option": 4
+      },
+      {
+        "number": 100,
+        "option": 2
+      },
+      {
+        "number": 101,
+        "option": 4
+      },
+      {
+        "number": 102,
+        "option": 4
+      },
+      {
+        "number": 103,
+        "option": 3
+      },
+      {
+        "number": 104,
+        "option": 2
+      },
+      {
+        "number": 105,
+        "option": 3
+      },
+      {
+        "number": 106,
+        "option": 3
+      },
+      {
+        "number": 107,
+        "option": 2
+      },
+      {
+        "number": 108,
+        "option": 4
+      },
+      {
+        "number": 109,
+        "option": 1
+      },
+      {
+        "number": 110,
+        "option": 4
+      },
+      {
+        "number": 111,
+        "option": 2
+      },
+      {
+        "number": 112,
+        "option": 2
+      },
+      {
+        "number": 113,
+        "option": 2
+      },
+      {
+        "number": 114,
+        "option": 4
+      },
+      {
+        "number": 115,
+        "option": 4
+      },
+      {
+        "number": 116,
+        "option": 3
+      },
+      {
+        "number": 117,
+        "option": 1
+      },
+      {
+        "number": 118,
+        "option": 3
+      },
+      {
+        "number": 119,
+        "option": 2
+      },
+      {
+        "number": 120,
+        "option": 2
+      },
+      {
+        "number": 121,
+        "option": 3
+      },
+      {
+        "number": 122,
+        "option": 3
+      },
+      {
+        "number": 123,
+        "option": 4
+      },
+      {
+        "number": 124,
+        "option": 1
+      },
+      {
+        "number": 125,
+        "option": 3
+      },
+      {
+        "number": 126,
+        "option": 4
+      },
+      {
+        "number": 127,
+        "option": 2
+      },
+      {
+        "number": 128,
+        "option": 1
+      },
+      {
+        "number": 129,
+        "option": 3
+      },
+      {
+        "number": 130,
+        "option": 2
+      },
+      {
+        "number": 131,
+        "option": 1
+      },
+      {
+        "number": 132,
+        "option": 4
+      },
+      {
+        "number": 133,
+        "option": 3
+      },
+      {
+        "number": 134,
+        "option": 3
+      },
+      {
+        "number": 135,
+        "option": 2
+      },
+      {
+        "number": 136,
+        "option": 3
+      },
+      {
+        "number": 137,
+        "option": 2
+      },
+      {
+        "number": 138,
+        "option": 4
+      },
+      {
+        "number": 139,
+        "option": 2
+      },
+      {
+        "number": 140,
+        "option": 2
+      },
+      {
+        "number": 141,
+        "option": 2
+      },
+      {
+        "number": 142,
+        "option": 1
+      },
+      {
+        "number": 143,
+        "option": 3
+      },
+      {
+        "number": 144,
+        "option": 2
+      },
+      {
+        "number": 145,
+        "option": 4
+      },
+      {
+        "number": 146,
+        "option": 4
+      },
+      {
+        "number": 147,
+        "option": 1
+      },
+      {
+        "number": 148,
+        "option": 2
+      },
+      {
+        "number": 149,
+        "option": 1
+      },
+      {
+        "number": 150,
+        "option": 4
+      }
+    ],
+    "uncertainty_notes": [
+      {
+        "number": 33,
+        "note": "The pairs appear to be antonyms; the boundary between exact opposites and near-opposites is unclear."
+      },
+      {
+        "number": 37,
+        "note": "तिरोहित appears to arise through visarga rather than consonant sandhi; the classifications may be inconsistent."
+      },
+      {
+        "number": 38,
+        "note": "Both the selected sentence and the official sentence read as grammatically acceptable."
+      },
+      {
+        "number": 43,
+        "note": "कृपापूर्वक is conventionally an avyayibhava compound; the official alternative is not clearly preferable."
+      },
+      {
+        "number": 45,
+        "note": "आलम्बित appears to contain the prefix आ; the other options seem to have different derivations."
+      },
+      {
+        "number": 61,
+        "note": "The examples appear corrupted or inconsistent; I selected the adjacent-letter transposition pattern."
+      },
+      {
+        "number": 67,
+        "note": "HEARTLESS divides straightforwardly into HEART + LESS, giving two words."
+      },
+      {
+        "number": 74,
+        "note": "The question expression and answer choices are unreadable/corrupted in the extracted paper."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1259 @@
+{
+  "source_file": "2022-2-A.json",
+  "year": "2022",
+  "level": "2",
+  "set": "A",
+  "answer_source": "Official answer-key PDF (final)",
+  "answers": [
+    {
+      "number": 1,
+      "option": 2
+    },
+    {
+      "number": 2,
+      "option": 4
+    },
+    {
+      "number": 3,
+      "option": 3
+    },
+    {
+      "number": 4,
+      "option": 4
+    },
+    {
+      "number": 5,
+      "option": 1
+    },
+    {
+      "number": 6,
+      "option": 3
+    },
+    {
+      "number": 7,
+      "option": 3
+    },
+    {
+      "number": 8,
+      "option": null,
+      "note": "Official key awards 1 mark; no option specified."
+    },
+    {
+      "number": 9,
+      "option": 4
+    },
+    {
+      "number": 10,
+      "option": 3
+    },
+    {
+      "number": 11,
+      "option": 3
+    },
+    {
+      "number": 12,
+      "option": 3
+    },
+    {
+      "number": 13,
+      "option": 4
+    },
+    {
+      "number": 14,
+      "option": 1
+    },
+    {
+      "number": 15,
+      "option": 1
+    },
+    {
+      "number": 16,
+      "option": 4
+    },
+    {
+      "number": 17,
+      "option": 1
+    },
+    {
+      "number": 18,
+      "option": 1
+    },
+    {
+      "number": 19,
+      "option": 4
+    },
+    {
+      "number": 20,
+      "option": 2
+    },
+    {
+      "number": 21,
+      "option": 3
+    },
+    {
+      "number": 22,
+      "option": 1
+    },
+    {
+      "number": 23,
+      "option": 1
+    },
+    {
+      "number": 24,
+      "option": 2
+    },
+    {
+      "number": 25,
+      "option": 3
+    },
+    {
+      "number": 26,
+      "option": 2
+    },
+    {
+      "number": 27,
+      "option": 4
+    },
+    {
+      "number": 28,
+      "option": 4
+    },
+    {
+      "number": 29,
+      "option": 2
+    },
+    {
+      "number": 30,
+      "option": 3
+    },
+    {
+      "number": 31,
+      "option": 4
+    },
+    {
+      "number": 32,
+      "option": 3
+    },
+    {
+      "number": 33,
+      "option": 4
+    },
+    {
+      "number": 34,
+      "option": 3
+    },
+    {
+      "number": 35,
+      "option": 2
+    },
+    {
+      "number": 36,
+      "option": 1
+    },
+    {
+      "number": 37,
+      "option": 3
+    },
+    {
+      "number": 38,
+      "option": 1
+    },
+    {
+      "number": 39,
+      "option": 2
+    },
+    {
+      "number": 40,
+      "option": 1
+    },
+    {
+      "number": 41,
+      "option": 3
+    },
+    {
+      "number": 42,
+      "option": 3
+    },
+    {
+      "number": 43,
+      "option": 4
+    },
+    {
+      "number": 44,
+      "option": 4
+    },
+    {
+      "number": 45,
+      "option": 1
+    },
+    {
+      "number": 46,
+      "option": 2
+    },
+    {
+      "number": 47,
+      "option": null,
+      "note": "Official key awards 1 mark; no option specified."
+    },
+    {
+      "number": 48,
+      "option": 3
+    },
+    {
+      "number": 49,
+      "option": 4
+    },
+    {
+      "number": 50,
+      "option": 1
+    },
+    {
+      "number": 51,
+      "option": 3
+    },
+    {
+      "number": 52,
+      "option": 2
+    },
+    {
+      "number": 53,
+      "option": 3
+    },
+    {
+      "number": 54,
+      "option": 4
+    },
+    {
+      "number": 55,
+      "option": 2
+    },
+    {
+      "number": 56,
+      "option": 2
+    },
+    {
+      "number": 57,
+      "option": 1
+    },
+    {
+      "number": 58,
+      "option": 4
+    },
+    {
+      "number": 59,
+      "option": 2
+    },
+    {
+      "number": 60,
+      "option": 2
+    },
+    {
+      "number": 61,
+      "option": 4
+    },
+    {
+      "number": 62,
+      "option": 2
+    },
+    {
+      "number": 63,
+      "option": 1
+    },
+    {
+      "number": 64,
+      "option": 1
+    },
+    {
+      "number": 65,
+      "option": 3
+    },
+    {
+      "number": 66,
+      "option": 1
+    },
+    {
+      "number": 67,
+      "option": 2
+    },
+    {
+      "number": 68,
+      "option": 2
+    },
+    {
+      "number": 69,
+      "option": 3
+    },
+    {
+      "number": 70,
+      "option": 1
+    },
+    {
+      "number": 71,
+      "option": 4
+    },
+    {
+      "number": 72,
+      "option": 4
+    },
+    {
+      "number": 73,
+      "option": 2
+    },
+    {
+      "number": 74,
+      "option": 3
+    },
+    {
+      "number": 75,
+      "option": 4
+    },
+    {
+      "number": 76,
+      "option": 3
+    },
+    {
+      "number": 77,
+      "option": 2
+    },
+    {
+      "number": 78,
+      "option": 1
+    },
+    {
+      "number": 79,
+      "option": 3
+    },
+    {
+      "number": 80,
+      "option": 3
+    },
+    {
+      "number": 81,
+      "option": 2
+    },
+    {
+      "number": 82,
+      "option": 1
+    },
+    {
+      "number": 83,
+      "option": 2
+    },
+    {
+      "number": 84,
+      "option": 4
+    },
+    {
+      "number": 85,
+      "option": 1
+    },
+    {
+      "number": 86,
+      "option": 1
+    },
+    {
+      "number": 87,
+      "option": 2
+    },
+    {
+      "number": 88,
+      "option": 2
+    },
+    {
+      "number": 89,
+      "option": 4
+    },
+    {
+      "number": 90,
+      "option": 4
+    },
+    {
+      "number": 91,
+      "option": 1
+    },
+    {
+      "number": 92,
+      "option": 2
+    },
+    {
+      "number": 93,
+      "option": 3
+    },
+    {
+      "number": 94,
+      "option": 1
+    },
+    {
+      "number": 95,
+      "option": 2
+    },
+    {
+      "number": 96,
+      "option": 2
+    },
+    {
+      "number": 97,
+      "option": 3
+    },
+    {
+      "number": 98,
+      "option": 2
+    },
+    {
+      "number": 99,
+      "option": 4
+    },
+    {
+      "number": 100,
+      "option": 1
+    },
+    {
+      "number": 101,
+      "option": 3
+    },
+    {
+      "number": 102,
+      "option": 3
+    },
+    {
+      "number": 103,
+      "option": 4
+    },
+    {
+      "number": 104,
+      "option": 2
+    },
+    {
+      "number": 105,
+      "option": 2
+    },
+    {
+      "number": 106,
+      "option": 2
+    },
+    {
+      "number": 107,
+      "option": 2
+    },
+    {
+      "number": 108,
+      "option": 4
+    },
+    {
+      "number": 109,
+      "option": 3
+    },
+    {
+      "number": 110,
+      "option": 4
+    },
+    {
+      "number": 111,
+      "option": 1
+    },
+    {
+      "number": 112,
+      "option": 1
+    },
+    {
+      "number": 113,
+      "option": 2
+    },
+    {
+      "number": 114,
+      "option": 3
+    },
+    {
+      "number": 115,
+      "option": 3
+    },
+    {
+      "number": 116,
+      "option": 2
+    },
+    {
+      "number": 117,
+      "option": 1
+    },
+    {
+      "number": 118,
+      "option": 4
+    },
+    {
+      "number": 119,
+      "option": 3
+    },
+    {
+      "number": 120,
+      "option": 4
+    },
+    {
+      "number": 121,
+      "option": 3
+    },
+    {
+      "number": 122,
+      "option": 1
+    },
+    {
+      "number": 123,
+      "option": 4
+    },
+    {
+      "number": 124,
+      "option": 4
+    },
+    {
+      "number": 125,
+      "option": 1
+    },
+    {
+      "number": 126,
+      "option": 1
+    },
+    {
+      "number": 127,
+      "option": 3
+    },
+    {
+      "number": 128,
+      "option": 3
+    },
+    {
+      "number": 129,
+      "option": 2
+    },
+    {
+      "number": 130,
+      "option": 1
+    },
+    {
+      "number": 131,
+      "option": 1
+    },
+    {
+      "number": 132,
+      "option": 1
+    },
+    {
+      "number": 133,
+      "option": 4
+    },
+    {
+      "number": 134,
+      "option": 3
+    },
+    {
+      "number": 135,
+      "option": 3
+    },
+    {
+      "number": 136,
+      "option": 1
+    },
+    {
+      "number": 137,
+      "option": 3
+    },
+    {
+      "number": 138,
+      "option": 3
+    },
+    {
+      "number": 139,
+      "option": 2
+    },
+    {
+      "number": 140,
+      "option": null,
+      "note": "Official key awards 1 mark; no option specified."
+    },
+    {
+      "number": 141,
+      "option": 2
+    },
+    {
+      "number": 142,
+      "option": 2
+    },
+    {
+      "number": 143,
+      "option": 1
+    },
+    {
+      "number": 144,
+      "option": 2
+    },
+    {
+      "number": 145,
+      "option": 1
+    },
+    {
+      "number": 146,
+      "option": 2
+    },
+    {
+      "number": 147,
+      "option": 1
+    },
+    {
+      "number": 148,
+      "option": 2
+    },
+    {
+      "number": 149,
+      "option": 2
+    },
+    {
+      "number": 150,
+      "option": 2
+    }
+  ],
+  "ai_review": {
+    "source": "Independent AI review of question paper",
+    "checked_questions": 150,
+    "matches_official": 144,
+    "not_comparable_questions": [
+      8,
+      47,
+      140
+    ],
+    "disagreements": [
+      {
+        "number": 68,
+        "official_option": 2,
+        "ai_option": null,
+        "note": "The parsed algebra is illegible; AI could not determine an option."
+      },
+      {
+        "number": 70,
+        "official_option": 1,
+        "ai_option": null,
+        "note": "The parsed exponent expression is illegible; AI could not determine an option."
+      },
+      {
+        "number": 75,
+        "official_option": 4,
+        "ai_option": null,
+        "note": "The nested expression is illegible; AI could not determine an option."
+      }
+    ],
+    "uncertain_questions": [
+      34,
+      37,
+      47,
+      68,
+      70,
+      73,
+      75,
+      136,
+      140
+    ],
+    "answers": [
+      {
+        "number": 1,
+        "option": 2
+      },
+      {
+        "number": 2,
+        "option": 4
+      },
+      {
+        "number": 3,
+        "option": 3
+      },
+      {
+        "number": 4,
+        "option": 4
+      },
+      {
+        "number": 5,
+        "option": 1
+      },
+      {
+        "number": 6,
+        "option": 3
+      },
+      {
+        "number": 7,
+        "option": 3
+      },
+      {
+        "number": 8,
+        "option": 3
+      },
+      {
+        "number": 9,
+        "option": 4
+      },
+      {
+        "number": 10,
+        "option": 3
+      },
+      {
+        "number": 11,
+        "option": 3
+      },
+      {
+        "number": 12,
+        "option": 3
+      },
+      {
+        "number": 13,
+        "option": 4
+      },
+      {
+        "number": 14,
+        "option": 1
+      },
+      {
+        "number": 15,
+        "option": 1
+      },
+      {
+        "number": 16,
+        "option": 4
+      },
+      {
+        "number": 17,
+        "option": 1
+      },
+      {
+        "number": 18,
+        "option": 1
+      },
+      {
+        "number": 19,
+        "option": 4
+      },
+      {
+        "number": 20,
+        "option": 2
+      },
+      {
+        "number": 21,
+        "option": 3
+      },
+      {
+        "number": 22,
+        "option": 1
+      },
+      {
+        "number": 23,
+        "option": 1
+      },
+      {
+        "number": 24,
+        "option": 2
+      },
+      {
+        "number": 25,
+        "option": 3
+      },
+      {
+        "number": 26,
+        "option": 2
+      },
+      {
+        "number": 27,
+        "option": 4
+      },
+      {
+        "number": 28,
+        "option": 4
+      },
+      {
+        "number": 29,
+        "option": 2
+      },
+      {
+        "number": 30,
+        "option": 3
+      },
+      {
+        "number": 31,
+        "option": 4
+      },
+      {
+        "number": 32,
+        "option": 3
+      },
+      {
+        "number": 33,
+        "option": 4
+      },
+      {
+        "number": 34,
+        "option": 3
+      },
+      {
+        "number": 35,
+        "option": 2
+      },
+      {
+        "number": 36,
+        "option": 1
+      },
+      {
+        "number": 37,
+        "option": 3
+      },
+      {
+        "number": 38,
+        "option": 1
+      },
+      {
+        "number": 39,
+        "option": 2
+      },
+      {
+        "number": 40,
+        "option": 1
+      },
+      {
+        "number": 41,
+        "option": 3
+      },
+      {
+        "number": 42,
+        "option": 3
+      },
+      {
+        "number": 43,
+        "option": 4
+      },
+      {
+        "number": 44,
+        "option": 4
+      },
+      {
+        "number": 45,
+        "option": 1
+      },
+      {
+        "number": 46,
+        "option": 2
+      },
+      {
+        "number": 47,
+        "option": null,
+        "note": "No listed option correctly reports the original as “She said that she was taking … the next day”; choices contain tense or reporting-verb errors."
+      },
+      {
+        "number": 48,
+        "option": 3
+      },
+      {
+        "number": 49,
+        "option": 4
+      },
+      {
+        "number": 50,
+        "option": 1
+      },
+      {
+        "number": 51,
+        "option": 3
+      },
+      {
+        "number": 52,
+        "option": 2
+      },
+      {
+        "number": 53,
+        "option": 3
+      },
+      {
+        "number": 54,
+        "option": 4
+      },
+      {
+        "number": 55,
+        "option": 2
+      },
+      {
+        "number": 56,
+        "option": 2
+      },
+      {
+        "number": 57,
+        "option": 1
+      },
+      {
+        "number": 58,
+        "option": 4
+      },
+      {
+        "number": 59,
+        "option": 2
+      },
+      {
+        "number": 60,
+        "option": 2
+      },
+      {
+        "number": 61,
+        "option": 4
+      },
+      {
+        "number": 62,
+        "option": 2
+      },
+      {
+        "number": 63,
+        "option": 1
+      },
+      {
+        "number": 64,
+        "option": 1
+      },
+      {
+        "number": 65,
+        "option": 3
+      },
+      {
+        "number": 66,
+        "option": 1
+      },
+      {
+        "number": 67,
+        "option": 2
+      },
+      {
+        "number": 68,
+        "option": null,
+        "note": "The algebraic condition and symbols are corrupted in both parsed versions, so the expression cannot be reconstructed defensibly."
+      },
+      {
+        "number": 69,
+        "option": 3
+      },
+      {
+        "number": 70,
+        "option": null,
+        "note": "The exponents/operators are corrupted in the parsed expression; no defensible calculation can be made."
+      },
+      {
+        "number": 71,
+        "option": 4
+      },
+      {
+        "number": 72,
+        "option": 4
+      },
+      {
+        "number": 73,
+        "option": 2
+      },
+      {
+        "number": 74,
+        "option": 3
+      },
+      {
+        "number": 75,
+        "option": null,
+        "note": "The nested expression is unreadable in the parsed question, so no defensible value can be selected."
+      },
+      {
+        "number": 76,
+        "option": 3
+      },
+      {
+        "number": 77,
+        "option": 2
+      },
+      {
+        "number": 78,
+        "option": 1
+      },
+      {
+        "number": 79,
+        "option": 3
+      },
+      {
+        "number": 80,
+        "option": 3
+      },
+      {
+        "number": 81,
+        "option": 2
+      },
+      {
+        "number": 82,
+        "option": 1
+      },
+      {
+        "number": 83,
+        "option": 2
+      },
+      {
+        "number": 84,
+        "option": 4
+      },
+      {
+        "number": 85,
+        "option": 1
+      },
+      {
+        "number": 86,
+        "option": 1
+      },
+      {
+        "number": 87,
+        "option": 2
+      },
+      {
+        "number": 88,
+        "option": 2
+      },
+      {
+        "number": 89,
+        "option": 4
+      },
+      {
+        "number": 90,
+        "option": 4
+      },
+      {
+        "number": 91,
+        "option": 1
+      },
+      {
+        "number": 92,
+        "option": 2
+      },
+      {
+        "number": 93,
+        "option": 3
+      },
+      {
+        "number": 94,
+        "option": 1
+      },
+      {
+        "number": 95,
+        "option": 2
+      },
+      {
+        "number": 96,
+        "option": 2
+      },
+      {
+        "number": 97,
+        "option": 3
+      },
+      {
+        "number": 98,
+        "option": 2
+      },
+      {
+        "number": 99,
+        "option": 4
+      },
+      {
+        "number": 100,
+        "option": 1
+      },
+      {
+        "number": 101,
+        "option": 3
+      },
+      {
+        "number": 102,
+        "option": 3
+      },
+      {
+        "number": 103,
+        "option": 4
+      },
+      {
+        "number": 104,
+        "option": 2
+      },
+      {
+        "number": 105,
+        "option": 2
+      },
+      {
+        "number": 106,
+        "option": 2
+      },
+      {
+        "number": 107,
+        "option": 2
+      },
+      {
+        "number": 108,
+        "option": 4
+      },
+      {
+        "number": 109,
+        "option": 3
+      },
+      {
+        "number": 110,
+        "option": 4
+      },
+      {
+        "number": 111,
+        "option": 1
+      },
+      {
+        "number": 112,
+        "option": 1
+      },
+      {
+        "number": 113,
+        "option": 2
+      },
+      {
+        "number": 114,
+        "option": 3
+      },
+      {
+        "number": 115,
+        "option": 3
+      },
+      {
+        "number": 116,
+        "option": 2
+      },
+      {
+        "number": 117,
+        "option": 1
+      },
+      {
+        "number": 118,
+        "option": 4
+      },
+      {
+        "number": 119,
+        "option": 3
+      },
+      {
+        "number": 120,
+        "option": 4
+      },
+      {
+        "number": 121,
+        "option": 3
+      },
+      {
+        "number": 122,
+        "option": 1
+      },
+      {
+        "number": 123,
+        "option": 4
+      },
+      {
+        "number": 124,
+        "option": 4
+      },
+      {
+        "number": 125,
+        "option": 1
+      },
+      {
+        "number": 126,
+        "option": 1
+      },
+      {
+        "number": 127,
+        "option": 3
+      },
+      {
+        "number": 128,
+        "option": 3
+      },
+      {
+        "number": 129,
+        "option": 2
+      },
+      {
+        "number": 130,
+        "option": 1
+      },
+      {
+        "number": 131,
+        "option": 1
+      },
+      {
+        "number": 132,
+        "option": 1
+      },
+      {
+        "number": 133,
+        "option": 4
+      },
+      {
+        "number": 134,
+        "option": 3
+      },
+      {
+        "number": 135,
+        "option": 3
+      },
+      {
+        "number": 136,
+        "option": 1
+      },
+      {
+        "number": 137,
+        "option": 3
+      },
+      {
+        "number": 138,
+        "option": 3
+      },
+      {
+        "number": 139,
+        "option": 2
+      },
+      {
+        "number": 140,
+        "option": 4
+      },
+      {
+        "number": 141,
+        "option": 2
+      },
+      {
+        "number": 142,
+        "option": 2
+      },
+      {
+        "number": 143,
+        "option": 1
+      },
+      {
+        "number": 144,
+        "option": 2
+      },
+      {
+        "number": 145,
+        "option": 1
+      },
+      {
+        "number": 146,
+        "option": 2
+      },
+      {
+        "number": 147,
+        "option": 1
+      },
+      {
+        "number": 148,
+        "option": 2
+      },
+      {
+        "number": 149,
+        "option": 2
+      },
+      {
+        "number": 150,
+        "option": 2
+      }
+    ]
+  }
+}

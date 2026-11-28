@@ -142,6 +142,8 @@ Either language field can be `null` when the parser cannot identify that languag
 - `passage_range`: the inclusive question-number range, such as `[20, 24]`
 - `needs_review`: `true` when the parser detects short text, formula-like glyphs, or fewer/missing options
 
+Answer keys are stored separately under `parsed/answer-key/` using the same basename as the question paper. Each JSON file contains exam metadata and an `answers` array with one-based question numbers and one-based option positions. Multiple accepted options are represented as an array; `null` with a note represents an official key that awards credit without specifying an option. The `answer_source` field distinguishes official answer-key PDFs from AI-generated keys, which also include a `review_questions` list for low-confidence answers. Keys transcribed from official PDFs also include an `ai_review` object with independent AI answers and comparisons to the official key; `uncertain_questions` lists low-confidence question numbers. Verify AI-generated answers against an official key before relying on them.
+
 Warnings are printed to stderr and do not stop the remaining PDFs from being processed.
 
 ## Repository layout
@@ -154,7 +156,8 @@ Warnings are printed to stderr and do not stop the remaining PDFs from being pro
 │   ├── question-paper/        # Source HTET question-paper PDFs
 │   └── answer-key/            # Answer-key PDFs (not currently imported)
 ├── parsed/
-│   └── question-paper/        # Generated JSON files
+│   ├── question-paper/        # Generated question-paper JSON files
+│   └── answer-key/            # Answer-key JSON files matched by filename
 ├── src/
 │   ├── cli.py                 # Argument parsing and batch processing
 │   ├── pdf/reader.py          # PDF text extraction and metadata parsing

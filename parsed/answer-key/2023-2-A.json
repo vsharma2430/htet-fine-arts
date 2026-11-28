@@ -1,0 +1,613 @@
+{
+  "source_file": "2023-2-A.json",
+  "year": "2023",
+  "level": "2",
+  "set": "A",
+  "answer_source": "AI-generated; verify against official key",
+  "answers": [
+    {
+      "number": 1,
+      "option": 4
+    },
+    {
+      "number": 2,
+      "option": 4
+    },
+    {
+      "number": 3,
+      "option": 2
+    },
+    {
+      "number": 4,
+      "option": 4
+    },
+    {
+      "number": 5,
+      "option": 3
+    },
+    {
+      "number": 6,
+      "option": 4
+    },
+    {
+      "number": 7,
+      "option": 1
+    },
+    {
+      "number": 8,
+      "option": 2
+    },
+    {
+      "number": 9,
+      "option": 3
+    },
+    {
+      "number": 10,
+      "option": 1
+    },
+    {
+      "number": 11,
+      "option": 1
+    },
+    {
+      "number": 12,
+      "option": 3
+    },
+    {
+      "number": 13,
+      "option": 3
+    },
+    {
+      "number": 14,
+      "option": 1
+    },
+    {
+      "number": 15,
+      "option": 4
+    },
+    {
+      "number": 16,
+      "option": 1
+    },
+    {
+      "number": 17,
+      "option": 4
+    },
+    {
+      "number": 18,
+      "option": 2
+    },
+    {
+      "number": 19,
+      "option": 1
+    },
+    {
+      "number": 20,
+      "option": 4
+    },
+    {
+      "number": 21,
+      "option": 3
+    },
+    {
+      "number": 22,
+      "option": 2
+    },
+    {
+      "number": 23,
+      "option": 3
+    },
+    {
+      "number": 24,
+      "option": 1
+    },
+    {
+      "number": 25,
+      "option": 1
+    },
+    {
+      "number": 26,
+      "option": 2
+    },
+    {
+      "number": 27,
+      "option": 2
+    },
+    {
+      "number": 28,
+      "option": 3
+    },
+    {
+      "number": 29,
+      "option": 4
+    },
+    {
+      "number": 30,
+      "option": 2
+    },
+    {
+      "number": 31,
+      "option": 2
+    },
+    {
+      "number": 32,
+      "option": 2
+    },
+    {
+      "number": 33,
+      "option": 1
+    },
+    {
+      "number": 34,
+      "option": 3
+    },
+    {
+      "number": 35,
+      "option": 2
+    },
+    {
+      "number": 36,
+      "option": 2
+    },
+    {
+      "number": 37,
+      "option": 1
+    },
+    {
+      "number": 38,
+      "option": 1
+    },
+    {
+      "number": 39,
+      "option": 1
+    },
+    {
+      "number": 40,
+      "option": 4
+    },
+    {
+      "number": 41,
+      "option": 1
+    },
+    {
+      "number": 42,
+      "option": 2
+    },
+    {
+      "number": 43,
+      "option": 3
+    },
+    {
+      "number": 44,
+      "option": 4
+    },
+    {
+      "number": 45,
+      "option": 3
+    },
+    {
+      "number": 46,
+      "option": 2
+    },
+    {
+      "number": 47,
+      "option": 1
+    },
+    {
+      "number": 48,
+      "option": 4
+    },
+    {
+      "number": 49,
+      "option": 3
+    },
+    {
+      "number": 50,
+      "option": 3
+    },
+    {
+      "number": 51,
+      "option": 2
+    },
+    {
+      "number": 52,
+      "option": 2
+    },
+    {
+      "number": 53,
+      "option": 2
+    },
+    {
+      "number": 54,
+      "option": 4
+    },
+    {
+      "number": 55,
+      "option": 2
+    },
+    {
+      "number": 56,
+      "option": 2
+    },
+    {
+      "number": 57,
+      "option": 4
+    },
+    {
+      "number": 58,
+      "option": 4
+    },
+    {
+      "number": 59,
+      "option": 2
+    },
+    {
+      "number": 60,
+      "option": 1
+    },
+    {
+      "number": 61,
+      "option": 4
+    },
+    {
+      "number": 62,
+      "option": 2,
+      "note": "No exact alphabetical code matches the stated pattern; selected closest 1-based option."
+    },
+    {
+      "number": 63,
+      "option": 3
+    },
+    {
+      "number": 64,
+      "option": 3
+    },
+    {
+      "number": 65,
+      "option": 3
+    },
+    {
+      "number": 66,
+      "option": 3
+    },
+    {
+      "number": 67,
+      "option": 3
+    },
+    {
+      "number": 68,
+      "option": 3
+    },
+    {
+      "number": 69,
+      "option": 2
+    },
+    {
+      "number": 70,
+      "option": 3
+    },
+    {
+      "number": 71,
+      "option": 1
+    },
+    {
+      "number": 72,
+      "option": 2
+    },
+    {
+      "number": 73,
+      "option": 1
+    },
+    {
+      "number": 74,
+      "option": 1
+    },
+    {
+      "number": 75,
+      "option": 4
+    },
+    {
+      "number": 76,
+      "option": 2
+    },
+    {
+      "number": 77,
+      "option": 2
+    },
+    {
+      "number": 78,
+      "option": 3
+    },
+    {
+      "number": 79,
+      "option": 3
+    },
+    {
+      "number": 80,
+      "option": 4
+    },
+    {
+      "number": 81,
+      "option": 4
+    },
+    {
+      "number": 82,
+      "option": 3
+    },
+    {
+      "number": 83,
+      "option": 1
+    },
+    {
+      "number": 84,
+      "option": 4
+    },
+    {
+      "number": 85,
+      "option": 1
+    },
+    {
+      "number": 86,
+      "option": 1
+    },
+    {
+      "number": 87,
+      "option": 1
+    },
+    {
+      "number": 88,
+      "option": 3
+    },
+    {
+      "number": 89,
+      "option": 4
+    },
+    {
+      "number": 90,
+      "option": 3
+    },
+    {
+      "number": 91,
+      "option": 2
+    },
+    {
+      "number": 92,
+      "option": 1
+    },
+    {
+      "number": 93,
+      "option": 1
+    },
+    {
+      "number": 94,
+      "option": 4
+    },
+    {
+      "number": 95,
+      "option": 1
+    },
+    {
+      "number": 96,
+      "option": 2
+    },
+    {
+      "number": 97,
+      "option": 1
+    },
+    {
+      "number": 98,
+      "option": 4
+    },
+    {
+      "number": 99,
+      "option": 3
+    },
+    {
+      "number": 100,
+      "option": 4
+    },
+    {
+      "number": 101,
+      "option": 1
+    },
+    {
+      "number": 102,
+      "option": 2
+    },
+    {
+      "number": 103,
+      "option": 1
+    },
+    {
+      "number": 104,
+      "option": 4
+    },
+    {
+      "number": 105,
+      "option": 4
+    },
+    {
+      "number": 106,
+      "option": 1
+    },
+    {
+      "number": 107,
+      "option": 2
+    },
+    {
+      "number": 108,
+      "option": 2
+    },
+    {
+      "number": 109,
+      "option": 2
+    },
+    {
+      "number": 110,
+      "option": 1
+    },
+    {
+      "number": 111,
+      "option": 3
+    },
+    {
+      "number": 112,
+      "option": 3
+    },
+    {
+      "number": 113,
+      "option": 2
+    },
+    {
+      "number": 114,
+      "option": 3
+    },
+    {
+      "number": 115,
+      "option": 3
+    },
+    {
+      "number": 116,
+      "option": 1
+    },
+    {
+      "number": 117,
+      "option": 2
+    },
+    {
+      "number": 118,
+      "option": 2
+    },
+    {
+      "number": 119,
+      "option": 2
+    },
+    {
+      "number": 120,
+      "option": 1
+    },
+    {
+      "number": 121,
+      "option": 2
+    },
+    {
+      "number": 122,
+      "option": 1
+    },
+    {
+      "number": 123,
+      "option": 1
+    },
+    {
+      "number": 124,
+      "option": 1
+    },
+    {
+      "number": 125,
+      "option": 2
+    },
+    {
+      "number": 126,
+      "option": 2
+    },
+    {
+      "number": 127,
+      "option": 4
+    },
+    {
+      "number": 128,
+      "option": 1
+    },
+    {
+      "number": 129,
+      "option": 1
+    },
+    {
+      "number": 130,
+      "option": 3
+    },
+    {
+      "number": 131,
+      "option": 1
+    },
+    {
+      "number": 132,
+      "option": 1
+    },
+    {
+      "number": 133,
+      "option": 3
+    },
+    {
+      "number": 134,
+      "option": 2
+    },
+    {
+      "number": 135,
+      "option": 2
+    },
+    {
+      "number": 136,
+      "option": 2
+    },
+    {
+      "number": 137,
+      "option": 1
+    },
+    {
+      "number": 138,
+      "option": 2
+    },
+    {
+      "number": 139,
+      "option": 1
+    },
+    {
+      "number": 140,
+      "option": 1
+    },
+    {
+      "number": 141,
+      "option": 2
+    },
+    {
+      "number": 142,
+      "option": 1
+    },
+    {
+      "number": 143,
+      "option": 2
+    },
+    {
+      "number": 144,
+      "option": 4
+    },
+    {
+      "number": 145,
+      "option": 1
+    },
+    {
+      "number": 146,
+      "option": 2
+    },
+    {
+      "number": 147,
+      "option": 1
+    },
+    {
+      "number": 148,
+      "option": 3
+    },
+    {
+      "number": 149,
+      "option": 1
+    },
+    {
+      "number": 150,
+      "option": 1
+    }
+  ],
+  "review_questions": [
+    62
+  ]
+}

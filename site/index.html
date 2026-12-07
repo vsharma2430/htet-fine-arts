@@ -140,11 +140,6 @@
               <div id="passage" class="passage" hidden></div>
               <div id="options" class="options-list" role="group" aria-label="Answer options"></div>
               <div id="feedback" class="feedback mt-3" role="status" hidden></div>
-              <div class="question-controls d-flex justify-content-between align-items-center mt-4">
-                <button id="previous-button" class="btn btn-outline-secondary" type="button">← Previous</button>
-                <button id="check-button" class="btn btn-primary px-4" type="button" disabled>Check answer</button>
-                <button id="next-button" class="btn btn-dark" type="button">Next →</button>
-              </div>
             </div>
           </article>
         </div>
@@ -169,6 +164,11 @@
       </section>
     </main>
     <footer class="site-footer text-center">Made with love ❤️ by Vaibhav</footer>
+    <nav id="sticky-navigation" class="sticky-navigation" aria-label="Study navigation" hidden>
+      <button id="sticky-previous-button" class="btn btn-outline-secondary" type="button">← Previous</button>
+      <button id="sticky-check-button" class="btn btn-primary" type="button" disabled>Check answer</button>
+      <button id="sticky-next-button" class="btn btn-outline-primary" type="button">Next →</button>
+    </nav>
     <script src="assets/app.js" defer></script>
   </body>
 </html>

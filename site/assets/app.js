@@ -61,9 +61,10 @@ const elements = {
   passage: document.querySelector("#passage"),
   options: document.querySelector("#options"),
   feedback: document.querySelector("#feedback"),
-  previous: document.querySelector("#previous-button"),
-  next: document.querySelector("#next-button"),
-  check: document.querySelector("#check-button"),
+  stickyNavigation: document.querySelector("#sticky-navigation"),
+  stickyPrevious: document.querySelector("#sticky-previous-button"),
+  stickyCheck: document.querySelector("#sticky-check-button"),
+  stickyNext: document.querySelector("#sticky-next-button"),
 };
 
 let papers = [];
@@ -112,6 +113,7 @@ function updateResponsiveLayout() {
 
   elements.progressPanel.hidden = mode === "revision";
   elements.revisionSidebar.hidden = mode !== "revision";
+  updateStickyNavigation();
 }
 
 mobileViewport.addEventListener("change", updateResponsiveLayout);
@@ -208,11 +210,69 @@ function saveRevisionPosition() {
 }
 
 window.addEventListener("scroll", () => {
+  updateStickyNavigation();
   if (mode !== "revision") return;
   window.clearTimeout(revisionScrollTimer);
   revisionScrollTimer = window.setTimeout(saveRevisionPosition, 150);
 }, { passive: true });
+window.addEventListener("resize", updateStickyNavigation);
 window.addEventListener("pagehide", saveRevisionPosition);
+
+function updateStickyNavigation() {
+  const isRevision = mode === "revision";
+  const target = isRevision ? elements.revisionContent : document.querySelector(".question-card");
+  elements.stickyNavigation.classList.toggle("is-revision", isRevision);
+  elements.stickyNavigation.classList.toggle("is-practice", !isRevision);
+  elements.stickyCheck.hidden = isRevision;
+
+  if (!target || (isRevision ? elements.revision.hidden : elements.practice.hidden)) {
+    elements.stickyNavigation.hidden = true;
+    return;
+  }
+
+  const start = target.getBoundingClientRect().top + window.scrollY;
+  const end = start + target.offsetHeight - window.innerHeight;
+  const atPageTop = isRevision && window.scrollY <= start;
+  const atPageBottom = isRevision && window.scrollY > 0 &&
+    window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+
+  if (isRevision) {
+    const index = visibleRevisionDocs.findIndex((entry) => entry.path === activeRevisionPath);
+    const previous = visibleRevisionDocs[index - 1];
+    const next = visibleRevisionDocs[index + 1];
+    elements.stickyPrevious.disabled = !previous;
+    elements.stickyPrevious.textContent = elements.language.value === "hindi" ? "← पिछला" : "← Previous";
+    elements.stickyPrevious.title = previous?.title || "";
+    elements.stickyNext.disabled = !next;
+    elements.stickyNext.textContent = elements.language.value === "hindi" ? "अगला →" : "Next →";
+    elements.stickyNext.title = next?.title || "";
+  } else {
+    const question = selectedQuestion();
+    const state = question && answerFor(question);
+    elements.stickyPrevious.disabled = currentIndex === 0;
+    elements.stickyNext.disabled = currentIndex === questions.length - 1;
+    elements.stickyCheck.disabled =
+      elements.showAnswers.checked || !state || !state.selected.length || state.checked;
+    elements.stickyPrevious.textContent = "← Previous";
+    elements.stickyPrevious.title = "";
+    elements.stickyNext.textContent = "Next →";
+    elements.stickyNext.title = "";
+  }
+  elements.stickyNavigation.setAttribute(
+    "aria-label",
+    isRevision
+      ? elements.language.value === "hindi" ? "रिवीजन पृष्ठ नेविगेशन" : "Revision page navigation"
+      : elements.language.value === "hindi" ? "प्रश्न नेविगेशन" : "Question navigation",
+  );
+  elements.stickyNavigation.hidden = atPageTop || atPageBottom;
+  if (elements.stickyNavigation.hidden) return;
+
+  const midpoint = start + Math.max(0, end - start) / 2;
+  elements.stickyNavigation.classList.toggle(
+    "is-at-top",
+    !isRevision && end > start && window.scrollY >= midpoint,
+  );
+}
 
 function progressKey(range = activeRange, targetMode = mode) {
   return targetMode === "mixed"
@@ -588,11 +648,8 @@ function renderQuestion() {
       ? `Unscored. ${correctText}${note}`
       : `${state.correct ? "Correct!" : "Not quite."} ${correctText}${note}`;
   }
-  elements.check.hidden = showAnswers;
-  elements.check.disabled = showAnswers || !state || !state.selected.length || state.checked;
-  elements.previous.disabled = currentIndex === 0;
-  elements.next.disabled = currentIndex === questions.length - 1;
   renderNavigation();
+  updateStickyNavigation();
 }
 
 async function loadCurrentMixedQuestion() {
@@ -887,6 +944,7 @@ async function showRevisionDocument(path, { restorePosition = false } = {}) {
     elements.revisionContent.innerHTML = window.DOMPurify.sanitize(window.marked.parse(markdown));
     prepareRevisionLinks(entry);
     renderRevisionPagination(path);
+    updateStickyNavigation();
     if (restorePosition) {
       window.requestAnimationFrame(() => {
         if (request === revisionRequest && mode === "revision") {
@@ -1030,7 +1088,7 @@ async function start() {
       if (mode !== "revision") renderQuestion();
     });
     elements.resetProgress.addEventListener("click", resetProgress);
-    elements.check.addEventListener("click", () => {
+    elements.stickyCheck.addEventListener("click", () => {
       const question = selectedQuestion();
       const state = question && answerFor(question);
       if (!question || !state || state.checked) return;
@@ -1041,8 +1099,24 @@ async function start() {
       refreshScore();
       saveCurrentProgress();
     });
-    elements.previous.addEventListener("click", () => navigateTo(currentIndex - 1));
-    elements.next.addEventListener("click", () => navigateTo(currentIndex + 1));
+    elements.stickyPrevious.addEventListener("click", () => {
+      if (mode === "revision") {
+        const index = visibleRevisionDocs.findIndex((entry) => entry.path === activeRevisionPath);
+        const previous = visibleRevisionDocs[index - 1];
+        if (previous) showRevisionDocument(previous.path);
+      } else {
+        navigateTo(currentIndex - 1);
+      }
+    });
+    elements.stickyNext.addEventListener("click", () => {
+      if (mode === "revision") {
+        const index = visibleRevisionDocs.findIndex((entry) => entry.path === activeRevisionPath);
+        const next = visibleRevisionDocs[index + 1];
+        if (next) showRevisionDocument(next.path);
+      } else {
+        navigateTo(currentIndex + 1);
+      }
+    });
     elements.shuffle.addEventListener("click", () => startMixed(true, true));
     elements.revisionContent.addEventListener("click", (event) => {
       const link = event.target.closest("a[data-revision-path]");

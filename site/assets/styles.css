@@ -132,6 +132,7 @@ h1 { margin: .35rem 0 .65rem; font-size: clamp(2rem, 5vw, 3.2rem); letter-spacin
   padding: .55rem;
   box-shadow: 0 4px 20px rgba(20, 32, 55, .18);
   backdrop-filter: blur(8px);
+  opacity: .92;
 }
 .sticky-navigation.is-at-top { top: max(1rem, env(safe-area-inset-top)); bottom: auto; }
 .sticky-navigation.is-practice { grid-template-columns: repeat(3, minmax(0, 1fr)); }

@@ -1,17 +1,17 @@
 {
-  "source_file": "2019-2-A.json",
+  "source_file": "2019-2-A.pdf",
   "year": "2019",
   "level": "2",
   "set": "A",
-  "answer_source": "AI-generated; verify against official key",
+  "answer_source": "AI-generated answer key based on HTET 2019 Level 2 (TGT Fine Arts) Set A question paper; verify against the official BSEH answer key.",
   "answers": [
     {
       "number": 1,
-      "option": 2
+      "option": 3
     },
     {
       "number": 2,
-      "option": 3
+      "option": 1
     },
     {
       "number": 3,
@@ -79,7 +79,7 @@
     },
     {
       "number": 19,
-      "option": 1
+      "option": 2
     },
     {
       "number": 20,
@@ -95,11 +95,11 @@
     },
     {
       "number": 23,
-      "option": 2
+      "option": 3
     },
     {
       "number": 24,
-      "option": 3
+      "option": 2
     },
     {
       "number": 25,
@@ -115,7 +115,7 @@
     },
     {
       "number": 28,
-      "option": 4
+      "option": 3
     },
     {
       "number": 29,
@@ -131,15 +131,15 @@
     },
     {
       "number": 32,
-      "option": 3
-    },
-    {
-      "number": 33,
       "option": 4
     },
     {
-      "number": 34,
+      "number": 33,
       "option": 2
+    },
+    {
+      "number": 34,
+      "option": 1
     },
     {
       "number": 35,
@@ -159,7 +159,7 @@
     },
     {
       "number": 39,
-      "option": 3
+      "option": 2
     },
     {
       "number": 40,
@@ -195,7 +195,7 @@
     },
     {
       "number": 48,
-      "option": 4
+      "option": 1
     },
     {
       "number": 49,
@@ -219,15 +219,15 @@
     },
     {
       "number": 54,
-      "option": 1
+      "option": 2
     },
     {
       "number": 55,
-      "option": 4
+      "option": 3
     },
     {
       "number": 56,
-      "option": 2
+      "option": 4
     },
     {
       "number": 57,
@@ -235,7 +235,7 @@
     },
     {
       "number": 58,
-      "option": 1
+      "option": 3
     },
     {
       "number": 59,
@@ -247,11 +247,11 @@
     },
     {
       "number": 61,
-      "option": 1
+      "option": 3
     },
     {
       "number": 62,
-      "option": 2
+      "option": 3
     },
     {
       "number": 63,
@@ -283,7 +283,7 @@
     },
     {
       "number": 70,
-      "option": 1
+      "option": 3
     },
     {
       "number": 71,
@@ -331,11 +331,11 @@
     },
     {
       "number": 82,
-      "option": 1
+      "option": 3
     },
     {
       "number": 83,
-      "option": 2
+      "option": 1
     },
     {
       "number": 84,
@@ -343,19 +343,19 @@
     },
     {
       "number": 85,
-      "option": 4
+      "option": 3
     },
     {
       "number": 86,
-      "option": 1
+      "option": 2
     },
     {
       "number": 87,
-      "option": 4
+      "option": 2
     },
     {
       "number": 88,
-      "option": 4
+      "option": 1
     },
     {
       "number": 89,
@@ -363,7 +363,7 @@
     },
     {
       "number": 90,
-      "option": 3
+      "option": 2
     },
     {
       "number": 91,
@@ -379,7 +379,7 @@
     },
     {
       "number": 94,
-      "option": 1
+      "option": 2
     },
     {
       "number": 95,
@@ -407,7 +407,7 @@
     },
     {
       "number": 101,
-      "option": 1
+      "option": 4
     },
     {
       "number": 102,
@@ -427,7 +427,7 @@
     },
     {
       "number": 106,
-      "option": 4
+      "option": 1
     },
     {
       "number": 107,
@@ -439,7 +439,7 @@
     },
     {
       "number": 109,
-      "option": 2
+      "option": 1
     },
     {
       "number": 110,
@@ -451,15 +451,15 @@
     },
     {
       "number": 112,
-      "option": 4
+      "option": 3
     },
     {
       "number": 113,
-      "option": 2
+      "option": 1
     },
     {
       "number": 114,
-      "option": 1
+      "option": 3
     },
     {
       "number": 115,
@@ -467,39 +467,39 @@
     },
     {
       "number": 116,
-      "option": 3
-    },
-    {
-      "number": 117,
-      "option": 1
-    },
-    {
-      "number": 118,
       "option": 4
     },
     {
+      "number": 117,
+      "option": 2
+    },
+    {
+      "number": 118,
+      "option": 3
+    },
+    {
       "number": 119,
-      "option": 2
-    },
-    {
-      "number": 120,
-      "option": 2
-    },
-    {
-      "number": 121,
-      "option": 2
-    },
-    {
-      "number": 122,
       "option": 1
     },
     {
-      "number": 123,
+      "number": 120,
+      "option": 4
+    },
+    {
+      "number": 121,
       "option": 3
     },
     {
+      "number": 122,
+      "option": 4
+    },
+    {
+      "number": 123,
+      "option": 2
+    },
+    {
       "number": 124,
-      "option": 3
+      "option": 1
     },
     {
       "number": 125,
@@ -507,43 +507,43 @@
     },
     {
       "number": 126,
-      "option": 4
-    },
-    {
-      "number": 127,
-      "option": 4
-    },
-    {
-      "number": 128,
       "option": 3
     },
     {
-      "number": 129,
-      "option": 4
-    },
-    {
-      "number": 130,
-      "option": 4
-    },
-    {
-      "number": 131,
-      "option": 4
-    },
-    {
-      "number": 132,
-      "option": 4
-    },
-    {
-      "number": 133,
-      "option": 2
-    },
-    {
-      "number": 134,
+      "number": 127,
       "option": 1
     },
     {
-      "number": 135,
+      "number": 128,
       "option": 4
+    },
+    {
+      "number": 129,
+      "option": 2
+    },
+    {
+      "number": 130,
+      "option": 2
+    },
+    {
+      "number": 131,
+      "option": 2
+    },
+    {
+      "number": 132,
+      "option": 1
+    },
+    {
+      "number": 133,
+      "option": 3
+    },
+    {
+      "number": 134,
+      "option": 3
+    },
+    {
+      "number": 135,
+      "option": 1
     },
     {
       "number": 136,
@@ -551,7 +551,7 @@
     },
     {
       "number": 137,
-      "option": 2
+      "option": 4
     },
     {
       "number": 138,
@@ -563,7 +563,7 @@
     },
     {
       "number": 140,
-      "option": 3
+      "option": 4
     },
     {
       "number": 141,
@@ -575,11 +575,11 @@
     },
     {
       "number": 143,
-      "option": 1
+      "option": 2
     },
     {
       "number": 144,
-      "option": 2
+      "option": 1
     },
     {
       "number": 145,
@@ -595,11 +595,11 @@
     },
     {
       "number": 148,
-      "option": 4
+      "option": 2
     },
     {
       "number": 149,
-      "option": 3
+      "option": 4
     },
     {
       "number": 150,
@@ -607,13 +607,10 @@
     }
   ],
   "review_questions": [
-    19,
-    28,
-    37,
-    38,
-    43,
-    70,
-    73,
-    102
+    34,
+    52,
+    108,
+    116,
+    130
   ]
 }

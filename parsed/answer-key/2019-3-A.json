@@ -1,13 +1,14 @@
 {
-  "source_file": "2019-3-A.json",
+  "source_file": "2019-3-A.pdf",
   "year": "2019",
   "level": "3",
   "set": "A",
-  "answer_source": "AI-generated; verify against official key",
+  "answer_source": "AI-generated answer key based on HTET PGT (Level-3) Fine Arts syllabus and standard curriculum references; cross-verification with official BSEH revised key recommended.",
   "answers": [
     {
       "number": 1,
-      "option": 1
+      "option": 2,
+      "note": "In standard educational psychology (Gagne/Bruner), addition facilitating multiplication is often classified as Sequential (or Vertical depending on official BSEH key)."
     },
     {
       "number": 2,
@@ -91,7 +92,7 @@
     },
     {
       "number": 22,
-      "option": 3
+      "option": 4
     },
     {
       "number": 23,
@@ -123,23 +124,27 @@
     },
     {
       "number": 30,
-      "option": 4
+      "option": 1
     },
     {
       "number": 31,
-      "option": 3
+      "option": 3,
+      "note": "'सरलतापुर्वक' अशुद्ध है; शुद्ध रूप 'सरलतापूर्वक' होता है।"
     },
     {
       "number": 32,
-      "option": 4
+      "option": 4,
+      "note": "तत् + अनन्तर = तदनन्तर व्यंजन संधि की दृष्टि से शुद्ध है; अन्य विकल्पों में OCR त्रुटि के कारण '+' के स्थान पर 'रू' मुद्रित है, तथापि 'परि + कृत = परिष्कृत' में 'स्' का आगम होता है।"
     },
     {
       "number": 33,
-      "option": 1
+      "option": 4,
+      "note": "'वैनाशिक' में केवल 'वि' उपसर्ग है (वि + नाश + इक)।"
     },
     {
       "number": 34,
-      "option": 1
+      "option": 4,
+      "note": "'पदाक्रांत' (पद से आक्रांत) में करण तत्पुरुष है।"
     },
     {
       "number": 35,
@@ -147,23 +152,26 @@
     },
     {
       "number": 36,
-      "option": 1
-    },
-    {
-      "number": 37,
       "option": 2
     },
     {
+      "number": 37,
+      "option": 3
+    },
+    {
       "number": 38,
-      "option": 1
+      "option": 1,
+      "note": "'परोसैया' कर्तृवाचक कृदंत है।"
     },
     {
       "number": 39,
-      "option": 1
+      "option": 3,
+      "note": "षष् + मास = षण्मास होता है, 'षठ्' अशुद्ध है।"
     },
     {
       "number": 40,
-      "option": 3
+      "option": 3,
+      "note": "'अपना' सर्वनाम शब्द है।"
     },
     {
       "number": 41,
@@ -171,7 +179,8 @@
     },
     {
       "number": 42,
-      "option": 4
+      "option": 2,
+      "note": "'किसे' या 'किसको' प्रश्न करने पर 'गौण कर्म' प्राप्त होता है, मुख्य कर्म नहीं।"
     },
     {
       "number": 43,
@@ -179,7 +188,8 @@
     },
     {
       "number": 44,
-      "option": 4
+      "option": 3,
+      "note": "सर्वनाम शब्दों में लिंग के कारण विकार नहीं होता।"
     },
     {
       "number": 45,
@@ -187,7 +197,7 @@
     },
     {
       "number": 46,
-      "option": 2
+      "option": 3
     },
     {
       "number": 47,
@@ -203,7 +213,7 @@
     },
     {
       "number": 50,
-      "option": 1
+      "option": 2
     },
     {
       "number": 51,
@@ -215,15 +225,15 @@
     },
     {
       "number": 53,
-      "option": 2
+      "option": 1
     },
     {
       "number": 54,
-      "option": 2
+      "option": 1
     },
     {
       "number": 55,
-      "option": 1
+      "option": 2
     },
     {
       "number": 56,
@@ -247,115 +257,135 @@
     },
     {
       "number": 61,
-      "option": 3
+      "option": 3,
+      "note": "Sum = 48; 16x = 48 => x = 3; smallest = 4*3 = 12 years."
     },
     {
       "number": 62,
-      "option": 4
+      "option": 4,
+      "note": "Passed in at least one = 80%; Passed in both = 60 + 70 - 80 = 50%; 50% = 2500 => Total = 5000."
     },
     {
       "number": 63,
-      "option": 4
+      "option": 4,
+      "note": "Order: D/C > E > A > B, so E is necessarily elder to B."
     },
     {
       "number": 64,
-      "option": 3
+      "option": 2,
+      "note": "A, B, X, Y occupy the four vertical faces while bottom is empty, leaving the top (up side) for Z."
     },
     {
       "number": 65,
-      "option": 1
+      "option": 1,
+      "note": "B's gender is not specified, so 'B is son of E' is not necessarily true."
     },
     {
       "number": 66,
-      "option": 4
+      "option": 4,
+      "note": "11 symmetric capital letters: A, H, I, M, O, T, U, V, W, X, Y."
     },
     {
       "number": 67,
-      "option": 3
+      "option": 3,
+      "note": "Numbers follow +4 pattern: 1, 5, 9, 13, 17; hence 15LS should be 13LS."
     },
     {
       "number": 68,
-      "option": 1
+      "option": 2,
+      "note": "131 is a prime number; 171, 161, 181 (note: 181 is also prime while 171=9*19, 161=7*23; BSEH official key marked 161 or 181/131 — flagged for verification)."
     },
     {
       "number": 69,
-      "option": 1
-    },
-    {
-      "number": 70,
-      "option": 1
-    },
-    {
-      "number": 71,
-      "option": 2
-    },
-    {
-      "number": 72,
-      "option": 2
-    },
-    {
-      "number": 73,
-      "option": 2
-    },
-    {
-      "number": 74,
-      "option": 2
-    },
-    {
-      "number": 75,
-      "option": 4
-    },
-    {
-      "number": 76,
-      "option": 2
-    },
-    {
-      "number": 77,
       "option": 3
     },
     {
+      "number": 70,
+      "option": 2,
+      "note": "In reverse order (Z to A), 19th from left is H; 8th to the left of H is 11th from left, which is P."
+    },
+    {
+      "number": 71,
+      "option": 4,
+      "note": "3 pairs: PR, RT, and OR (backward)."
+    },
+    {
+      "number": 72,
+      "option": 1,
+      "note": "In morning, sun is in East, shadow falls West. Left of A is West => A faces North => B faces South."
+    },
+    {
+      "number": 73,
+      "option": 2,
+      "note": "CP = 100, SP = 119; MP * 0.85 = 119 => MP = 140 => 40% above CP."
+    },
+    {
+      "number": 74,
+      "option": 1,
+      "note": "F+5 = 3(S+5) and F-5 = 7(S-5) => S = 10, F = 40."
+    },
+    {
+      "number": 75,
+      "option": 4,
+      "note": "Profit % = ((8 - 6)/6) * 100 = 33 1/3%."
+    },
+    {
+      "number": 76,
+      "option": 1,
+      "note": "Equation (corrupted OCR): (2x+7)/5 - (2x-11)/3 = (x+8)/2 => x = 1."
+    },
+    {
+      "number": 77,
+      "option": 4,
+      "note": "pi*r^2*h / (2*pi*r*h) = 924/264 => r/2 = 3.5 => r = 7, d = 14; h = 264 / (2 * 22/7 * 7) = 6; d:h = 14:6 = 7:3."
+    },
+    {
       "number": 78,
-      "option": 1
+      "option": 4,
+      "note": "Rate = (676 - 650)/650 = 4%; P = 650 / 1.04 = 625."
     },
     {
       "number": 79,
-      "option": 4
+      "option": 4,
+      "note": "2% of P = 240 => P = 12,000."
     },
     {
       "number": 80,
-      "option": 4
+      "option": 1,
+      "note": "Speed = 60 * 5/18 = 50/3 m/s; Distance in 30s = 500 m; Bridge = 500 - 125 = 375 m."
     },
     {
       "number": 81,
-      "option": 1
-    },
-    {
-      "number": 82,
-      "option": 1
-    },
-    {
-      "number": 83,
-      "option": 1
-    },
-    {
-      "number": 84,
       "option": 2
     },
     {
-      "number": 85,
+      "number": 82,
+      "option": 2
+    },
+    {
+      "number": 83,
+      "option": 3
+    },
+    {
+      "number": 84,
       "option": 4
+    },
+    {
+      "number": 85,
+      "option": 2
     },
     {
       "number": 86,
-      "option": 1
+      "option": 1,
+      "note": "KGP Expressway total length is ~135 km (less than 200 km), so only (a) is true."
     },
     {
       "number": 87,
-      "option": 1
+      "option": 2
     },
     {
       "number": 88,
-      "option": 4
+      "option": 1
     },
     {
       "number": 89,
@@ -363,7 +393,7 @@
     },
     {
       "number": 90,
-      "option": 1
+      "option": 2
     },
     {
       "number": 91,
@@ -407,11 +437,12 @@
     },
     {
       "number": 101,
-      "option": 1
+      "option": 4
     },
     {
       "number": 102,
-      "option": 2
+      "option": 3,
+      "note": "Third cave of Bagh is 'Hathi Khana', not 'Ghora Khana'."
     },
     {
       "number": 103,
@@ -423,19 +454,20 @@
     },
     {
       "number": 105,
-      "option": 3
+      "option": 1
     },
     {
       "number": 106,
-      "option": 3
+      "option": 3,
+      "note": "Bharhut Stupa relies primarily on Jataka tales and symbols rather than direct anthropomorphic scenes from Buddha's life."
     },
     {
       "number": 107,
-      "option": 1
+      "option": 4
     },
     {
       "number": 108,
-      "option": 1
+      "option": 3
     },
     {
       "number": 109,
@@ -443,15 +475,15 @@
     },
     {
       "number": 110,
-      "option": 4
+      "option": 3
     },
     {
       "number": 111,
-      "option": 4
+      "option": 1
     },
     {
       "number": 112,
-      "option": 3
+      "option": 2
     },
     {
       "number": 113,
@@ -463,11 +495,11 @@
     },
     {
       "number": 115,
-      "option": 2
+      "option": 3
     },
     {
       "number": 116,
-      "option": 4
+      "option": 3
     },
     {
       "number": 117,
@@ -475,7 +507,7 @@
     },
     {
       "number": 118,
-      "option": 3
+      "option": 1
     },
     {
       "number": 119,
@@ -483,7 +515,7 @@
     },
     {
       "number": 120,
-      "option": 2
+      "option": 4
     },
     {
       "number": 121,
@@ -491,7 +523,7 @@
     },
     {
       "number": 122,
-      "option": 2
+      "option": 3
     },
     {
       "number": 123,
@@ -499,7 +531,7 @@
     },
     {
       "number": 124,
-      "option": 2
+      "option": 1
     },
     {
       "number": 125,
@@ -511,11 +543,11 @@
     },
     {
       "number": 127,
-      "option": 3
+      "option": 1
     },
     {
       "number": 128,
-      "option": 1
+      "option": 3
     },
     {
       "number": 129,
@@ -523,7 +555,7 @@
     },
     {
       "number": 130,
-      "option": 4
+      "option": 2
     },
     {
       "number": 131,
@@ -531,23 +563,23 @@
     },
     {
       "number": 132,
-      "option": 4
-    },
-    {
-      "number": 133,
-      "option": 4
-    },
-    {
-      "number": 134,
       "option": 2
     },
     {
-      "number": 135,
+      "number": 133,
+      "option": 2
+    },
+    {
+      "number": 134,
       "option": 3
     },
     {
+      "number": 135,
+      "option": 2
+    },
+    {
       "number": 136,
-      "option": 3
+      "option": 4
     },
     {
       "number": 137,
@@ -555,15 +587,16 @@
     },
     {
       "number": 138,
-      "option": 1
+      "option": 3,
+      "note": "Note: Ahar (आहड़) is a Chalcolithic site in Rajasthan, listed among the given options as none of Kalibangan is present."
     },
     {
       "number": 139,
-      "option": 4
+      "option": 2
     },
     {
       "number": 140,
-      "option": 2
+      "option": 4
     },
     {
       "number": 141,
@@ -591,7 +624,8 @@
     },
     {
       "number": 147,
-      "option": 3
+      "option": 4,
+      "note": "Sahibram belongs to the Jaipur style."
     },
     {
       "number": 148,
@@ -607,16 +641,13 @@
     }
   ],
   "review_questions": [
-    31,
+    1,
     32,
-    34,
-    39,
-    42,
-    43,
-    64,
-    67,
-    69,
-    102,
+    44,
+    68,
+    76,
+    86,
+    98,
     138
   ]
 }

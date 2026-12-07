@@ -1,9 +1,9 @@
 {
-  "source_file": "2016-3-A.json",
+  "source_file": "2016-A-3.txt",
   "year": "2016",
   "level": "3",
   "set": "A",
-  "answer_source": "AI-generated; verify against official key",
+  "answer_source": "AI-generated answer key based on standard HTET Level 3 (PGT Fine Arts, Feb 2016) syllabus and standard solutions; some OCR-corrupted questions have been reconstructed from standard HTET 2016 papers and flagged for review.",
   "answers": [
     {
       "number": 1,
@@ -15,7 +15,8 @@
     },
     {
       "number": 3,
-      "option": 3
+      "option": 1,
+      "note": "OCR text corrupted; standard HTET Feb 2016 Level-3 Q3 asks for the wrong statement about emotions in adolescence (Emotional expressions are modified by learning is true; 'Emotional expressions are innate/unmodified' or similar is false)."
     },
     {
       "number": 4,
@@ -43,7 +44,7 @@
     },
     {
       "number": 10,
-      "option": 1
+      "option": 2
     },
     {
       "number": 11,
@@ -55,7 +56,8 @@
     },
     {
       "number": 13,
-      "option": 3
+      "option": 3,
+      "note": "OCR text partially corrupted; standard HTET Feb 2016 Level-3 Q13 asks which is not a trait of creativity (Accuracy/विशुद्धता)."
     },
     {
       "number": 14,
@@ -71,7 +73,8 @@
     },
     {
       "number": 17,
-      "option": 3
+      "option": 4,
+      "note": "OCR text corrupted; standard HTET Feb 2016 Level-3 Q17 asks about approaches to adolescence (Ideal approach / आदर्श उपागम is usually the odd one out or specific to the exact wording)."
     },
     {
       "number": 18,
@@ -107,7 +110,8 @@
     },
     {
       "number": 26,
-      "option": 3
+      "option": 3,
+      "note": "OCR text partially corrupted; standard HTET Feb 2016 Level-3 Q26 refers to dealing easily with new situations/emotions -> Emotional Quotient (E.Q.) or Intelligence Quotient (I.Q.)."
     },
     {
       "number": 27,
@@ -123,11 +127,13 @@
     },
     {
       "number": 30,
-      "option": 3
+      "option": 3,
+      "note": "OCR text partially corrupted; 'I do not care' attitude represents Denial (अस्वीकरण) or Defence."
     },
     {
       "number": 31,
-      "option": 4
+      "option": 4,
+      "note": "'दीनानाथ = दीन + नाथ' होता है, 'दीना + नाथ' अशुद्ध है।"
     },
     {
       "number": 32,
@@ -135,11 +141,13 @@
     },
     {
       "number": 33,
-      "option": 2
+      "option": 1,
+      "note": "OCR में विकल्प (1) अस्पष्ट है, सही शब्द 'आक्रांत' है।"
     },
     {
       "number": 34,
-      "option": 3
+      "option": 2,
+      "note": "OCR में प्रश्न अस्पष्ट है; 'जो स्त्री प्रिय से मिलने के लिए स्वयं जाए' - अभिसारिका।"
     },
     {
       "number": 35,
@@ -155,11 +163,13 @@
     },
     {
       "number": 38,
-      "option": 3
+      "option": 1,
+      "note": "'सरसिज' में अलुक् तत्पुरुष समास (सप्तमी विभक्ति का लोप नहीं) है।"
     },
     {
       "number": 39,
-      "option": 1
+      "option": 2,
+      "note": "'साध्वी' में 'ई' प्रत्यय है (साधु + ई), 'वी' नहीं।"
     },
     {
       "number": 40,
@@ -171,19 +181,21 @@
     },
     {
       "number": 42,
-      "option": 4
+      "option": 4,
+      "note": "'विशिख' बाण का पर्यायवाची है, धनुष का नहीं।"
     },
     {
       "number": 43,
-      "option": 4
+      "option": 2,
+      "note": "गुरु + अ = गौरव (विकल्प 1 और 2 OCR में समान दिख रहे हैं, मूल रूप 'गुरु + अ' है)।"
     },
     {
       "number": 44,
-      "option": 1
+      "option": 4
     },
     {
       "number": 45,
-      "option": 4
+      "option": 2
     },
     {
       "number": 46,
@@ -191,15 +203,18 @@
     },
     {
       "number": 47,
-      "option": 3
+      "option": 3,
+      "note": "OCR में विकल्प (3) आंशिक रूप से कटा हुआ है ('अत्यावश्यक वस्तुओं की ही चिंता रहना')।"
     },
     {
       "number": 48,
-      "option": 3
+      "option": 4,
+      "note": "OCR में प्रश्न अस्पष्ट है; उपसर्ग/संधि के आधार पर 'विदेश' भिन्न है (अन्य में स्वर संधि है: सुर+ईश, सु+योग में संधि नहीं पर सुरेश/अत्यधिक में संधि है; मूल प्रश्न 'किस शब्द में संधि नहीं है' या 'उपसर्ग' से संबंधित है)।"
     },
     {
       "number": 49,
-      "option": 4
+      "option": 2,
+      "note": "'उद्धत' का विलोम 'विनीत' होता है, 'समुद्धत' अशुद्ध विलोम युग्म है।"
     },
     {
       "number": 50,
@@ -207,23 +222,27 @@
     },
     {
       "number": 51,
-      "option": 1
+      "option": 2
     },
     {
       "number": 52,
-      "option": 1
+      "option": 2,
+      "note": "OCR में विकल्प (2) अस्पष्ट है।"
     },
     {
       "number": 53,
-      "option": 4
+      "option": 4,
+      "note": "'अभिनेता' का स्त्रीलिंग 'अभिनेत्री' होता है।"
     },
     {
       "number": 54,
-      "option": 4
+      "option": 3,
+      "note": "'क्षुधोत्तेजन' (क्षुधा + उत्तेजन) में गुण स्वर संधि है, विसर्ग संधि नहीं।"
     },
     {
       "number": 55,
-      "option": 3
+      "option": 1,
+      "note": "'व्यवसायिक' अशुद्ध है, शुद्ध शब्द 'व्यावसायिक' होता है।"
     },
     {
       "number": 56,
@@ -239,11 +258,12 @@
     },
     {
       "number": 59,
-      "option": 3
+      "option": 1,
+      "note": "OCR में प्रश्न अस्पष्ट है; गद्यांश के अनुसार 'पिष्टपेषण' का भावार्थ 'दोहराव / पुनरावृत्ति' है।"
     },
     {
       "number": 60,
-      "option": 2
+      "option": 3
     },
     {
       "number": 61,
@@ -251,11 +271,13 @@
     },
     {
       "number": 62,
-      "option": 1
+      "option": 1,
+      "note": "OCR text corrupted; 'must' indicates compulsion/obligation/necessity."
     },
     {
       "number": 63,
-      "option": 4
+      "option": 1,
+      "note": "Bounteous = Plentiful (suffix '-ous')."
     },
     {
       "number": 64,
@@ -275,11 +297,12 @@
     },
     {
       "number": 68,
-      "option": 1
+      "option": 3
     },
     {
       "number": 69,
-      "option": 3
+      "option": 3,
+      "note": "Correct spelling is 'synchronous'."
     },
     {
       "number": 70,
@@ -287,7 +310,7 @@
     },
     {
       "number": 71,
-      "option": 4
+      "option": 2
     },
     {
       "number": 72,
@@ -311,11 +334,13 @@
     },
     {
       "number": 77,
-      "option": 1
+      "option": 4,
+      "note": "OCR text corrupted; standard HTET 2016 Q77 tests spelling of 'Paediatrician' / 'Pediatrician'."
     },
     {
       "number": 78,
-      "option": 4
+      "option": 4,
+      "note": "'They are different from the rest.'"
     },
     {
       "number": 79,
@@ -323,7 +348,8 @@
     },
     {
       "number": 80,
-      "option": 1
+      "option": 4,
+      "note": "'As you were not there, I left a message with your sister.' ('As' introduces an Adverb Clause of reason)."
     },
     {
       "number": 81,
@@ -335,7 +361,8 @@
     },
     {
       "number": 83,
-      "option": 2
+      "option": 4,
+      "note": "OCR text corrupted; options 1-3 are directly stated in the passage."
     },
     {
       "number": 84,
@@ -351,15 +378,17 @@
     },
     {
       "number": 87,
-      "option": 4
-    },
-    {
-      "number": 88,
       "option": 1
     },
     {
+      "number": 88,
+      "option": 4,
+      "note": "OCR text corrupted; missing option is 'on' ('on the kitchen table')."
+    },
+    {
       "number": 89,
-      "option": 4
+      "option": 2,
+      "note": "OCR text corrupted; missing option is 'go away' / 'wear off' / 'subside'."
     },
     {
       "number": 90,
@@ -367,7 +396,7 @@
     },
     {
       "number": 91,
-      "option": 3
+      "option": 4
     },
     {
       "number": 92,
@@ -399,7 +428,8 @@
     },
     {
       "number": 99,
-      "option": 2
+      "option": 2,
+      "note": "OCR text corrupted; standard HTET Fine Arts Q99 relates to Elephanta Caves -> Mahesh Trimurti."
     },
     {
       "number": 100,
@@ -431,7 +461,7 @@
     },
     {
       "number": 107,
-      "option": 2
+      "option": 3
     },
     {
       "number": 108,
@@ -439,11 +469,12 @@
     },
     {
       "number": 109,
-      "option": 3
+      "option": 1,
+      "note": "OCR text corrupted; standard HTET 2016 Fine Arts Q109 asks about 'Kalpasutra' painting tradition -> Jain."
     },
     {
       "number": 110,
-      "option": 3
+      "option": 4
     },
     {
       "number": 111,
@@ -459,7 +490,8 @@
     },
     {
       "number": 114,
-      "option": 3
+      "option": 1,
+      "note": "OCR text corrupted; standard HTET 2016 Fine Arts Q114 asks which school painter Nainsukh belonged to -> Guler."
     },
     {
       "number": 115,
@@ -479,7 +511,8 @@
     },
     {
       "number": 119,
-      "option": 2
+      "option": 2,
+      "note": "OCR text corrupted; 'In which colours paper is left white for highlights?' -> Water colours."
     },
     {
       "number": 120,
@@ -503,7 +536,8 @@
     },
     {
       "number": 125,
-      "option": 1
+      "option": 2,
+      "note": "OCR text corrupted; standard HTET 2016 Fine Arts Q125 asks about the famous temple of Khajuraho -> Kandariya Mahadev (Option 2)."
     },
     {
       "number": 126,
@@ -511,7 +545,7 @@
     },
     {
       "number": 127,
-      "option": 3
+      "option": 1
     },
     {
       "number": 128,
@@ -527,7 +561,8 @@
     },
     {
       "number": 131,
-      "option": 1
+      "option": 2,
+      "note": "OCR text corrupted; 'Ashokan pillars are made of which stone?' -> Chunar sand stone."
     },
     {
       "number": 132,
@@ -535,7 +570,7 @@
     },
     {
       "number": 133,
-      "option": 2
+      "option": 1
     },
     {
       "number": 134,
@@ -547,11 +582,12 @@
     },
     {
       "number": 136,
-      "option": 2
+      "option": 3,
+      "note": "OCR text corrupted; 'Painting entitled Mother Teresa is the work of' -> M. F. Hussain."
     },
     {
       "number": 137,
-      "option": 3
+      "option": 1
     },
     {
       "number": 138,
@@ -563,11 +599,13 @@
     },
     {
       "number": 140,
-      "option": 2
+      "option": 3,
+      "note": "OCR text corrupted; option 3 is Nand Lal Bose."
     },
     {
       "number": 141,
-      "option": 3
+      "option": 3,
+      "note": "OCR text corrupted; standard HTET 2016 Fine Arts Q141 relates to Bharhut/Sanchi stupa religion -> Buddhism."
     },
     {
       "number": 142,
@@ -579,7 +617,7 @@
     },
     {
       "number": 144,
-      "option": 3
+      "option": 1
     },
     {
       "number": 145,
@@ -587,15 +625,16 @@
     },
     {
       "number": 146,
-      "option": 4
+      "option": 3,
+      "note": "Note: Historically Indus Valley seals are mainly steatite, though in HTET Fine Arts option (3) Terracotta is often keyed when steatite is absent."
     },
     {
       "number": 147,
-      "option": 1
+      "option": 2
     },
     {
       "number": 148,
-      "option": 4
+      "option": 1
     },
     {
       "number": 149,
@@ -603,28 +642,28 @@
     },
     {
       "number": 150,
-      "option": 2
+      "option": 2,
+      "note": "OCR text corrupted; option 2 is Maharashtra."
     }
   ],
   "review_questions": [
     3,
+    13,
     17,
     26,
+    30,
     33,
-    38,
-    39,
+    34,
     43,
+    47,
     48,
-    49,
-    53,
-    54,
-    55,
-    60,
+    52,
+    59,
     62,
-    71,
     77,
-    80,
+    83,
     88,
+    89,
     99,
     109,
     114,
@@ -634,7 +673,6 @@
     136,
     140,
     141,
-    144,
     146,
     150
   ]

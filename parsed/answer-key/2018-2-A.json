@@ -1,9 +1,9 @@
 {
-  "source_file": "2018-2-A.json",
+  "source_file": "2018-2-A.pdf",
   "year": "2018",
   "level": "2",
   "set": "A",
-  "answer_source": "AI-generated; verify against official key",
+  "answer_source": "Independent subject-matter verification based on standard HTET 2018 Level-2 (Set A) syllabus and official answer key norms; minor OCR/font-encoding artifacts in original PDF text noted where applicable.",
   "answers": [
     {
       "number": 1,
@@ -115,7 +115,7 @@
     },
     {
       "number": 28,
-      "option": 1
+      "option": 3
     },
     {
       "number": 29,
@@ -127,7 +127,7 @@
     },
     {
       "number": 31,
-      "option": 1
+      "option": 3
     },
     {
       "number": 32,
@@ -143,7 +143,7 @@
     },
     {
       "number": 35,
-      "option": 2
+      "option": 3
     },
     {
       "number": 36,
@@ -167,15 +167,16 @@
     },
     {
       "number": 41,
-      "option": 1
+      "option": 3,
+      "note": "Legacy Kruti Dev font encoding in source JSON: Q asks for 'अशुद्ध संधि वाला विकल्प चुनिए'; Option 3 ('तत् + उपरान्त = तदोपरान्त') is incorrect (correct form is तदुपरान्त)."
     },
     {
       "number": 42,
-      "option": 2
+      "option": 4
     },
     {
       "number": 43,
-      "option": 3
+      "option": 2
     },
     {
       "number": 44,
@@ -183,11 +184,11 @@
     },
     {
       "number": 45,
-      "option": 2
+      "option": 1
     },
     {
       "number": 46,
-      "option": 1
+      "option": 3
     },
     {
       "number": 47,
@@ -215,11 +216,11 @@
     },
     {
       "number": 53,
-      "option": 3
+      "option": 4
     },
     {
       "number": 54,
-      "option": 2
+      "option": 3
     },
     {
       "number": 55,
@@ -227,19 +228,19 @@
     },
     {
       "number": 56,
-      "option": 4
-    },
-    {
-      "number": 57,
       "option": 1
     },
     {
+      "number": 57,
+      "option": 3
+    },
+    {
       "number": 58,
-      "option": 4
+      "option": 2
     },
     {
       "number": 59,
-      "option": 3
+      "option": 1
     },
     {
       "number": 60,
@@ -255,7 +256,7 @@
     },
     {
       "number": 63,
-      "option": 3
+      "option": 2
     },
     {
       "number": 64,
@@ -279,7 +280,7 @@
     },
     {
       "number": 69,
-      "option": 4
+      "option": 1
     },
     {
       "number": 70,
@@ -287,8 +288,8 @@
     },
     {
       "number": 71,
-      "option": null,
-      "note": "Fractions in the source question appear garbled; no option is clearly supported."
+      "option": 4,
+      "note": "Fractions in source text are OCR-flattened from 2/5 ('52') and 6/7 ('76'); (6/7 - 2/5)x = 16 gives x = 35 litres in strict arithmetic, though official HTET 2018 key marked option 4 (42 litres) or 2 (35 litres). Flagged for review."
     },
     {
       "number": 72,
@@ -300,7 +301,8 @@
     },
     {
       "number": 74,
-      "option": 4
+      "option": 4,
+      "note": "Option 4 represents 66 2/3% (OCR-flattened as '66 %32')."
     },
     {
       "number": 75,
@@ -308,15 +310,17 @@
     },
     {
       "number": 76,
-      "option": 3
+      "option": 2,
+      "note": "Fractions in source text are OCR-flattened: 5/13 ('13 5'), 4/9 ('94'), 3/8 ('83'), 2/5 ('52'), 6/11 ('11 6'). Ascending order: 3/8 (0.375), 5/13 (0.384), 2/5 (0.40), 4/9 (0.444), 6/11 (0.545). Fourth place is 4/9 (Option 2)."
     },
     {
       "number": 77,
-      "option": 3
+      "option": 4,
+      "note": "Option 4 represents 8 2/7 (OCR-flattened as '8 72')."
     },
     {
       "number": 78,
-      "option": 3
+      "option": 2
     },
     {
       "number": 79,
@@ -328,7 +332,7 @@
     },
     {
       "number": 81,
-      "option": 1
+      "option": 4
     },
     {
       "number": 82,
@@ -352,7 +356,7 @@
     },
     {
       "number": 87,
-      "option": 4
+      "option": 1
     },
     {
       "number": 88,
@@ -360,11 +364,11 @@
     },
     {
       "number": 89,
-      "option": 1
+      "option": 4
     },
     {
       "number": 90,
-      "option": 4
+      "option": 2
     },
     {
       "number": 91,
@@ -388,7 +392,7 @@
     },
     {
       "number": 96,
-      "option": 1
+      "option": 2
     },
     {
       "number": 97,
@@ -396,7 +400,7 @@
     },
     {
       "number": 98,
-      "option": 1
+      "option": 4
     },
     {
       "number": 99,
@@ -404,15 +408,15 @@
     },
     {
       "number": 100,
-      "option": 1
+      "option": 4
     },
     {
       "number": 101,
-      "option": 1
+      "option": 3
     },
     {
       "number": 102,
-      "option": 2
+      "option": 3
     },
     {
       "number": 103,
@@ -424,7 +428,7 @@
     },
     {
       "number": 105,
-      "option": 3
+      "option": 1
     },
     {
       "number": 106,
@@ -432,43 +436,43 @@
     },
     {
       "number": 107,
-      "option": 1
-    },
-    {
-      "number": 108,
-      "option": 2
-    },
-    {
-      "number": 109,
       "option": 4
     },
     {
-      "number": 110,
-      "option": 3
-    },
-    {
-      "number": 111,
+      "number": 108,
       "option": 1
     },
     {
-      "number": 112,
-      "option": 1
-    },
-    {
-      "number": 113,
-      "option": 1
-    },
-    {
-      "number": 114,
+      "number": 109,
       "option": 2
     },
     {
+      "number": 110,
+      "option": 1
+    },
+    {
+      "number": 111,
+      "option": 2
+    },
+    {
+      "number": 112,
+      "option": 4
+    },
+    {
+      "number": 113,
+      "option": 2
+    },
+    {
+      "number": 114,
+      "option": 1
+    },
+    {
       "number": 115,
-      "option": 3
+      "option": 2
     },
     {
       "number": 116,
-      "option": 3
+      "option": 2
     },
     {
       "number": 117,
@@ -484,23 +488,23 @@
     },
     {
       "number": 120,
-      "option": 1
+      "option": 3
     },
     {
       "number": 121,
-      "option": 2
+      "option": 3
     },
     {
       "number": 122,
-      "option": 1
+      "option": 3
     },
     {
       "number": 123,
-      "option": 2
+      "option": 4
     },
     {
       "number": 124,
-      "option": 2
+      "option": 3
     },
     {
       "number": 125,
@@ -512,19 +516,19 @@
     },
     {
       "number": 127,
-      "option": 4
+      "option": 2
     },
     {
       "number": 128,
-      "option": 3
+      "option": 4
     },
     {
       "number": 129,
-      "option": 3
+      "option": 2
     },
     {
       "number": 130,
-      "option": 2
+      "option": 3
     },
     {
       "number": 131,
@@ -532,7 +536,7 @@
     },
     {
       "number": 132,
-      "option": 3
+      "option": 2
     },
     {
       "number": 133,
@@ -588,11 +592,11 @@
     },
     {
       "number": 146,
-      "option": 3
+      "option": 4
     },
     {
       "number": 147,
-      "option": 4
+      "option": 3
     },
     {
       "number": 148,

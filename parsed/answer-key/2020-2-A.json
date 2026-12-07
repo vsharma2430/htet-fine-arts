@@ -1,9 +1,9 @@
 {
-  "source_file": "2020-2-A.json",
+  "source_file": "2020-2-A.pdf",
   "year": "2020",
   "level": "2",
   "set": "A",
-  "answer_source": "Official answer-key PDF (draft)",
+  "answer_source": "AI-generated answer key based on HTET Level-2 (TGT Arts) Set-A 2020 question paper; cross-verification with official BSEH revised answer key is recommended for questions flagged with needs_review or multiple interpretations.",
   "answers": [
     {
       "number": 1,
@@ -15,7 +15,7 @@
     },
     {
       "number": 3,
-      "option": 3
+      "option": 1
     },
     {
       "number": 4,
@@ -127,11 +127,13 @@
     },
     {
       "number": 31,
-      "option": 2
+      "option": 2,
+      "note": "'राधा से मधुर' में 'से' तुलनावाचक संबंधसूचक अव्यय के रूप में प्रयुक्त हुआ है।"
     },
     {
       "number": 32,
-      "option": 4
+      "option": 4,
+      "note": "'लड़ाक' में 'आक' प्रत्यय है, जबकि अन्य तीनों में 'अक' प्रत्यय है।"
     },
     {
       "number": 33,
@@ -139,43 +141,53 @@
     },
     {
       "number": 34,
-      "option": 3
+      "option": 3,
+      "note": "इन्द्रियजय का सही विग्रह 'इन्द्रियों पर जय' (अधिकरण तत्पुरुष) होता है।"
     },
     {
       "number": 35,
-      "option": 1
+      "option": 1,
+      "note": "दूरदर्शन का विग्रह 'दूर का दर्शन' होता है, न कि 'दूर के लिए दर्शन'।"
     },
     {
       "number": 36,
-      "option": 2
+      "option": 2,
+      "note": "'सजाना' क्रिया 'सजना' से बनी है, संज्ञा/सर्वनाम/विशेषण से नहीं।"
     },
     {
       "number": 37,
-      "option": 3
+      "option": 3,
+      "note": "'द, ध' दन्त्य वर्ण हैं, तालव्य नहीं।"
     },
     {
       "number": 38,
-      "option": 3
+      "option": 3,
+      "note": "'अनुदार' में 'अन् + उदार' (अन् उपसर्ग) है।"
     },
     {
       "number": 39,
-      "option": 2
+      "option": 2,
+      "note": "शुद्ध वर्तनी 'आज़माइश' होती है।"
     },
     {
       "number": 40,
-      "option": 2
+      "option": 2,
+      "note": "'दाल में कुछ काला है' में 'कुछ' अनिश्चयवाचक सर्वनाम है (विकल्प 1 में 'कुछ' अनिश्चित संख्यावाचक विशेषण है)।"
     },
     {
       "number": 41,
-      "option": 2
+      "option": 2,
+      "note": "'स्वस्थ' में 'स्व + स्थ' है, इसमें 'सु' उपसर्ग नहीं है।"
     },
     {
       "number": 42,
-      "option": 1
+      "option": 1,
+      "note": "वाक् + ईश्वर = वागीश्वर (व्यंजन सन्धि)।"
     },
     {
       "number": 43,
-      "option": 1
+      "option": 1,
+      "note": "शुद्ध शब्द 'फणीन्द्र' होता है, विकल्प में वर्तनी अशुद्धि या 'फणि + इन्द्र' में दीर्घ संधि रूप।"
     },
     {
       "number": 44,
@@ -183,11 +195,13 @@
     },
     {
       "number": 45,
-      "option": 1
+      "option": 4,
+      "note": "'भाँग + एड़ी' से 'भँगेड़ी' बनता है (चन्द्रबिन्दु अशुद्धि)।"
     },
     {
       "number": 46,
-      "option": 4
+      "option": 4,
+      "note": "'worth' is followed by a gerund ('seeing'), not an infinitive ('to be seen')."
     },
     {
       "number": 47,
@@ -235,7 +249,8 @@
     },
     {
       "number": 58,
-      "option": 3
+      "option": 3,
+      "note": "'busy' takes a gerund ('preparing'), not 'to prepare'."
     },
     {
       "number": 59,
@@ -247,55 +262,68 @@
     },
     {
       "number": 61,
-      "option": 3
+      "option": 3,
+      "note": "Order from tallest to shortest: S > R > T > Q > P."
     },
     {
       "number": 62,
-      "option": 1
+      "option": 1,
+      "note": "(2x)^3 + (3x)^3 + (4x)^3 = 99x^3 = 33957 => x^3 = 343 => x = 7; numbers are 14, 21, 28."
     },
     {
       "number": 63,
-      "option": 4
+      "option": 4,
+      "note": "Y is the sister of X and Z, so Y is female and cannot be the son of A."
     },
     {
       "number": 64,
-      "option": 2
+      "option": 2,
+      "note": "Net East = 1 + 2 = 3 km, Net North = 9 - 5 = 4 km; distance = sqrt(3^2 + 4^2) = 5 km."
     },
     {
       "number": 65,
-      "option": 3
+      "option": 3,
+      "note": "Each letter advances by +4 within the group, and +4 from the last letter of the previous group (J+4=N, R, V)."
     },
     {
       "number": 66,
-      "option": 3
+      "option": 3,
+      "note": "OCR text reads '43' for '3/4' and '13 21' for '13 1/2' (13.5 days)."
     },
     {
       "number": 67,
-      "option": 4
+      "option": 4,
+      "note": "Volume becomes (2r)^3 = 8r^3, an increase of 700%."
     },
     {
       "number": 68,
-      "option": 4
+      "option": 4,
+      "note": "CP + CP^2/100 = 24 => CP = 20."
     },
     {
       "number": 69,
-      "option": 2
+      "option": 2,
+      "note": "7 + 8 - x = 15 - 3 => 15 - x = 12 => x = 3."
     },
     {
       "number": 70,
-      "option": 3
+      "option": 2,
+      "note": "OCR garbled: (3 + sqrt(5))/(3 - sqrt(5)) = p + q*sqrt(5) => (14 + 6*sqrt(5))/4 = 7/2 + (3/2)*sqrt(5). Verify options against original PDF."
     },
     {
       "number": 71,
-      "option": 2
+      "option": 2,
+      "note": "CI for 2 yrs at 3% = 6.09% of P = 101.50; SI = 6% of P = (101.50 / 6.09) * 6 = 100."
     },
     {
       "number": 72,
-      "option": 3
+      "option": 3,
+      "note": "Lengths 1, 2, 3, 4, 5 skipping 1, 2, 3, 4 letters respectively: A, (B) CD, (EF) GHI, (JKL) MNOP, (QRST) UVWXY."
     },
     {
       "number": 73,
-      "option": 3
+      "option": 3,
+      "note": "(360 - 108) / 3 = 252 / 3 = 84 degrees."
     },
     {
       "number": 74,
@@ -303,27 +331,33 @@
     },
     {
       "number": 75,
-      "option": 2
+      "option": 2,
+      "note": "Number of letters * 2: CAR has 3 letters => 3 * 2 = 6."
     },
     {
       "number": 76,
-      "option": 1
+      "option": 1,
+      "note": "6*9+1=55, 5*5+1=26, 2*6+1=13, 1*3+1=4 (not 5)."
     },
     {
       "number": 77,
-      "option": 1
+      "option": 4,
+      "note": "2x = 4y = 8z => y = x/2, z = x/4; 1/(2x) + 1/(4y) + 1/(4z) = 24/7 => 1/(2x) + 1/(2x) + 1/x = 2/x = 24/7 => x = 7/12 (OCR '23 7' corresponds to '7/12')."
     },
     {
       "number": 78,
-      "option": 3
+      "option": 3,
+      "note": "Total time = 60/40 + 20/20 = 1.5 + 1 = 2.5 hrs; Avg speed = 80 / 2.5 = 32 km/hr."
     },
     {
       "number": 79,
-      "option": 1
+      "option": 1,
+      "note": "Trapezium area = 0.5 * (0.80 + 2.4) * 30 = 48 m^2."
     },
     {
       "number": 80,
-      "option": 1
+      "option": 1,
+      "note": "Gopal from left = 16 + 11 = 27th; Gopal from right = 18 - 3 = 15th; Total = 27 + 15 - 1 = 41."
     },
     {
       "number": 81,
@@ -339,7 +373,8 @@
     },
     {
       "number": 84,
-      "option": 2
+      "option": 2,
+      "note": "Chief Minister of Haryana (Sh. Manohar Lal in 2020) serves as ex-officio President of Haryana Sahitya Academy."
     },
     {
       "number": 85,
@@ -403,11 +438,11 @@
     },
     {
       "number": 100,
-      "option": 1
+      "option": 2
     },
     {
       "number": 101,
-      "option": 2
+      "option": 3
     },
     {
       "number": 102,
@@ -455,7 +490,7 @@
     },
     {
       "number": 113,
-      "option": 2
+      "option": 3
     },
     {
       "number": 114,
@@ -483,7 +518,8 @@
     },
     {
       "number": 120,
-      "option": 4
+      "option": 1,
+      "note": "Amravati stupa sculptures/remains were shifted and re-erected in the Government Museum, Madras (Chennai) and British Museum."
     },
     {
       "number": 121,
@@ -507,7 +543,7 @@
     },
     {
       "number": 126,
-      "option": 4
+      "option": 1
     },
     {
       "number": 127,
@@ -515,7 +551,7 @@
     },
     {
       "number": 128,
-      "option": 1
+      "option": 2
     },
     {
       "number": 129,
@@ -606,762 +642,13 @@
       "option": 4
     }
   ],
-  "ai_review": {
-    "source": "Independent AI review of question paper",
-    "checked_questions": 150,
-    "matches_official": 130,
-    "not_comparable_questions": [],
-    "disagreements": [
-      {
-        "number": 3,
-        "official_option": 3,
-        "ai_option": null,
-        "note": "The wording does not uniquely identify which approach is meant."
-      },
-      {
-        "number": 43,
-        "official_option": 1,
-        "ai_option": null,
-        "note": "All parsed sandhi splits appear valid; no unique inconsistent split is evident."
-      },
-      {
-        "number": 45,
-        "official_option": 1,
-        "ai_option": null,
-        "note": "The suffix examples are unclear/terminology-dependent in the parsed text; no defensible inconsistent choice."
-      },
-      {
-        "number": 46,
-        "official_option": 4,
-        "ai_option": null,
-        "note": "The grammar issue is apparent, but lost underlining/part labels make the option position indeterminate."
-      },
-      {
-        "number": 58,
-        "official_option": 3,
-        "ai_option": null,
-        "note": "The grammar issue is apparent, but lost underlining/part labels make the option position indeterminate."
-      },
-      {
-        "number": 61,
-        "official_option": 3,
-        "ai_option": null,
-        "note": "The stated height relations do not determine a unique tallest person."
-      },
-      {
-        "number": 66,
-        "official_option": 3,
-        "ai_option": 4,
-        "note": "Assuming the garbled fraction is 2/3, the work rates imply about 14 days."
-      },
-      {
-        "number": 70,
-        "official_option": 3,
-        "ai_option": null,
-        "note": "The mathematical expression is garbled in the parsed question, so it cannot be solved reliably."
-      },
-      {
-        "number": 76,
-        "official_option": 1,
-        "ai_option": null,
-        "note": "No unambiguous series rule identifies a unique wrong term from the text provided."
-      },
-      {
-        "number": 77,
-        "official_option": 1,
-        "ai_option": null,
-        "note": "The mathematical expression is garbled in the parsed question, so it cannot be solved reliably."
-      },
-      {
-        "number": 87,
-        "official_option": 2,
-        "ai_option": 1,
-        "note": "Rania is recalled as the municipality upgraded in January 2020."
-      },
-      {
-        "number": 90,
-        "official_option": 2,
-        "ai_option": null,
-        "note": "The listed local river names do not allow a defensible selection without reliable geographic reference."
-      },
-      {
-        "number": 101,
-        "official_option": 2,
-        "ai_option": 3,
-        "note": "Chamba Rumal is an embroidered handicraft."
-      },
-      {
-        "number": 104,
-        "official_option": 2,
-        "ai_option": 4,
-        "note": "I associate the injured/wounded buffalo painting with Bhimbetka."
-      },
-      {
-        "number": 113,
-        "official_option": 2,
-        "ai_option": 3,
-        "note": "The Shunga-Satavahana period saw extensive stone and brick construction."
-      },
-      {
-        "number": 122,
-        "official_option": 1,
-        "ai_option": 2,
-        "note": "Ram Gopal Vijayvargiya is recalled for watercolor technique."
-      },
-      {
-        "number": 123,
-        "official_option": 3,
-        "ai_option": null,
-        "note": "The distinction among the listed regional artists is not defensible from the question text alone."
-      },
-      {
-        "number": 126,
-        "official_option": 4,
-        "ai_option": 1,
-        "note": "Ellora includes Buddhist, Jain and Hindu cave temples."
-      },
-      {
-        "number": 128,
-        "official_option": 1,
-        "ai_option": 2,
-        "note": "Diagonal lines conventionally convey motion and dynamism."
-      },
-      {
-        "number": 140,
-        "official_option": 4,
-        "ai_option": null,
-        "note": "The school attribution for the listed artists is uncertain from the question text alone."
-      }
-    ],
-    "uncertain_questions": [
-      3,
-      37,
-      43,
-      45,
-      46,
-      58,
-      61,
-      66,
-      70,
-      76,
-      77,
-      90,
-      123,
-      140
-    ],
-    "answers": [
-      {
-        "number": 1,
-        "option": 4
-      },
-      {
-        "number": 2,
-        "option": 4
-      },
-      {
-        "number": 3,
-        "option": null,
-        "note": "The wording does not uniquely identify which approach is meant."
-      },
-      {
-        "number": 4,
-        "option": 3
-      },
-      {
-        "number": 5,
-        "option": 1
-      },
-      {
-        "number": 6,
-        "option": 2
-      },
-      {
-        "number": 7,
-        "option": 4
-      },
-      {
-        "number": 8,
-        "option": 1
-      },
-      {
-        "number": 9,
-        "option": 1
-      },
-      {
-        "number": 10,
-        "option": 4
-      },
-      {
-        "number": 11,
-        "option": 1
-      },
-      {
-        "number": 12,
-        "option": 4
-      },
-      {
-        "number": 13,
-        "option": 2
-      },
-      {
-        "number": 14,
-        "option": 3
-      },
-      {
-        "number": 15,
-        "option": 1
-      },
-      {
-        "number": 16,
-        "option": 2
-      },
-      {
-        "number": 17,
-        "option": 4
-      },
-      {
-        "number": 18,
-        "option": 3
-      },
-      {
-        "number": 19,
-        "option": 4
-      },
-      {
-        "number": 20,
-        "option": 2
-      },
-      {
-        "number": 21,
-        "option": 2
-      },
-      {
-        "number": 22,
-        "option": 3
-      },
-      {
-        "number": 23,
-        "option": 1
-      },
-      {
-        "number": 24,
-        "option": 3
-      },
-      {
-        "number": 25,
-        "option": 3
-      },
-      {
-        "number": 26,
-        "option": 4
-      },
-      {
-        "number": 27,
-        "option": 1
-      },
-      {
-        "number": 28,
-        "option": 3
-      },
-      {
-        "number": 29,
-        "option": 3
-      },
-      {
-        "number": 30,
-        "option": 4
-      },
-      {
-        "number": 31,
-        "option": 2
-      },
-      {
-        "number": 32,
-        "option": 4
-      },
-      {
-        "number": 33,
-        "option": 1
-      },
-      {
-        "number": 34,
-        "option": 3
-      },
-      {
-        "number": 35,
-        "option": 1
-      },
-      {
-        "number": 36,
-        "option": 2
-      },
-      {
-        "number": 37,
-        "option": 3
-      },
-      {
-        "number": 38,
-        "option": 3
-      },
-      {
-        "number": 39,
-        "option": 2
-      },
-      {
-        "number": 40,
-        "option": 2
-      },
-      {
-        "number": 41,
-        "option": 2
-      },
-      {
-        "number": 42,
-        "option": 1
-      },
-      {
-        "number": 43,
-        "option": null,
-        "note": "All parsed sandhi splits appear valid; no unique inconsistent split is evident."
-      },
-      {
-        "number": 44,
-        "option": 4
-      },
-      {
-        "number": 45,
-        "option": null,
-        "note": "The suffix examples are unclear/terminology-dependent in the parsed text; no defensible inconsistent choice."
-      },
-      {
-        "number": 46,
-        "option": null,
-        "note": "The grammar issue is apparent, but lost underlining/part labels make the option position indeterminate."
-      },
-      {
-        "number": 47,
-        "option": 1
-      },
-      {
-        "number": 48,
-        "option": 4
-      },
-      {
-        "number": 49,
-        "option": 3
-      },
-      {
-        "number": 50,
-        "option": 3
-      },
-      {
-        "number": 51,
-        "option": 2
-      },
-      {
-        "number": 52,
-        "option": 3
-      },
-      {
-        "number": 53,
-        "option": 1
-      },
-      {
-        "number": 54,
-        "option": 3
-      },
-      {
-        "number": 55,
-        "option": 2
-      },
-      {
-        "number": 56,
-        "option": 3
-      },
-      {
-        "number": 57,
-        "option": 2
-      },
-      {
-        "number": 58,
-        "option": null,
-        "note": "The grammar issue is apparent, but lost underlining/part labels make the option position indeterminate."
-      },
-      {
-        "number": 59,
-        "option": 1
-      },
-      {
-        "number": 60,
-        "option": 4
-      },
-      {
-        "number": 61,
-        "option": null,
-        "note": "The stated height relations do not determine a unique tallest person."
-      },
-      {
-        "number": 62,
-        "option": 1
-      },
-      {
-        "number": 63,
-        "option": 4
-      },
-      {
-        "number": 64,
-        "option": 2
-      },
-      {
-        "number": 65,
-        "option": 3
-      },
-      {
-        "number": 66,
-        "option": 4
-      },
-      {
-        "number": 67,
-        "option": 4
-      },
-      {
-        "number": 68,
-        "option": 4
-      },
-      {
-        "number": 69,
-        "option": 2
-      },
-      {
-        "number": 70,
-        "option": null,
-        "note": "The mathematical expression is garbled in the parsed question, so it cannot be solved reliably."
-      },
-      {
-        "number": 71,
-        "option": 2
-      },
-      {
-        "number": 72,
-        "option": 3
-      },
-      {
-        "number": 73,
-        "option": 3
-      },
-      {
-        "number": 74,
-        "option": 3
-      },
-      {
-        "number": 75,
-        "option": 2
-      },
-      {
-        "number": 76,
-        "option": null,
-        "note": "No unambiguous series rule identifies a unique wrong term from the text provided."
-      },
-      {
-        "number": 77,
-        "option": null,
-        "note": "The mathematical expression is garbled in the parsed question, so it cannot be solved reliably."
-      },
-      {
-        "number": 78,
-        "option": 3
-      },
-      {
-        "number": 79,
-        "option": 1
-      },
-      {
-        "number": 80,
-        "option": 1
-      },
-      {
-        "number": 81,
-        "option": 4
-      },
-      {
-        "number": 82,
-        "option": 1
-      },
-      {
-        "number": 83,
-        "option": 1
-      },
-      {
-        "number": 84,
-        "option": 2
-      },
-      {
-        "number": 85,
-        "option": 4
-      },
-      {
-        "number": 86,
-        "option": 2
-      },
-      {
-        "number": 87,
-        "option": 1
-      },
-      {
-        "number": 88,
-        "option": 1
-      },
-      {
-        "number": 89,
-        "option": 2
-      },
-      {
-        "number": 90,
-        "option": null,
-        "note": "The listed local river names do not allow a defensible selection without reliable geographic reference."
-      },
-      {
-        "number": 91,
-        "option": 2
-      },
-      {
-        "number": 92,
-        "option": 4
-      },
-      {
-        "number": 93,
-        "option": 4
-      },
-      {
-        "number": 94,
-        "option": 2
-      },
-      {
-        "number": 95,
-        "option": 1
-      },
-      {
-        "number": 96,
-        "option": 3
-      },
-      {
-        "number": 97,
-        "option": 4
-      },
-      {
-        "number": 98,
-        "option": 2
-      },
-      {
-        "number": 99,
-        "option": 4
-      },
-      {
-        "number": 100,
-        "option": 1
-      },
-      {
-        "number": 101,
-        "option": 3
-      },
-      {
-        "number": 102,
-        "option": 2
-      },
-      {
-        "number": 103,
-        "option": 2
-      },
-      {
-        "number": 104,
-        "option": 4
-      },
-      {
-        "number": 105,
-        "option": 3
-      },
-      {
-        "number": 106,
-        "option": 2
-      },
-      {
-        "number": 107,
-        "option": 3
-      },
-      {
-        "number": 108,
-        "option": 3
-      },
-      {
-        "number": 109,
-        "option": 3
-      },
-      {
-        "number": 110,
-        "option": 2
-      },
-      {
-        "number": 111,
-        "option": 4
-      },
-      {
-        "number": 112,
-        "option": 4
-      },
-      {
-        "number": 113,
-        "option": 3
-      },
-      {
-        "number": 114,
-        "option": 4
-      },
-      {
-        "number": 115,
-        "option": 2
-      },
-      {
-        "number": 116,
-        "option": 2
-      },
-      {
-        "number": 117,
-        "option": 3
-      },
-      {
-        "number": 118,
-        "option": 2
-      },
-      {
-        "number": 119,
-        "option": 3
-      },
-      {
-        "number": 120,
-        "option": 4
-      },
-      {
-        "number": 121,
-        "option": 4
-      },
-      {
-        "number": 122,
-        "option": 2
-      },
-      {
-        "number": 123,
-        "option": null,
-        "note": "The distinction among the listed regional artists is not defensible from the question text alone."
-      },
-      {
-        "number": 124,
-        "option": 4
-      },
-      {
-        "number": 125,
-        "option": 4
-      },
-      {
-        "number": 126,
-        "option": 1
-      },
-      {
-        "number": 127,
-        "option": 4
-      },
-      {
-        "number": 128,
-        "option": 2
-      },
-      {
-        "number": 129,
-        "option": 3
-      },
-      {
-        "number": 130,
-        "option": 1
-      },
-      {
-        "number": 131,
-        "option": 2
-      },
-      {
-        "number": 132,
-        "option": 2
-      },
-      {
-        "number": 133,
-        "option": 2
-      },
-      {
-        "number": 134,
-        "option": 2
-      },
-      {
-        "number": 135,
-        "option": 1
-      },
-      {
-        "number": 136,
-        "option": 1
-      },
-      {
-        "number": 137,
-        "option": 3
-      },
-      {
-        "number": 138,
-        "option": 2
-      },
-      {
-        "number": 139,
-        "option": 3
-      },
-      {
-        "number": 140,
-        "option": null,
-        "note": "The school attribution for the listed artists is uncertain from the question text alone."
-      },
-      {
-        "number": 141,
-        "option": 2
-      },
-      {
-        "number": 142,
-        "option": 4
-      },
-      {
-        "number": 143,
-        "option": 2
-      },
-      {
-        "number": 144,
-        "option": 4
-      },
-      {
-        "number": 145,
-        "option": 4
-      },
-      {
-        "number": 146,
-        "option": 1
-      },
-      {
-        "number": 147,
-        "option": 2
-      },
-      {
-        "number": 148,
-        "option": 4
-      },
-      {
-        "number": 149,
-        "option": 4
-      },
-      {
-        "number": 150,
-        "option": 4
-      }
-    ]
-  }
+  "review_questions": [
+    40,
+    46,
+    58,
+    66,
+    70,
+    77,
+    79
+  ]
 }

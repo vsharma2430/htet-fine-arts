@@ -1,59 +1,128 @@
-# HTET Previous-Year Questions
+# HTET Fine Arts Previous-Year Questions
 
-This repository contains HTET Level 2 and Level 3 question papers, parsed question and answer data, a PDF-to-JSON parser, and revision notes.
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20site-blue)](https://vsharma2430.github.io/htet-fine-arts/)
 
-## Documentation
-
-- [Developer documentation](src/README.md) - setup, parser usage, CLI options, JSON format, testing, and project structure
-- [Revision notes](parsed/revision/README.md) - language-wise English and Hindi study material
-- [Practice site](site/) - static GitHub Pages question practice site
-
-## Repository overview
-
-- `database/question-paper/` - source PDFs for Set A, Levels 2 and 3, 2018-2024
-- `database/answer-key/` - available official answer-key PDFs
-- `parsed/question-paper/` - parsed question-paper JSON
-- `parsed/answer-key/` - answer-key reference JSON
-- `parsed/revision/` - revision notes by language
-- `site/` - responsive practice interface (Bootstrap and Tailwind CSS)
-- `.github/workflows/pages.yml` - builds and deploys the practice site to GitHub Pages
-- `src/` - parser and OCR implementation
-- `tests/` - automated tests
-
-The notes are study aids and are not official HTET material. The parser relies on extractable PDF text and does not perform OCR.
+A collection and practice toolkit for HTET Fine Arts and Pedagogy previous-year questions. The repository includes source PDFs, parsed bilingual question data, answer keys, revision notes, a PDF parser, and a static browser-based practice site.
 
 ## Practice site
 
-The static site practices Pedagogy questions 1–30 and Fine Arts questions
-91–150 in English or Hindi. It matches question papers and answer keys by
-identical JSON filename; only pairs
-from `parsed/question-paper/` and `parsed/answer-key/` are included in the
-published practice data. The Revision section publishes Markdown notes from
-`parsed/revision/`; PDFs, OCR text, and unmatched question/key JSON files are
-not published. The interface uses Bootstrap components and prefixed Tailwind
-utilities together.
-Year-wise practice is the default. Mixed / Random shuffles questions across all
-paired papers in the selected question group. The Revision navigation displays
-the Markdown notes from `parsed/revision/`. Hindi is the default language;
-the year-wise view can filter papers by Type 2 (TGT) or Type 3 (PGT) and by
-question-paper year (or all years). Language, theme, level, year, paper,
-question range, selected study mode, revision note, and practice progress are
-saved in the browser's local storage on the device. On phones, the menu and
-practice controls close after a selection and only one panel can be open at a
-time. The filter bar can reset all saved practice progress without changing
-settings or reveal the correct answer for each question while keeping all
-answer options visible. The paper-set selector is hidden when the selected
-filters leave only one paper.
+**[Open the practice site](https://vsharma2430.github.io/htet-fine-arts/)**
 
-To preview locally, build and serve the generated directory (do not open
-`index.html` directly, since the browser needs to fetch JSON files):
+- Practice Fine Arts questions (91-150) or Pedagogy questions (1-30).
+- Switch between English and Hindi.
+- Filter by Type 2 (TGT), Type 3 (PGT), set, and year.
+- Practice in year-wise or mixed/random mode.
+- Read the included revision notes.
+- Save language, theme, filters, revision position, and practice progress in browser local storage.
+- Reveal answers while keeping all options visible.
+- Use the responsive interface on desktop or mobile.
+
+The published site contains only matching question-paper and answer-key JSON pairs. Revision notes and matched pairs are bundled at build time; source PDFs and OCR text are not published.
+
+## Repository contents
+
+| Path | Description |
+| --- | --- |
+| `database/question-paper/` | Source HTET Level 2 and Level 3 PDF question papers |
+| `database/question-paper-ocr/` | Scanned PDF inputs for OCR |
+| `database/answer-key/` | Available official answer-key PDFs |
+| `parsed/question-paper/` | Parsed bilingual question JSON |
+| `parsed/question-paper-ocr/` | OCR text produced from scanned papers |
+| `parsed/answer-key/` | Answer-key JSON files |
+| `parsed/revision/` | English and Hindi revision notes |
+| `site/` | Static practice-site HTML, CSS, and JavaScript |
+| `scripts/build_site.py` | Builds the deployable GitHub Pages directory |
+| `src/` | PDF parser, OCR, CLI, and PDF-generation utilities |
+| `tests/` | Automated Python tests |
+| `.github/workflows/pages.yml` | GitHub Pages build and deployment workflow |
+
+## Local preview
+
+Python 3.10 or newer is required. Create the repository-local virtual environment and install the dependencies:
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install --upgrade pip
+.venv/bin/python -m pip install -r requirements.txt
+```
+
+Build the practice site and serve it locally:
 
 ```bash
 .venv/bin/python scripts/build_site.py
 .venv/bin/python -m http.server --directory dist
 ```
 
-GitHub Actions deploys the site when changes are pushed to `main`. In the
-repository settings, set **Pages → Build and deployment → Source** to **GitHub
-Actions**. Some answer keys are AI-generated; verify answers against official
-keys.
+Then visit `http://localhost:8000`. Do not open `dist/index.html` directly: the application loads JSON data from the server.
+
+To build into a custom location inside the repository:
+
+```bash
+.venv/bin/python scripts/build_site.py --output dist
+```
+
+## Parsing question papers
+
+Run the parser against the default question-paper directory:
+
+```bash
+.venv/bin/python main.py
+```
+
+Or process selected files:
+
+```bash
+.venv/bin/python main.py database/question-paper/2024-3-A.pdf
+.venv/bin/python main.py database/question-paper/2023-3-A.pdf database/question-paper/2024-3-A.pdf
+```
+
+The generated JSON is written to `parsed/question-paper/` by default. For OCR, PDF-generation commands, CLI options, JSON formats, and full configuration details, see [Developer documentation](src/README.md).
+
+### OCR requirement
+
+OCR support needs the native Tesseract executable in addition to the Python dependencies:
+
+```bash
+# macOS
+brew install tesseract tesseract-lang
+
+# Verify English and Hindi language data
+tesseract --list-langs
+```
+
+## Running tests
+
+```bash
+.venv/bin/python -m unittest discover -s tests -v
+```
+
+## Deployment
+
+The repository automatically builds and deploys the practice site to GitHub Pages whenever changes are pushed to `main`, or when the workflow is started manually.
+
+In the repository settings, configure **Pages > Build and deployment > Source** as **GitHub Actions**.
+
+## Data and answer accuracy
+
+- Revision notes are study aids, not official HTET material.
+- Parsed questions must be checked against the original PDFs.
+- Some answer-key files are transcriptions or AI-generated references. Verify answers against official keys before relying on them.
+- Each answer-key JSON should be reviewed for an `answer_source` that identifies its origin or review status.
+- OCR output can contain recognition errors and is not published in the practice site.
+
+## Contributing
+
+Contributions are welcome. Useful contributions include:
+
+- Adding official or independently verified answer-key data.
+- Correcting parsed questions or bilingual text.
+- Adding review notes for ambiguous questions.
+- Improving revision material.
+- Adding or updating automated tests.
+
+Before submitting a change, run the test suite and build the practice site:
+
+```bash
+.venv/bin/python -m unittest discover -s tests -v
+.venv/bin/python scripts/build_site.py --output dist
+```

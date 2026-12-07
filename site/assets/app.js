@@ -232,7 +232,6 @@ function updateStickyNavigation() {
 
   const start = target.getBoundingClientRect().top + window.scrollY;
   const end = start + target.offsetHeight - window.innerHeight;
-  const atPageTop = isRevision && window.scrollY <= start;
   const atPageBottom = isRevision && window.scrollY > 0 &&
     window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
 
@@ -264,7 +263,7 @@ function updateStickyNavigation() {
       ? elements.language.value === "hindi" ? "रिवीजन पृष्ठ नेविगेशन" : "Revision page navigation"
       : elements.language.value === "hindi" ? "प्रश्न नेविगेशन" : "Question navigation",
   );
-  elements.stickyNavigation.hidden = atPageTop || atPageBottom;
+  elements.stickyNavigation.hidden = atPageBottom;
   if (elements.stickyNavigation.hidden) return;
 
   const midpoint = start + Math.max(0, end - start) / 2;
@@ -691,6 +690,7 @@ async function selectPaper(id, savePrevious = true) {
     updateYearQuestions(false);
     elements.status.hidden = true;
     elements.practice.hidden = false;
+    updateStickyNavigation();
   } catch (error) {
     if (request === paperRequest) showError(`Unable to load this paper: ${error.message}`);
   }
@@ -763,6 +763,7 @@ async function startMixed(savePrevious = true, newDeck = false) {
   if (!loaded || mode !== "mixed") return false;
   elements.status.hidden = true;
   elements.practice.hidden = false;
+  updateStickyNavigation();
   refreshScore();
   saveCurrentProgress();
   return true;

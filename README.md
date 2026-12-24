@@ -4,6 +4,8 @@
 
 A collection and practice toolkit for HTET Fine Arts and Pedagogy previous-year questions. The repository includes source PDFs, parsed bilingual question data, answer keys, revision notes, a PDF parser, and a static browser-based practice site.
 
+**[Revision notes](parsed/revision/README.md)**
+
 ## Practice site
 
 **[Open the practice site](https://vsharma2430.github.io/htet-fine-arts/)**

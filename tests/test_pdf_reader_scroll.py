@@ -6,6 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 STYLESHEET = (ROOT / "site" / "assets" / "styles.css").read_text(encoding="utf-8")
 HTML = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
+APP = (ROOT / "site" / "assets" / "app.js").read_text(encoding="utf-8")
 
 
 def css_rule(selector):
@@ -27,16 +28,33 @@ class PdfReaderScrollTests(unittest.TestCase):
         self.assertNotIn(">Study material<", study_section)
         self.assertNotIn("Browse class notes and question banks", study_section)
 
+    def test_study_material_selector_can_collapse_after_selection(self):
+        summary = css_rule(".study-material-menu > summary")
+
+        self.assertIn("display: flex", summary)
+        self.assertIn("elements.studyMaterialMenu.open = !isMobile;", APP)
+        self.assertIn("elements.studyMaterialMenu.open = false;", APP)
+
     def test_page_scroll_allows_wheel_events_to_reach_the_page(self):
         page_container = css_rule(".pdf-page-container")
 
         self.assertIn("overscroll-behavior-y: auto", page_container)
+        self.assertIn("max-height: 100dvh", page_container)
+        self.assertIn("window.innerHeight - elements.pdfToolbar.getBoundingClientRect().height - 48", APP)
 
     def test_pdf_scroll_contains_wheel_events_inside_the_reader(self):
         reader_container = css_rule("body.study-material-pdf-scroll .pdf-page-container")
 
         self.assertIn("overflow: auto", reader_container)
         self.assertIn("overscroll-behavior-y: contain", reader_container)
+        self.assertIn("max-height: 100%", reader_container)
+        self.assertIn("pdfScrollMode === \"pdf\"", APP)
+
+    def test_book_mode_is_available_on_wide_viewports_and_renders_a_spread(self):
+        self.assertIn('id="pdf-book-mode"', HTML)
+        self.assertIn('id="pdf-page-canvas-secondary"', HTML)
+        self.assertIn("@media (min-width: 768px), (orientation: landscape) and (min-width: 600px)", STYLESHEET)
+        self.assertIn("const pages = pdfBookMode ? [pdfPage, pdfPage + 1] : [pdfPage];", APP)
 
     def test_pdf_controls_follow_the_page_and_share_a_horizontal_toolbar(self):
         reader_start = HTML.index('<section id="pdf-reader"')

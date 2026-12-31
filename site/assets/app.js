@@ -45,13 +45,16 @@ const elements = {
   pdfDownload: document.querySelector("#pdf-download"),
   pdfPageContainer: document.querySelector("#pdf-page-container"),
   pdfCanvas: document.querySelector("#pdf-page-canvas"),
+  pdfCanvasSecondary: document.querySelector("#pdf-page-canvas-secondary"),
+  pdfToolbar: document.querySelector(".pdf-toolbar"),
   pdfPageNumber: document.querySelector("#pdf-page-number"),
   pdfPageCount: document.querySelector("#pdf-page-count"),
   pdfReaderStatus: document.querySelector("#pdf-reader-status"),
   pdfPreviousPage: document.querySelector("#pdf-previous-page"),
   pdfNextPage: document.querySelector("#pdf-next-page"),
   pdfZoomOut: document.querySelector("#pdf-zoom-out"),
-  pdfFitWidth: document.querySelector("#pdf-fit-width"),
+  pdfFitPage: document.querySelector("#pdf-fit-page"),
+  pdfBookMode: document.querySelector("#pdf-book-mode"),
   pdfZoomIn: document.querySelector("#pdf-zoom-in"),
   pdfFullscreen: document.querySelector("#pdf-fullscreen"),
   pdfPageScroll: document.querySelector("#pdf-page-scroll"),
@@ -115,12 +118,14 @@ let pdfLoadingTask = null;
 let pdfRenderTask = null;
 let pdfPage = 1;
 let pdfZoom = 1;
-let pdfFitToWidth = true;
+let pdfFitToView = true;
+let pdfBookMode = false;
 let pdfScrollMode = "page";
 let pdfPageScrollY = 0;
 let pdfRenderRequest = 0;
 let revisionScrollTimer;
 const mobileViewport = window.matchMedia("(max-width: 767.98px)");
+const pdfBookModeViewport = window.matchMedia("(min-width: 768px), (orientation: landscape) and (min-width: 600px)");
 const controlOrigins = [
   elements.practiceSettings,
   elements.progressPanel,
@@ -134,6 +139,7 @@ const controlOrigins = [
 function updateResponsiveLayout() {
   const isMobile = mobileViewport.matches;
   elements.topbarDisclosure.open = !isMobile;
+  elements.studyMaterialMenu.open = !isMobile;
 
   for (const { element, parent, nextSibling } of controlOrigins) {
     if (isMobile) {
@@ -606,7 +612,7 @@ async function showStudyMaterial(path) {
   preferences.studyMaterialPath = path;
   persistPreferences();
   elements.studyMaterialMenuLabel.textContent = `Change material · ${entry.title}`;
-  if (mobileViewport.matches) elements.studyMaterialMenu.open = false;
+  elements.studyMaterialMenu.open = false;
   elements.studyMaterialLibrary.querySelectorAll(".study-book-button").forEach((button) => {
     const active = button.dataset.studyPath === path;
     button.setAttribute("aria-pressed", String(active));
@@ -625,7 +631,7 @@ async function showStudyMaterial(path) {
   pdfDocument = null;
   pdfPage = 1;
   pdfZoom = 1;
-  pdfFitToWidth = true;
+  pdfFitToView = true;
   elements.pdfPageNumber.value = "1";
   elements.pdfPageCount.textContent = "—";
   elements.pdfPageContainer.scrollTop = 0;
@@ -662,9 +668,29 @@ async function showStudyMaterial(path) {
 function updatePdfControls() {
   elements.pdfPageNumber.value = String(pdfPage);
   elements.pdfPreviousPage.disabled = !pdfDocument || pdfPage <= 1;
-  elements.pdfNextPage.disabled = !pdfDocument || pdfPage >= pdfDocument.numPages;
-  elements.pdfZoomOut.disabled = !pdfDocument || (!pdfFitToWidth && pdfZoom <= 0.6);
-  elements.pdfZoomIn.disabled = !pdfDocument || (!pdfFitToWidth && pdfZoom >= 2.5);
+  elements.pdfNextPage.disabled = !pdfDocument
+    || pdfPage + (pdfBookMode ? 1 : 0) >= pdfDocument.numPages;
+  elements.pdfZoomOut.disabled = !pdfDocument || (!pdfFitToView && pdfZoom <= 0.6);
+  elements.pdfZoomIn.disabled = !pdfDocument || (!pdfFitToView && pdfZoom >= 2.5);
+}
+
+function updatePdfBookMode() {
+  elements.pdfBookMode.setAttribute("aria-pressed", String(pdfBookMode));
+  elements.pdfBookMode.setAttribute("aria-label", pdfBookMode ? "Single-page mode" : "Book mode");
+  elements.pdfBookMode.title = pdfBookMode ? "Show one page at a time" : "Show two pages at once";
+  elements.pdfPageContainer.classList.toggle("is-book-mode", pdfBookMode);
+}
+
+function setPdfBookMode(enabled) {
+  if (enabled && !pdfBookModeViewport.matches) return;
+  if (pdfBookMode === enabled) return;
+  pdfBookMode = enabled;
+  updatePdfBookMode();
+  if (pdfDocument) {
+    renderPdfPage().catch((error) => {
+      elements.pdfReaderStatus.textContent = `Unable to render this page: ${error.message}`;
+    });
+  }
 }
 
 function updatePdfScrollControls() {
@@ -713,39 +739,70 @@ async function renderPdfPage() {
   }
   const request = ++pdfRenderRequest;
   const page = await pdfDocument.getPage(pdfPage);
-  if (request !== pdfRenderRequest) return;
+  if (request !== pdfRenderRequest) {
+    page.cleanup();
+    return;
+  }
 
   const baseViewport = page.getViewport({ scale: 1 });
-  const availableWidth = Math.max(240, elements.pdfPageContainer.clientWidth - 32);
-  const scale = pdfFitToWidth
-    ? Math.min(availableWidth / baseViewport.width, 2.5)
+  const containerStyle = window.getComputedStyle(elements.pdfPageContainer);
+  const horizontalPadding = Number.parseFloat(containerStyle.paddingLeft)
+    + Number.parseFloat(containerStyle.paddingRight);
+  const verticalPadding = Number.parseFloat(containerStyle.paddingTop)
+    + Number.parseFloat(containerStyle.paddingBottom);
+  const spreadGap = pdfBookMode ? Number.parseFloat(containerStyle.columnGap || containerStyle.gap) : 0;
+  const availableWidth = Math.max(1, elements.pdfPageContainer.clientWidth - horizontalPadding - spreadGap);
+  const pageWidth = availableWidth / (pdfBookMode ? 2 : 1);
+  const fitScale = Math.min(pageWidth / baseViewport.width, 2.5);
+  const availableHeight = pdfScrollMode === "pdf" || document.fullscreenElement
+    ? elements.pdfPageContainer.clientHeight
+    : window.innerHeight - elements.pdfToolbar.getBoundingClientRect().height - 48;
+  const fitHeight = pdfScrollMode === "pdf" || document.fullscreenElement || pdfFitToView
+    ? Math.max(1, availableHeight - verticalPadding) / baseViewport.height
+    : Number.POSITIVE_INFINITY;
+  const scale = pdfFitToView
+    ? Math.min(fitScale, fitHeight)
     : pdfZoom;
   pdfZoom = scale;
-  const viewport = page.getViewport({ scale });
   const outputScale = Math.min(window.devicePixelRatio || 1, 2);
-  const canvas = elements.pdfCanvas;
-  const context = canvas.getContext("2d", { alpha: false });
-  canvas.width = Math.floor(viewport.width * outputScale);
-  canvas.height = Math.floor(viewport.height * outputScale);
-  canvas.style.width = `${Math.floor(viewport.width)}px`;
-  canvas.style.height = `${Math.floor(viewport.height)}px`;
+  const canvases = [elements.pdfCanvas, elements.pdfCanvasSecondary];
+  const pages = pdfBookMode ? [pdfPage, pdfPage + 1] : [pdfPage];
+  elements.pdfCanvasSecondary.hidden = !pdfBookMode || pdfPage + 1 > pdfDocument.numPages;
 
-  pdfRenderTask = page.render({
-    canvasContext: context,
-    viewport,
-    transform: outputScale === 1 ? null : [outputScale, 0, 0, outputScale, 0, 0],
-  });
-  try {
-    await pdfRenderTask.promise;
-    if (request === pdfRenderRequest) {
-      elements.pdfReaderStatus.textContent = `Page ${pdfPage} of ${pdfDocument.numPages}`;
+  for (const [index, pageNumber] of pages.entries()) {
+    if (pageNumber > pdfDocument.numPages) continue;
+    const renderedPage = index === 0 ? page : await pdfDocument.getPage(pageNumber);
+    if (request !== pdfRenderRequest) {
+      renderedPage.cleanup();
+      return;
     }
-  } catch (error) {
-    if (error.name !== "RenderingCancelledException") throw error;
-  } finally {
-    if (request === pdfRenderRequest) pdfRenderTask = null;
-    page.cleanup();
+    const viewport = renderedPage.getViewport({ scale });
+    const canvas = canvases[index];
+    const context = canvas.getContext("2d", { alpha: false });
+    canvas.width = Math.floor(viewport.width * outputScale);
+    canvas.height = Math.floor(viewport.height * outputScale);
+    canvas.style.width = `${Math.floor(viewport.width)}px`;
+    canvas.style.height = `${Math.floor(viewport.height)}px`;
+
+    pdfRenderTask = renderedPage.render({
+      canvasContext: context,
+      viewport,
+      transform: outputScale === 1 ? null : [outputScale, 0, 0, outputScale, 0, 0],
+    });
+    try {
+      await pdfRenderTask.promise;
+    } catch (error) {
+      if (error.name !== "RenderingCancelledException") throw error;
+      return;
+    } finally {
+      if (request === pdfRenderRequest) pdfRenderTask = null;
+      renderedPage.cleanup();
+    }
   }
+  const lastPage = Math.min(pdfPage + (pdfBookMode ? 1 : 0), pdfDocument.numPages);
+  elements.pdfReaderStatus.textContent = pdfBookMode
+    ? `Pages ${pdfPage}–${lastPage} of ${pdfDocument.numPages}`
+    : `Page ${pdfPage} of ${pdfDocument.numPages}`;
   updatePdfControls();
 }
 
@@ -1385,8 +1442,9 @@ async function start() {
       event.preventDefault();
       showRevisionDocument(link.dataset.revisionPath);
     });
-    elements.pdfPreviousPage.addEventListener("click", () => changePdfPage(pdfPage - 1));
-    elements.pdfNextPage.addEventListener("click", () => changePdfPage(pdfPage + 1));
+    elements.pdfPreviousPage.addEventListener("click", () => changePdfPage(pdfPage - (pdfBookMode ? 2 : 1)));
+    elements.pdfNextPage.addEventListener("click", () => changePdfPage(pdfPage + (pdfBookMode ? 2 : 1)));
+    elements.pdfBookMode.addEventListener("click", () => setPdfBookMode(!pdfBookMode));
     elements.pdfPageScroll.addEventListener("click", () => setPdfScrollMode("page"));
     elements.pdfReaderScroll.addEventListener("click", () => setPdfScrollMode("pdf"));
     elements.pdfPageNumber.addEventListener("change", () => {
@@ -1395,21 +1453,21 @@ async function start() {
       else elements.pdfPageNumber.value = String(pdfPage);
     });
     elements.pdfZoomOut.addEventListener("click", () => {
-      pdfFitToWidth = false;
+      pdfFitToView = false;
       pdfZoom = Math.max(0.6, (pdfZoom || 1) - 0.2);
       renderPdfPage().catch((error) => {
         elements.pdfReaderStatus.textContent = `Unable to render this page: ${error.message}`;
       });
     });
     elements.pdfZoomIn.addEventListener("click", () => {
-      pdfFitToWidth = false;
+      pdfFitToView = false;
       pdfZoom = Math.min(2.5, (pdfZoom || 1) + 0.2);
       renderPdfPage().catch((error) => {
         elements.pdfReaderStatus.textContent = `Unable to render this page: ${error.message}`;
       });
     });
-    elements.pdfFitWidth.addEventListener("click", () => {
-      pdfFitToWidth = true;
+    elements.pdfFitPage.addEventListener("click", () => {
+      pdfFitToView = true;
       renderPdfPage().catch((error) => {
         elements.pdfReaderStatus.textContent = `Unable to render this page: ${error.message}`;
       });
@@ -1433,11 +1491,16 @@ async function start() {
       }
     });
     window.addEventListener("resize", () => {
-      if (pdfDocument && pdfFitToWidth && mode === "study-material") {
-        renderPdfPage().catch((error) => {
-          elements.pdfReaderStatus.textContent = `Unable to render this page: ${error.message}`;
-        });
+      if (pdfDocument && mode === "study-material") {
+        if (pdfFitToView) {
+          renderPdfPage().catch((error) => {
+            elements.pdfReaderStatus.textContent = `Unable to render this page: ${error.message}`;
+          });
+        }
       }
+    });
+    pdfBookModeViewport.addEventListener("change", () => {
+      if (!pdfBookModeViewport.matches) setPdfBookMode(false);
     });
 
     await activateView(preferences.mode, { savePrevious: false });

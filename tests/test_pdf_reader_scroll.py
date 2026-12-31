@@ -44,6 +44,14 @@ class PdfReaderScrollTests(unittest.TestCase):
         self.assertIn("display: none !important", study_material_styles)
         self.assertIn("elements.studyMaterialMenu.open = !isMobile || isCompactStudyMaterial;", APP)
 
+    def test_study_material_cards_have_uniform_grid_dimensions(self):
+        library = re.search(r"(?m)^\.study-material-library\s*\{([^}]*)\}", STYLESHEET)
+        self.assertIsNotNone(library)
+        library = library.group(1)
+
+        self.assertIn("repeat(auto-fit, minmax(min(100%, 15rem), 1fr))", library)
+        self.assertIn("grid-auto-rows: 1fr", library)
+
     def test_page_scroll_allows_wheel_events_to_reach_the_page(self):
         page_container = css_rule(".pdf-page-container")
 

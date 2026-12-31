@@ -15,11 +15,12 @@ A collection and practice toolkit for HTET Fine Arts and Pedagogy previous-year 
 - Filter by Type 2 (TGT), Type 3 (PGT), set, and year.
 - Practice in year-wise or mixed/random mode.
 - Read the included revision notes.
+- Browse the study-material library and read its PDFs in the built-in PDF.js reader.
 - Save language, theme, filters, revision position, and practice progress in browser local storage.
 - Reveal answers while keeping all options visible.
-- Use the responsive interface on desktop or mobile.
+- Use the responsive interface on desktop, tablet, or mobile.
 
-The published site contains only matching question-paper and answer-key JSON pairs. Revision notes and matched pairs are bundled at build time; source PDFs and OCR text are not published.
+The published site contains matching question-paper and answer-key JSON pairs, revision notes, and the PDFs listed in `site/study-material.json`. PDFs are copied into the deployment at build time and rendered in the browser with PDF.js from jsDelivr.
 
 ## Repository contents
 
@@ -32,7 +33,9 @@ The published site contains only matching question-paper and answer-key JSON pai
 | `parsed/question-paper-ocr/` | OCR text produced from scanned papers |
 | `parsed/answer-key/` | Answer-key JSON files |
 | `parsed/revision/` | English and Hindi revision notes |
+| `study-material/` | PDFs published in the study library |
 | `site/` | Static practice-site HTML, CSS, and JavaScript |
+| `site/study-material.json` | Study-library titles and PDF catalog |
 | `scripts/build_site.py` | Builds the deployable GitHub Pages directory |
 | `src/` | PDF parser, OCR, CLI, and PDF-generation utilities |
 | `tests/` | Automated Python tests |

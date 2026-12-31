@@ -8,7 +8,7 @@ from scripts.build_site import ROOT, build
 
 
 class BuildSiteTests(unittest.TestCase):
-    def test_build_publishes_only_paired_json_and_creates_manifest(self):
+    def test_build_publishes_paired_data_and_study_library(self):
         with tempfile.TemporaryDirectory(dir=ROOT) as temp_dir:
             output = Path(temp_dir) / "site"
             count = build(output)
@@ -23,8 +23,14 @@ class BuildSiteTests(unittest.TestCase):
             revision_manifest = json.loads((output / "revision-manifest.json").read_text(encoding="utf-8"))
             app_script = (ROOT / "site" / "assets" / "app.js").read_bytes()
             styles = (ROOT / "site" / "assets" / "styles.css").read_bytes()
-            asset_version = hashlib.sha256(app_script + b"\0" + styles).hexdigest()[:12]
+            app_icon = (ROOT / "site" / "assets" / "app.svg").read_bytes()
+            asset_version = hashlib.sha256(
+                app_script + b"\0" + styles + b"\0" + app_icon
+            ).hexdigest()[:12]
             built_html = (output / "index.html").read_text(encoding="utf-8")
+            study_manifest = json.loads(
+                (output / "study-material.json").read_text(encoding="utf-8")
+            )
             self.assertEqual(count, len(expected))
             self.assertEqual(len(manifest), count)
             self.assertEqual({entry["id"] for entry in manifest}, expected)
@@ -49,6 +55,12 @@ class BuildSiteTests(unittest.TestCase):
             self.assertFalse((output / "parsed" / "answer-key" / "format.json").exists())
             self.assertFalse((output / "parsed" / "answer-key" / "2016-3-A.json").exists())
             self.assertFalse(list((output / "parsed" / "revision").rglob("*.pdf")))
+            self.assertEqual(len(study_manifest), 7)
+            self.assertTrue(all(
+                (output / entry["path"]).is_file()
+                and (output / entry["path"]).stat().st_size > 0
+                for entry in study_manifest
+            ))
             self.assertTrue((output / ".nojekyll").is_file())
 
 

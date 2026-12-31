@@ -423,8 +423,8 @@ body.study-material-pdf-scroll .pdf-page-container {
   .brand { gap: .45rem; font-size: .9rem; white-space: nowrap; }
   .brand > span { display: none; }
   .brand-mark { width: 3.5rem; }
-  .topbar-disclosure { position: static; display: block; grid-column: 2; grid-row: 1; }
-  .mobile-control-drawer { position: static; display: block; grid-column: 3; grid-row: 1; }
+  .topbar-disclosure { position: static; display: block; grid-column: 3; grid-row: 1; }
+  .mobile-control-drawer { position: static; display: block; grid-column: 2; grid-row: 1; }
   .topbar-disclosure > summary,
   .mobile-control-drawer > summary {
     display: grid;
@@ -443,6 +443,11 @@ body.study-material-pdf-scroll .pdf-page-container {
   .topbar-disclosure > summary:focus-visible,
   .mobile-control-drawer > summary:focus-visible { outline: 3px solid rgba(85, 72, 217, .35); outline-offset: 2px; }
   .mobile-control-drawer > summary::-webkit-details-marker { display: none; }
+  .mobile-control-drawer > summary[aria-disabled="true"] {
+    cursor: not-allowed;
+    opacity: .45;
+    pointer-events: none;
+  }
   .topbar-content {
     position: absolute;
     z-index: 1040;

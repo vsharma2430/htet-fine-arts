@@ -30,6 +30,7 @@ const elements = {
   revisionSidebar: document.querySelector(".revision-sidebar"),
   topbarDisclosure: document.querySelector("#topbar-disclosure"),
   mobileControlDrawer: document.querySelector("#mobile-control-drawer"),
+  mobileControlSummary: document.querySelector("#mobile-control-drawer > summary"),
   mobileControlContent: document.querySelector("#mobile-control-content"),
   yearLevelField: document.querySelector("#year-level-field"),
   yearFilterField: document.querySelector("#year-filter-field"),
@@ -137,6 +138,13 @@ const controlOrigins = [
   nextSibling: element.nextSibling,
 }));
 
+function updateMobileControlAvailability() {
+  const disabled = mode === "study-material";
+  elements.mobileControlSummary.setAttribute("aria-disabled", String(disabled));
+  elements.mobileControlSummary.tabIndex = disabled ? -1 : 0;
+  if (disabled) elements.mobileControlDrawer.open = false;
+}
+
 function updateResponsiveLayout() {
   const isMobile = mobileViewport.matches;
   const isCompactStudyMaterial = compactStudyMaterialViewport.matches;
@@ -155,6 +163,7 @@ function updateResponsiveLayout() {
 
   elements.progressPanel.hidden = mode === "revision" || mode === "study-material";
   elements.revisionSidebar.hidden = mode !== "revision";
+  updateMobileControlAvailability();
   updateStickyNavigation();
 }
 
@@ -174,6 +183,9 @@ updateResponsiveLayout();
 
 elements.topbarDisclosure.addEventListener("toggle", () => {
   if (elements.topbarDisclosure.open) elements.mobileControlDrawer.open = false;
+});
+elements.mobileControlSummary.addEventListener("click", (event) => {
+  if (mode === "study-material") event.preventDefault();
 });
 elements.mobileControlDrawer.addEventListener("toggle", () => {
   if (elements.mobileControlDrawer.open) elements.topbarDisclosure.open = false;
@@ -1105,6 +1117,7 @@ async function startMixed(savePrevious = true, newDeck = false) {
 async function activateView(nextMode, { savePrevious = true } = {}) {
   if (savePrevious && ["year", "mixed"].includes(mode)) saveCurrentProgress();
   mode = nextMode;
+  updateMobileControlAvailability();
   preferences.mode = mode;
   persistPreferences();
   const isRevision = mode === "revision";

@@ -141,7 +141,7 @@ function updateResponsiveLayout() {
   const isMobile = mobileViewport.matches;
   const isCompactStudyMaterial = compactStudyMaterialViewport.matches;
   elements.topbarDisclosure.open = !isMobile;
-  elements.studyMaterialMenu.open = true;
+  elements.studyMaterialMenu.open = !isMobile;
   if (!isCompactStudyMaterial) elements.pdfReader.hidden = false;
   if (isCompactStudyMaterial) elements.pdfReader.hidden = true;
 
@@ -645,7 +645,6 @@ async function showStudyMaterial(path) {
   persistPreferences();
   if (compactStudyMaterialViewport.matches) {
     elements.pdfReader.hidden = true;
-    elements.studyMaterialMenu.open = true;
     return;
   }
   elements.studyMaterialMenuLabel.textContent = `Change material · ${entry.title}`;

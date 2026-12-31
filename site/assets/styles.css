@@ -576,7 +576,8 @@ body.study-material-pdf-scroll .pdf-page-container {
     display: none;
   }
   .study-material-menu > .study-material-library,
-  .study-material-menu[open] > .study-material-library {
+  .study-material-menu[open] > .study-material-library,
+  .study-material-menu:not([open]) > .study-material-library {
     position: static;
     display: grid;
     max-height: none;

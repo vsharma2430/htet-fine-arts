@@ -63,6 +63,13 @@ class BuildSiteTests(unittest.TestCase):
             ))
             self.assertTrue((output / ".nojekyll").is_file())
 
+    def test_build_rejects_output_outside_repository(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            outside = Path(temporary_directory) / "site"
+
+            with self.assertRaisesRegex(ValueError, "inside the repository"):
+                build(outside)
+
 
 if __name__ == "__main__":
     unittest.main()

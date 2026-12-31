@@ -44,6 +44,25 @@ class OCRTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "positive"):
                 extract_text(pdf_path, dpi=0)
 
+    def test_extract_text_handles_empty_pages(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            pdf_path = Path(temporary_directory) / "scanned.pdf"
+            pdf_path.write_bytes(b"%PDF")
+            document = MagicMock()
+            document.__iter__.return_value = [MagicMock()]
+            document.__iter__.return_value[0].get_pixmap.return_value.tobytes.return_value = b"png"
+            image = MagicMock()
+            image.__enter__.return_value = image
+
+            with (
+                patch("src.ocr.pymupdf.open", return_value=document),
+                patch("src.ocr.Image.open", return_value=image),
+                patch("src.ocr.pytesseract.image_to_string", return_value="  \n"),
+            ):
+                text = extract_text(pdf_path)
+
+            self.assertEqual(text, "")
+
 
 if __name__ == "__main__":
     unittest.main()

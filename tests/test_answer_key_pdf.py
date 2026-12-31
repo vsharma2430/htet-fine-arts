@@ -152,6 +152,66 @@ class AnswerKeyPdfTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "positive integer"):
                 generate_blank_answer_sheet_pdf(0, Path(temporary_directory) / "sheet.pdf")
 
+    def test_answer_key_pdf_supports_multiple_options(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            input_dir = Path(temporary_directory) / "keys"
+            input_dir.mkdir()
+            (input_dir / "2024-1-A.json").write_text(
+                json.dumps({
+                    "year": "2024",
+                    "level": "1",
+                    "set": "A",
+                    "answers": [{"number": 1, "option": [1, 3]}],
+                }),
+                encoding="utf-8",
+            )
+            output_path = Path(temporary_directory) / "answer-keys.pdf"
+
+            count = generate_answer_key_pdf(input_dir, output_path)
+
+            self.assertEqual(count, 1)
+            page_text = PdfReader(output_path).pages[0].extract_text()
+            self.assertIn("1: A/C", page_text)
+
+    def test_answer_key_pdf_rejects_missing_directory(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            input_dir = Path(temporary_directory) / "missing"
+
+            with self.assertRaisesRegex(ValueError, "No answer-key JSON files"):
+                generate_answer_key_pdf(input_dir, input_dir / "answer-keys.pdf")
+
+    def test_answer_key_pdf_rejects_invalid_json_and_option(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            input_dir = Path(temporary_directory) / "keys"
+            input_dir.mkdir()
+            (input_dir / "bad.json").write_text("{invalid", encoding="utf-8")
+
+            with self.assertRaisesRegex(ValueError, "Invalid JSON"):
+                generate_answer_key_pdf(input_dir, input_dir / "answer-keys.pdf")
+
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            input_dir = Path(temporary_directory) / "keys"
+            input_dir.mkdir()
+            (input_dir / "bad.json").write_text(
+                json.dumps({"answers": [{"number": 1, "option": 5}]}),
+                encoding="utf-8",
+            )
+
+            with self.assertRaisesRegex(ValueError, "Invalid option"):
+                generate_answer_key_pdf(input_dir, input_dir / "answer-keys.pdf")
+
+    def test_answer_key_pdf_rejects_invalid_review_questions(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            input_dir = Path(temporary_directory) / "keys"
+            input_dir.mkdir()
+            (input_dir / "bad.json").write_text(
+                json.dumps({"answers": [], "review_questions": ["1"]}),
+                encoding="utf-8",
+            )
+
+            with self.assertRaisesRegex(ValueError, "Invalid review_questions"):
+                generate_answer_key_pdf(input_dir, input_dir / "answer-keys.pdf")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -125,7 +125,7 @@ let pdfPageScrollY = 0;
 let pdfRenderRequest = 0;
 let revisionScrollTimer;
 const mobileViewport = window.matchMedia("(max-width: 767.98px)");
-const compactStudyMaterialViewport = window.matchMedia("(max-width: 991.98px)");
+const compactStudyMaterialViewport = window.matchMedia("(max-width: 1199.98px)");
 const pdfBookModeViewport = window.matchMedia("(min-width: 768px), (orientation: landscape) and (min-width: 600px)");
 const controlOrigins = [
   elements.practiceSettings,

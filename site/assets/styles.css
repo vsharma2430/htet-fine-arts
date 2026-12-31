@@ -567,3 +567,37 @@ body.study-material-pdf-scroll .pdf-page-container {
 @media (min-width: 768px), (orientation: landscape) and (min-width: 600px) {
   #pdf-book-mode { display: inline-flex; }
 }
+
+@media (max-width: 991.98px) {
+  .study-material-menu {
+    margin-bottom: 0;
+  }
+  .study-material-menu > summary {
+    display: none;
+  }
+  .study-material-menu > .study-material-library,
+  .study-material-menu[open] > .study-material-library {
+    position: static;
+    display: grid;
+    max-height: none;
+    overflow: visible;
+    border: 0;
+    background: transparent;
+    padding: 0;
+    box-shadow: none;
+  }
+  .study-book-card {
+    display: flex;
+    flex-direction: column;
+  }
+  .study-book-card-content {
+    min-height: 8rem;
+  }
+  .study-material-download {
+    width: 100%;
+    margin-top: .55rem;
+  }
+  #pdf-reader {
+    display: none !important;
+  }
+}

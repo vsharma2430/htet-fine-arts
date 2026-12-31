@@ -90,6 +90,22 @@ class CliTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Invalid JSON"):
                 load_config(root, config_path)
 
+    def test_collect_pdfs_handles_nested_files_and_relative_sorting(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            root = Path(temporary_directory)
+            nested = root / "nested"
+            nested.mkdir()
+            (root / "Z.pdf").write_bytes(b"%PDF")
+            (nested / "a.pdf").write_bytes(b"%PDF")
+            (nested / "ignored.PdF.txt").write_text("not a PDF", encoding="utf-8")
+
+            found = collect_pdfs([root])
+
+            self.assertEqual(
+                [path.name for path in found],
+                ["a.pdf", "Z.pdf"],
+            )
+
 
 if __name__ == "__main__":
     unittest.main()

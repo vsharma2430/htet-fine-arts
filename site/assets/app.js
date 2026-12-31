@@ -125,6 +125,7 @@ let pdfPageScrollY = 0;
 let pdfRenderRequest = 0;
 let revisionScrollTimer;
 const mobileViewport = window.matchMedia("(max-width: 767.98px)");
+const compactStudyMaterialViewport = window.matchMedia("(max-width: 991.98px)");
 const pdfBookModeViewport = window.matchMedia("(min-width: 768px), (orientation: landscape) and (min-width: 600px)");
 const controlOrigins = [
   elements.practiceSettings,
@@ -138,8 +139,11 @@ const controlOrigins = [
 
 function updateResponsiveLayout() {
   const isMobile = mobileViewport.matches;
+  const isCompactStudyMaterial = compactStudyMaterialViewport.matches;
   elements.topbarDisclosure.open = !isMobile;
   elements.studyMaterialMenu.open = !isMobile;
+  if (!isCompactStudyMaterial) elements.pdfReader.hidden = false;
+  if (isCompactStudyMaterial) elements.pdfReader.hidden = true;
 
   for (const { element, parent, nextSibling } of controlOrigins) {
     if (isMobile) {
@@ -155,6 +159,17 @@ function updateResponsiveLayout() {
 }
 
 mobileViewport.addEventListener("change", updateResponsiveLayout);
+compactStudyMaterialViewport.addEventListener("change", () => {
+  updateResponsiveLayout();
+  if (studyMaterials.length) {
+    renderStudyMaterialLibrary();
+    if (!compactStudyMaterialViewport.matches && activeStudyMaterialPath) {
+      showStudyMaterial(activeStudyMaterialPath).catch((error) => {
+        elements.pdfReaderStatus.textContent = `Unable to open this PDF: ${error.message}`;
+      });
+    }
+  }
+});
 updateResponsiveLayout();
 
 elements.topbarDisclosure.addEventListener("toggle", () => {
@@ -579,14 +594,10 @@ async function loadStudyMaterialLibrary() {
 
 function renderStudyMaterialLibrary() {
   const fragment = document.createDocumentFragment();
+  const compact = compactStudyMaterialViewport.matches;
   for (const entry of studyMaterials) {
     const card = document.createElement("article");
     card.className = "study-book-card";
-    const button = document.createElement("button");
-    button.type = "button";
-    button.className = "study-book-button";
-    button.dataset.studyPath = entry.path;
-    button.setAttribute("aria-pressed", String(entry.path === activeStudyMaterialPath));
 
     const category = document.createElement("span");
     category.className = "study-book-category";
@@ -597,9 +608,30 @@ function renderStudyMaterialLibrary() {
     const description = document.createElement("span");
     description.className = "study-book-description";
     description.textContent = entry.description;
-    button.append(category, title, description);
-    button.addEventListener("click", () => showStudyMaterial(entry.path));
-    card.append(button);
+
+    if (compact) {
+      const cardContent = document.createElement("div");
+      cardContent.className = "study-book-button study-book-card-content";
+      cardContent.append(category, title, description);
+      card.append(cardContent);
+
+      const download = document.createElement("a");
+      download.className = "btn btn-outline-primary study-material-download";
+      download.href = new URL(entry.path, window.location.href).href;
+      download.download = entry.file;
+      download.textContent = "Download";
+      download.setAttribute("aria-label", `Download ${entry.title}`);
+      card.append(download);
+    } else {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "study-book-button";
+      button.dataset.studyPath = entry.path;
+      button.setAttribute("aria-pressed", String(entry.path === activeStudyMaterialPath));
+      button.append(category, title, description);
+      button.addEventListener("click", () => showStudyMaterial(entry.path));
+      card.append(button);
+    }
     fragment.append(card);
   }
   elements.studyMaterialLibrary.replaceChildren(fragment);
@@ -611,6 +643,10 @@ async function showStudyMaterial(path) {
   activeStudyMaterialPath = path;
   preferences.studyMaterialPath = path;
   persistPreferences();
+  if (compactStudyMaterialViewport.matches) {
+    elements.pdfReader.hidden = true;
+    return;
+  }
   elements.studyMaterialMenuLabel.textContent = `Change material · ${entry.title}`;
   elements.studyMaterialMenu.open = false;
   elements.studyMaterialLibrary.querySelectorAll(".study-book-button").forEach((button) => {

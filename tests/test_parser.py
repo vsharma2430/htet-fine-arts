@@ -69,6 +69,49 @@ class BookletParserTests(unittest.TestCase):
         self.assertTrue(any("missing question numbers: [2]" in warning for warning in warnings))
         self.assertTrue(any("(english)" in warning for warning in warnings))
 
+    def test_split_options_supports_square_and_bare_option_labels(self):
+        stem, options = split_options(
+            "Choose the code.\n[1] Alpha\n[2] Beta\n[3] Gamma\n[4] Delta"
+        )
+
+        self.assertIn("Choose the code", stem)
+        self.assertEqual(len(options), 4)
+
+        stem, options = split_options(
+            "Choose the code.\n1) Alpha\n2) Beta\n3) Gamma\n4) Delta"
+        )
+
+        self.assertIn("Choose the code", stem)
+        self.assertEqual(len(options), 4)
+
+    def test_split_options_uses_the_last_complete_option_chain(self):
+        text = (
+            "The repeated text includes 1) stray\n"
+            "(1) Alpha\n(2) Beta\n(3) Gamma\n(4) Delta"
+        )
+
+        stem, options = split_options(text)
+
+        self.assertIn("repeated text", stem)
+        self.assertEqual(len(options), 4)
+        self.assertIn("Delta", options[3])
+
+    def test_parse_booklet_returns_empty_result_when_markers_are_missing(self):
+        questions, warnings = parse_booklet("No numbered questions in this stream")
+
+        self.assertEqual(questions, [])
+        self.assertEqual(warnings, ["no question markers found"])
+
+    def test_split_tail_extracts_reading_passage(self):
+        body, passage, header = split_tail(
+            "Question text\nDirection : (Q. No. 5 to 7)\nThe passage is here."
+        )
+
+        self.assertEqual(body, "Question text")
+        self.assertEqual(passage[0:2], (5, 7))
+        self.assertIn("The passage is here.", passage[2])
+        self.assertIsNone(header)
+
 
 class TextCleanupTests(unittest.TestCase):
     def test_collapse_overstrike_repeated_word_and_symbol(self):

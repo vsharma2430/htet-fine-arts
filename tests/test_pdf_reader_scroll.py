@@ -52,6 +52,18 @@ class PdfReaderScrollTests(unittest.TestCase):
         self.assertIn("repeat(auto-fit, minmax(min(100%, 15rem), 1fr))", library)
         self.assertIn("grid-auto-rows: 1fr", library)
 
+    def test_compact_material_cards_contain_their_download_button(self):
+        compact_start = APP.index("if (compact) {", APP.index("function renderStudyMaterialLibrary"))
+        compact_end = APP.index("\n    } else {", compact_start)
+        compact_branch = APP[compact_start:compact_end]
+        compact_styles = STYLESHEET[STYLESHEET.index("@media (max-width: 1199.98px)") :]
+
+        self.assertIn('cardContent.className = "study-book-card-content";', compact_branch)
+        self.assertIn("card.append(download);", compact_branch)
+        self.assertIn("border: 1px solid var(--line)", compact_styles)
+        self.assertIn("background: var(--surface)", compact_styles)
+        self.assertIn("margin-top: auto", compact_styles)
+
     def test_page_scroll_allows_wheel_events_to_reach_the_page(self):
         page_container = css_rule(".pdf-page-container")
 

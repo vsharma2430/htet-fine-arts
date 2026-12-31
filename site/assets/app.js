@@ -611,7 +611,7 @@ function renderStudyMaterialLibrary() {
 
     if (compact) {
       const cardContent = document.createElement("div");
-      cardContent.className = "study-book-button study-book-card-content";
+      cardContent.className = "study-book-card-content";
       cardContent.append(category, title, description);
       card.append(cardContent);
 

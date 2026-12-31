@@ -35,6 +35,15 @@ class PdfReaderScrollTests(unittest.TestCase):
         self.assertIn("elements.studyMaterialMenu.open = !isMobile;", APP)
         self.assertIn("elements.studyMaterialMenu.open = false;", APP)
 
+    def test_mobile_and_tablet_study_material_shows_download_cards_without_reader(self):
+        study_material_styles = STYLESHEET[STYLESHEET.index("@media (max-width: 1199.98px)") :]
+
+        self.assertIn('window.matchMedia("(max-width: 1199.98px)")', APP)
+        self.assertIn("if (compact) {", APP)
+        self.assertIn('download.className = "btn btn-outline-primary study-material-download";', APP)
+        self.assertIn("#pdf-reader", study_material_styles)
+        self.assertIn("display: none !important", study_material_styles)
+
     def test_page_scroll_allows_wheel_events_to_reach_the_page(self):
         page_container = css_rule(".pdf-page-container")
 

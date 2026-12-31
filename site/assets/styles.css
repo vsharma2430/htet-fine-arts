@@ -568,7 +568,7 @@ body.study-material-pdf-scroll .pdf-page-container {
   #pdf-book-mode { display: inline-flex; }
 }
 
-@media (max-width: 991.98px) {
+@media (max-width: 1199.98px) {
   .study-material-menu {
     margin-bottom: 0;
   }

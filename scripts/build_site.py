@@ -19,6 +19,7 @@ def build(output: Path) -> int:
     question_dir = ROOT / "parsed" / "question-paper"
     answer_dir = ROOT / "parsed" / "answer-key"
     revision_dir = ROOT / "parsed" / "revision"
+    study_material_dir = ROOT / "study-material"
     papers = sorted(
         path for path in question_dir.glob("*.json")
         if (answer_dir / path.name).is_file()
@@ -75,9 +76,35 @@ def build(output: Path) -> int:
             "title": title,
         })
 
+    study_manifest = json.loads(
+        (ROOT / "site" / "study-material.json").read_text(encoding="utf-8")
+    )
+    study_entries = []
+    for entry in study_manifest:
+        filename = entry.get("file")
+        if (
+            not isinstance(filename, str)
+            or Path(filename).name != filename
+            or not filename.lower().endswith(".pdf")
+        ):
+            raise ValueError(f"Invalid study-material filename: {filename!r}")
+        source = study_material_dir / filename
+        if not source.is_file():
+            raise ValueError(f"Study-material PDF does not exist: {source}")
+        if not all(isinstance(entry.get(key), str) and entry[key] for key in ("title", "category", "description")):
+            raise ValueError(f"Study-material entry must include title, category, and description: {filename}")
+        study_entries.append({
+            "file": filename,
+            "path": f"study-material/{filename}",
+            "title": entry["title"],
+            "category": entry["category"],
+            "description": entry["description"],
+        })
+
     if output.exists():
         shutil.rmtree(output)
     (output / "assets").mkdir(parents=True)
+    (output / "study-material").mkdir(parents=True)
     for folder in ("question-paper", "answer-key"):
         (output / "parsed" / folder).mkdir(parents=True)
     (output / "parsed" / "revision").mkdir(parents=True)
@@ -107,12 +134,21 @@ def build(output: Path) -> int:
         destination = output / "parsed" / "revision" / note.relative_to(revision_dir)
         destination.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(note, destination)
+    for entry in study_entries:
+        shutil.copy2(
+            study_material_dir / entry["file"],
+            output / entry["path"],
+        )
     (output / "manifest.json").write_text(
         json.dumps(entries, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
     (output / "revision-manifest.json").write_text(
         json.dumps(revision_entries, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    (output / "study-material.json").write_text(
+        json.dumps(study_entries, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
     (output / ".nojekyll").touch()

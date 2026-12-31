@@ -16,6 +16,7 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/marked@15.0.7/marked.min.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.4/dist/purify.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js" defer></script>
     <link href="assets/styles.css" rel="stylesheet">
   </head>
   <body>
@@ -46,6 +47,7 @@
               <button class="view-button active" type="button" data-view="year" aria-current="page">Year-wise</button>
               <button class="view-button" type="button" data-view="mixed" aria-current="false">Mixed / Random</button>
               <button class="view-button" type="button" data-view="revision" aria-current="false">Revision</button>
+              <button class="view-button" type="button" data-view="study-material" aria-current="false">Study material</button>
             </div>
             <div class="header-preferences" role="group" aria-label="Display preferences">
               <div class="header-preference">
@@ -161,6 +163,57 @@
             </div>
           </article>
         </div>
+      </section>
+
+      <section id="study-material-section" hidden aria-label="Study material">
+        <details id="study-material-menu" class="study-material-menu">
+          <summary id="study-material-menu-label">Choose study material</summary>
+          <div id="study-material-library" class="study-material-library" aria-label="Available study material"></div>
+        </details>
+        <section id="pdf-reader" class="pdf-reader card border-0 tw-rounded-xl tw-shadow-sm" aria-label="PDF reader" hidden>
+          <p id="pdf-reader-status" class="pdf-reader-status" role="status" aria-live="polite"></p>
+          <div id="pdf-page-container" class="pdf-page-container">
+            <canvas id="pdf-page-canvas" aria-label="Current PDF page"></canvas>
+          </div>
+          <div class="pdf-toolbar" role="toolbar" aria-label="PDF controls">
+            <div class="pdf-page-controls">
+              <button id="pdf-previous-page" class="btn btn-outline-secondary btn-sm" type="button" aria-label="Previous page" title="Previous page">
+                <svg class="pdf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6" /></svg>
+              </button>
+              <label class="visually-hidden" for="pdf-page-number">Page number</label>
+              <input id="pdf-page-number" class="form-control form-control-sm" type="number" min="1" value="1" inputmode="numeric" title="Enter a page number">
+              <span class="pdf-page-total">of <span id="pdf-page-count">—</span></span>
+              <button id="pdf-next-page" class="btn btn-outline-secondary btn-sm" type="button" aria-label="Next page" title="Next page">
+                <svg class="pdf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6" /></svg>
+              </button>
+            </div>
+            <div class="pdf-scroll-controls" role="group" aria-label="Choose what scrolls vertically">
+              <button id="pdf-page-scroll" class="btn btn-primary btn-sm" type="button" aria-label="Page scroll" aria-pressed="true" title="Scroll the webpage to move through the PDF">
+                <svg class="pdf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4h14v16H5zM9 8h6M9 12h6M9 16h3M12 2v3m0 14v3m-2-2 2 2 2-2" /></svg>
+              </button>
+              <button id="pdf-reader-scroll" class="btn btn-outline-primary btn-sm" type="button" aria-label="PDF scroll" aria-pressed="false" title="Keep the reader in place and scroll inside the PDF">
+                <svg class="pdf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4h14v16H5zM9 8h6M9 12h6M9 16h3M2 12h3m14 0h3m-2-2 2 2-2 2M4 10l-2 2 2 2" /></svg>
+              </button>
+            </div>
+            <div class="pdf-view-controls">
+              <button id="pdf-zoom-out" class="btn btn-outline-secondary btn-sm" type="button" aria-label="Zoom out" title="Zoom out">
+                <svg class="pdf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m16 16 5 5m-13-10h5" /></svg>
+              </button>
+              <button id="pdf-fit-width" class="btn btn-outline-secondary btn-sm" type="button" aria-label="Fit page to width" title="Fit page to width">
+                <svg class="pdf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v14H4zM2 12h5m-2-2 2 2-2 2m17-2h-5m2-2-2 2 2 2" /></svg>
+              </button>
+              <button id="pdf-zoom-in" class="btn btn-outline-secondary btn-sm" type="button" aria-label="Zoom in" title="Zoom in">
+                <svg class="pdf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m16 16 5 5m-13-10h5m-2.5-2.5v5" /></svg>
+              </button>
+              <button id="pdf-fullscreen" class="btn btn-outline-secondary btn-sm" type="button" aria-label="Open full screen" title="Open the reader full screen">
+                <svg class="pdf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5" /></svg>
+              </button>
+            </div>
+            <a id="pdf-download" class="btn btn-outline-primary btn-sm" href="#" download aria-label="Download PDF" title="Download PDF">
+              <svg class="pdf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4" /></svg>
+            </a>
+          </div>
+        </section>
       </section>
     </main>
     <footer class="site-footer text-center">Made with love ❤️ by Vaibhav</footer>

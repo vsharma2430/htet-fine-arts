@@ -17,6 +17,7 @@ const defaultPreferences = {
   mode: "year",
   showAnswers: false,
   revisionPath: null,
+  studyMaterialPath: null,
   revisionScrollY: 0,
   progress: {},
 };
@@ -36,6 +37,25 @@ const elements = {
   rangeField: document.querySelector("#range-field"),
   practice: document.querySelector("#practice"),
   revision: document.querySelector("#revision-section"),
+  studyMaterial: document.querySelector("#study-material-section"),
+  studyMaterialMenu: document.querySelector("#study-material-menu"),
+  studyMaterialMenuLabel: document.querySelector("#study-material-menu-label"),
+  studyMaterialLibrary: document.querySelector("#study-material-library"),
+  pdfReader: document.querySelector("#pdf-reader"),
+  pdfDownload: document.querySelector("#pdf-download"),
+  pdfPageContainer: document.querySelector("#pdf-page-container"),
+  pdfCanvas: document.querySelector("#pdf-page-canvas"),
+  pdfPageNumber: document.querySelector("#pdf-page-number"),
+  pdfPageCount: document.querySelector("#pdf-page-count"),
+  pdfReaderStatus: document.querySelector("#pdf-reader-status"),
+  pdfPreviousPage: document.querySelector("#pdf-previous-page"),
+  pdfNextPage: document.querySelector("#pdf-next-page"),
+  pdfZoomOut: document.querySelector("#pdf-zoom-out"),
+  pdfFitWidth: document.querySelector("#pdf-fit-width"),
+  pdfZoomIn: document.querySelector("#pdf-zoom-in"),
+  pdfFullscreen: document.querySelector("#pdf-fullscreen"),
+  pdfPageScroll: document.querySelector("#pdf-page-scroll"),
+  pdfReaderScroll: document.querySelector("#pdf-reader-scroll"),
   revisionNav: document.querySelector("#revision-nav"),
   revisionContent: document.querySelector("#revision-content"),
   modeButtons: [...document.querySelectorAll("[data-view]")],
@@ -87,6 +107,18 @@ let revisionDocsByPath = new Map();
 let revisionTextCache = new Map();
 let visibleRevisionDocs = [];
 let activeRevisionPath = null;
+let studyMaterials = [];
+let studyMaterialByPath = new Map();
+let activeStudyMaterialPath = null;
+let pdfDocument = null;
+let pdfLoadingTask = null;
+let pdfRenderTask = null;
+let pdfPage = 1;
+let pdfZoom = 1;
+let pdfFitToWidth = true;
+let pdfScrollMode = "page";
+let pdfPageScrollY = 0;
+let pdfRenderRequest = 0;
 let revisionScrollTimer;
 const mobileViewport = window.matchMedia("(max-width: 767.98px)");
 const controlOrigins = [
@@ -111,7 +143,7 @@ function updateResponsiveLayout() {
     }
   }
 
-  elements.progressPanel.hidden = mode === "revision";
+  elements.progressPanel.hidden = mode === "revision" || mode === "study-material";
   elements.revisionSidebar.hidden = mode !== "revision";
   updateStickyNavigation();
 }
@@ -168,9 +200,10 @@ function readPreferences() {
       year: typeof stored.year === "string" ? stored.year : "all",
       paperId: typeof stored.paperId === "string" ? stored.paperId : null,
       range: Object.hasOwn(ranges, stored.range) ? stored.range : "1-30",
-      mode: ["year", "mixed", "revision"].includes(stored.mode) ? stored.mode : "year",
+      mode: ["year", "mixed", "revision", "study-material"].includes(stored.mode) ? stored.mode : "year",
       showAnswers: stored.showAnswers === true,
       revisionPath: typeof stored.revisionPath === "string" ? stored.revisionPath : null,
+      studyMaterialPath: typeof stored.studyMaterialPath === "string" ? stored.studyMaterialPath : null,
       revisionScrollY: Number.isFinite(stored.revisionScrollY) && stored.revisionScrollY >= 0
         ? stored.revisionScrollY
         : 0,
@@ -220,12 +253,13 @@ window.addEventListener("pagehide", saveRevisionPosition);
 
 function updateStickyNavigation() {
   const isRevision = mode === "revision";
+  const isStudyMaterial = mode === "study-material";
   const target = isRevision ? elements.revisionContent : document.querySelector(".question-card");
   elements.stickyNavigation.classList.toggle("is-revision", isRevision);
-  elements.stickyNavigation.classList.toggle("is-practice", !isRevision);
+  elements.stickyNavigation.classList.toggle("is-practice", !isRevision && !isStudyMaterial);
   elements.stickyCheck.hidden = isRevision;
 
-  if (!target || (isRevision ? elements.revision.hidden : elements.practice.hidden)) {
+  if (isStudyMaterial || !target || (isRevision ? elements.revision.hidden : elements.practice.hidden)) {
     elements.stickyNavigation.hidden = true;
     return;
   }
@@ -518,6 +552,212 @@ async function loadText(path) {
   return response.text();
 }
 
+async function loadStudyMaterialLibrary() {
+  if (studyMaterials.length) return;
+  const manifest = await loadJson("study-material.json");
+  studyMaterials = manifest.filter((entry) =>
+    typeof entry.file === "string" &&
+    entry.file.endsWith(".pdf") &&
+    !entry.file.includes("/") &&
+    typeof entry.title === "string" &&
+    typeof entry.category === "string" &&
+    typeof entry.description === "string"
+  ).map((entry) => ({
+    ...entry,
+    path: `study-material/${entry.file}`,
+  }));
+  if (!studyMaterials.length) throw new Error("No study material PDFs are available.");
+  studyMaterialByPath = new Map(studyMaterials.map((entry) => [entry.path, entry]));
+  renderStudyMaterialLibrary();
+}
+
+function renderStudyMaterialLibrary() {
+  const fragment = document.createDocumentFragment();
+  for (const entry of studyMaterials) {
+    const card = document.createElement("article");
+    card.className = "study-book-card";
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "study-book-button";
+    button.dataset.studyPath = entry.path;
+    button.setAttribute("aria-pressed", String(entry.path === activeStudyMaterialPath));
+
+    const category = document.createElement("span");
+    category.className = "study-book-category";
+    category.textContent = entry.category;
+    const title = document.createElement("span");
+    title.className = "study-book-title";
+    title.textContent = entry.title;
+    const description = document.createElement("span");
+    description.className = "study-book-description";
+    description.textContent = entry.description;
+    button.append(category, title, description);
+    button.addEventListener("click", () => showStudyMaterial(entry.path));
+    card.append(button);
+    fragment.append(card);
+  }
+  elements.studyMaterialLibrary.replaceChildren(fragment);
+}
+
+async function showStudyMaterial(path) {
+  const entry = studyMaterialByPath.get(path);
+  if (!entry) return;
+  activeStudyMaterialPath = path;
+  preferences.studyMaterialPath = path;
+  persistPreferences();
+  elements.studyMaterialMenuLabel.textContent = `Change material · ${entry.title}`;
+  if (mobileViewport.matches) elements.studyMaterialMenu.open = false;
+  elements.studyMaterialLibrary.querySelectorAll(".study-book-button").forEach((button) => {
+    const active = button.dataset.studyPath === path;
+    button.setAttribute("aria-pressed", String(active));
+    button.classList.toggle("active", active);
+  });
+  elements.pdfReader.hidden = false;
+  const documentUrl = new URL(path, window.location.href);
+  elements.pdfDownload.href = documentUrl.href;
+  elements.pdfDownload.download = entry.file;
+  elements.pdfReaderStatus.textContent = "Loading PDF…";
+
+  const request = ++pdfRenderRequest;
+  if (pdfRenderTask) pdfRenderTask.cancel();
+  if (pdfLoadingTask) await pdfLoadingTask.destroy();
+  if (pdfDocument) await pdfDocument.destroy();
+  pdfDocument = null;
+  pdfPage = 1;
+  pdfZoom = 1;
+  pdfFitToWidth = true;
+  elements.pdfPageNumber.value = "1";
+  elements.pdfPageCount.textContent = "—";
+  elements.pdfPageContainer.scrollTop = 0;
+
+  try {
+    if (!window.pdfjsLib) {
+      throw new Error("The PDF reader could not load. Check your connection and reload.");
+    }
+    window.pdfjsLib.GlobalWorkerOptions.workerSrc =
+      "https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js";
+    pdfLoadingTask = window.pdfjsLib.getDocument(documentUrl.href);
+    const loadedDocument = await pdfLoadingTask.promise;
+    if (request !== pdfRenderRequest || mode !== "study-material") {
+      await loadedDocument.destroy();
+      return;
+    }
+    pdfDocument = loadedDocument;
+    pdfLoadingTask = null;
+    elements.pdfPageNumber.max = String(pdfDocument.numPages);
+    elements.pdfPageCount.textContent = String(pdfDocument.numPages);
+    elements.pdfReaderStatus.textContent = "";
+    updatePdfControls();
+    await renderPdfPage();
+    if (!mobileViewport.matches) {
+      elements.pdfReader.scrollIntoView({ block: "start", behavior: "smooth" });
+    }
+  } catch (error) {
+    if (request === pdfRenderRequest) {
+      elements.pdfReaderStatus.textContent = `Unable to open this PDF: ${error.message}`;
+    }
+  }
+}
+
+function updatePdfControls() {
+  elements.pdfPageNumber.value = String(pdfPage);
+  elements.pdfPreviousPage.disabled = !pdfDocument || pdfPage <= 1;
+  elements.pdfNextPage.disabled = !pdfDocument || pdfPage >= pdfDocument.numPages;
+  elements.pdfZoomOut.disabled = !pdfDocument || (!pdfFitToWidth && pdfZoom <= 0.6);
+  elements.pdfZoomIn.disabled = !pdfDocument || (!pdfFitToWidth && pdfZoom >= 2.5);
+}
+
+function updatePdfScrollControls() {
+  const pageScroll = pdfScrollMode === "page";
+  elements.pdfPageScroll.setAttribute("aria-pressed", String(pageScroll));
+  elements.pdfReaderScroll.setAttribute("aria-pressed", String(!pageScroll));
+  elements.pdfPageScroll.classList.toggle("btn-primary", pageScroll);
+  elements.pdfPageScroll.classList.toggle("btn-outline-primary", !pageScroll);
+  elements.pdfReaderScroll.classList.toggle("btn-primary", !pageScroll);
+  elements.pdfReaderScroll.classList.toggle("btn-outline-primary", pageScroll);
+  document.body.classList.toggle(
+    "study-material-pdf-scroll",
+    mode === "study-material" && !pageScroll,
+  );
+}
+
+function setPdfScrollMode(nextMode) {
+  if (pdfScrollMode === nextMode) return;
+  if (pdfScrollMode === "page") pdfPageScrollY = window.scrollY;
+  pdfScrollMode = nextMode;
+  updatePdfScrollControls();
+  window.requestAnimationFrame(async () => {
+    if (pdfScrollMode !== nextMode) return;
+    if (pdfDocument) {
+      try {
+        await renderPdfPage();
+      } catch (error) {
+        elements.pdfReaderStatus.textContent = `Unable to render this page: ${error.message}`;
+      }
+    }
+    if (pdfScrollMode === "page") {
+      window.requestAnimationFrame(() => {
+        if (pdfScrollMode === "page") {
+          window.scrollTo({ top: pdfPageScrollY, behavior: "instant" });
+        }
+      });
+    }
+  });
+}
+
+async function renderPdfPage() {
+  if (!pdfDocument || mode !== "study-material") return;
+  if (pdfRenderTask) {
+    pdfRenderTask.cancel();
+    pdfRenderTask = null;
+  }
+  const request = ++pdfRenderRequest;
+  const page = await pdfDocument.getPage(pdfPage);
+  if (request !== pdfRenderRequest) return;
+
+  const baseViewport = page.getViewport({ scale: 1 });
+  const availableWidth = Math.max(240, elements.pdfPageContainer.clientWidth - 32);
+  const scale = pdfFitToWidth
+    ? Math.min(availableWidth / baseViewport.width, 2.5)
+    : pdfZoom;
+  pdfZoom = scale;
+  const viewport = page.getViewport({ scale });
+  const outputScale = Math.min(window.devicePixelRatio || 1, 2);
+  const canvas = elements.pdfCanvas;
+  const context = canvas.getContext("2d", { alpha: false });
+  canvas.width = Math.floor(viewport.width * outputScale);
+  canvas.height = Math.floor(viewport.height * outputScale);
+  canvas.style.width = `${Math.floor(viewport.width)}px`;
+  canvas.style.height = `${Math.floor(viewport.height)}px`;
+
+  pdfRenderTask = page.render({
+    canvasContext: context,
+    viewport,
+    transform: outputScale === 1 ? null : [outputScale, 0, 0, outputScale, 0, 0],
+  });
+  try {
+    await pdfRenderTask.promise;
+    if (request === pdfRenderRequest) {
+      elements.pdfReaderStatus.textContent = `Page ${pdfPage} of ${pdfDocument.numPages}`;
+    }
+  } catch (error) {
+    if (error.name !== "RenderingCancelledException") throw error;
+  } finally {
+    if (request === pdfRenderRequest) pdfRenderTask = null;
+    page.cleanup();
+  }
+  updatePdfControls();
+}
+
+function changePdfPage(pageNumber) {
+  if (!pdfDocument) return;
+  pdfPage = Math.max(1, Math.min(pdfDocument.numPages, pageNumber));
+  elements.pdfPageContainer.scrollTop = 0;
+  renderPdfPage().catch((error) => {
+    elements.pdfReaderStatus.textContent = `Unable to render this page: ${error.message}`;
+  });
+}
+
 function refreshScore() {
   const checked = [...answers.values()].filter((entry) => entry.checked);
   const scored = checked.filter((entry) => entry.correct !== null);
@@ -770,25 +1010,30 @@ async function startMixed(savePrevious = true, newDeck = false) {
 }
 
 async function activateView(nextMode, { savePrevious = true } = {}) {
-  if (savePrevious && mode !== "revision") saveCurrentProgress();
+  if (savePrevious && ["year", "mixed"].includes(mode)) saveCurrentProgress();
   mode = nextMode;
   preferences.mode = mode;
   persistPreferences();
   const isRevision = mode === "revision";
+  const isStudyMaterial = mode === "study-material";
+  const isPractice = mode === "year" || mode === "mixed";
+  document.body.classList.toggle("study-material-mode", isStudyMaterial);
+  updatePdfScrollControls();
   elements.modeButtons.forEach((button) => {
     const active = button.dataset.view === mode;
     button.classList.toggle("active", active);
     button.setAttribute("aria-current", active ? "page" : "false");
   });
-  elements.rangeField.hidden = isRevision;
+  elements.rangeField.hidden = !isPractice;
   elements.yearLevelField.hidden = mode !== "year";
   elements.yearFilterField.hidden = mode !== "year";
   elements.yearPaperField.hidden = mode !== "year";
-  elements.practice.hidden = isRevision;
+  elements.practice.hidden = !isPractice;
   elements.revision.hidden = !isRevision;
-  elements.progressPanel.hidden = isRevision;
+  elements.studyMaterial.hidden = !isStudyMaterial;
+  elements.progressPanel.hidden = isRevision || isStudyMaterial;
   elements.revisionSidebar.hidden = !isRevision;
-  elements.practiceSettings.hidden = isRevision;
+  elements.practiceSettings.hidden = !isPractice;
   elements.status.hidden = true;
 
   if (isRevision) {
@@ -799,6 +1044,21 @@ async function activateView(nextMode, { savePrevious = true } = {}) {
       if (mode === "revision") renderRevisionNavigation({ openActive: true, restorePosition: true });
     } catch (error) {
       elements.revisionContent.textContent = `Unable to load revision notes: ${error.message}`;
+    }
+    return;
+  }
+
+  if (isStudyMaterial) {
+    try {
+      await loadStudyMaterialLibrary();
+      if (mode === "study-material") {
+        const preferred = studyMaterialByPath.has(preferences.studyMaterialPath)
+          ? preferences.studyMaterialPath
+          : studyMaterials[0]?.path;
+        if (preferred) await showStudyMaterial(preferred);
+      }
+    } catch (error) {
+      elements.studyMaterialLibrary.textContent = `Unable to load study material: ${error.message}`;
     }
     return;
   }
@@ -1078,7 +1338,7 @@ async function start() {
     elements.language.addEventListener("change", () => {
       persistPreferences();
       if (mode === "revision") renderRevisionNavigation();
-      else renderQuestion();
+      else if (mode === "year" || mode === "mixed") renderQuestion();
     });
     elements.theme.addEventListener("change", () => {
       applyTheme(elements.theme.value);
@@ -1124,6 +1384,60 @@ async function start() {
       if (!link) return;
       event.preventDefault();
       showRevisionDocument(link.dataset.revisionPath);
+    });
+    elements.pdfPreviousPage.addEventListener("click", () => changePdfPage(pdfPage - 1));
+    elements.pdfNextPage.addEventListener("click", () => changePdfPage(pdfPage + 1));
+    elements.pdfPageScroll.addEventListener("click", () => setPdfScrollMode("page"));
+    elements.pdfReaderScroll.addEventListener("click", () => setPdfScrollMode("pdf"));
+    elements.pdfPageNumber.addEventListener("change", () => {
+      const requestedPage = Number(elements.pdfPageNumber.value);
+      if (Number.isInteger(requestedPage)) changePdfPage(requestedPage);
+      else elements.pdfPageNumber.value = String(pdfPage);
+    });
+    elements.pdfZoomOut.addEventListener("click", () => {
+      pdfFitToWidth = false;
+      pdfZoom = Math.max(0.6, (pdfZoom || 1) - 0.2);
+      renderPdfPage().catch((error) => {
+        elements.pdfReaderStatus.textContent = `Unable to render this page: ${error.message}`;
+      });
+    });
+    elements.pdfZoomIn.addEventListener("click", () => {
+      pdfFitToWidth = false;
+      pdfZoom = Math.min(2.5, (pdfZoom || 1) + 0.2);
+      renderPdfPage().catch((error) => {
+        elements.pdfReaderStatus.textContent = `Unable to render this page: ${error.message}`;
+      });
+    });
+    elements.pdfFitWidth.addEventListener("click", () => {
+      pdfFitToWidth = true;
+      renderPdfPage().catch((error) => {
+        elements.pdfReaderStatus.textContent = `Unable to render this page: ${error.message}`;
+      });
+    });
+    elements.pdfFullscreen.addEventListener("click", async () => {
+      try {
+        if (document.fullscreenElement) await document.exitFullscreen();
+        else await elements.pdfReader.requestFullscreen();
+      } catch (error) {
+        elements.pdfReaderStatus.textContent = `Unable to change full-screen mode: ${error.message}`;
+      }
+    });
+    document.addEventListener("fullscreenchange", () => {
+      const label = document.fullscreenElement ? "Exit full screen" : "Open the reader full screen";
+      elements.pdfFullscreen.setAttribute("aria-label", label);
+      elements.pdfFullscreen.title = label;
+      if (pdfDocument && mode === "study-material") {
+        renderPdfPage().catch((error) => {
+          elements.pdfReaderStatus.textContent = `Unable to render this page: ${error.message}`;
+        });
+      }
+    });
+    window.addEventListener("resize", () => {
+      if (pdfDocument && pdfFitToWidth && mode === "study-material") {
+        renderPdfPage().catch((error) => {
+          elements.pdfReaderStatus.textContent = `Unable to render this page: ${error.message}`;
+        });
+      }
     });
 
     await activateView(preferences.mode, { savePrevious: false });

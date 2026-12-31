@@ -32,7 +32,6 @@ class PdfReaderScrollTests(unittest.TestCase):
         summary = css_rule(".study-material-menu > summary")
 
         self.assertIn("display: flex", summary)
-        self.assertIn("elements.studyMaterialMenu.open = !isMobile;", APP)
         self.assertIn("elements.studyMaterialMenu.open = false;", APP)
 
     def test_mobile_and_tablet_study_material_shows_download_cards_without_reader(self):
@@ -43,6 +42,7 @@ class PdfReaderScrollTests(unittest.TestCase):
         self.assertIn('download.className = "btn btn-outline-primary study-material-download";', APP)
         self.assertIn("#pdf-reader", study_material_styles)
         self.assertIn("display: none !important", study_material_styles)
+        self.assertIn("elements.studyMaterialMenu.open = !isMobile || isCompactStudyMaterial;", APP)
 
     def test_page_scroll_allows_wheel_events_to_reach_the_page(self):
         page_container = css_rule(".pdf-page-container")

@@ -141,7 +141,7 @@ function updateResponsiveLayout() {
   const isMobile = mobileViewport.matches;
   const isCompactStudyMaterial = compactStudyMaterialViewport.matches;
   elements.topbarDisclosure.open = !isMobile;
-  elements.studyMaterialMenu.open = !isMobile;
+  elements.studyMaterialMenu.open = !isMobile || isCompactStudyMaterial;
   if (!isCompactStudyMaterial) elements.pdfReader.hidden = false;
   if (isCompactStudyMaterial) elements.pdfReader.hidden = true;
 
